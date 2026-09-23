@@ -1,0 +1,37 @@
+entity_name,tier,entity_type,count,detail,source_page,fy,data_source,bse_code,state,city,material_category,substitutability,mktcap,bse_sector,bse_industry,lat,lon
+Tier-1 Suppliers,,Supplier category,422.0,Training facilities set up for improving capability of Tier-1 suppliers' workforce,20.0,FY2023-24,"MSIL Integrated Annual Report 2023-24 (PDF, page noted)",,,,,,,,,,
+Tier-2 Suppliers,,Supplier category,1191.0,Training facilities set up for Tier-2 suppliers,20.0,FY2023-24,"MSIL Integrated Annual Report 2023-24 (PDF, page noted)",,,,,,,,,,
+Suzuki Motor Gujarat Private Limited (SMG),,Subsidiary / Manufacturing partner,,"Acquired Nov 2023 from Suzuki Motor Corp; Gujarat plant, 0.75 mn units/year capacity",8.0,FY2023-24,"MSIL Integrated Annual Report 2023-24 (PDF, page noted)",,,,,,,,,,
+Toshiba Denso Suzuki Gujarat (TDSG),,Battery supplier (JV),,India's first lithium-ion battery manufacturing plant (mentioned p.31),31.0,FY2023-24,"MSIL Integrated Annual Report 2023-24 (PDF, page noted)",,,,,,,,,,
+Maruti Suzuki Toyotsu India Private Limited,,JV / Vehicle scrapping,,Joint venture for vehicle scrapping / end-of-life vehicle processing,7.0,FY2023-24,"MSIL Integrated Annual Report 2023-24 (PDF, page noted)",,,,,,,,,,
+DNV Business Assurance India Pvt. Ltd.,,Assurance / Certification,,External assurance provider mentioned for ESG/sustainability reporting,,FY2023-24,"MSIL Integrated Annual Report 2023-24 (PDF, page noted)",,,,,,,,,,
+Maruti Suzuki Powertrain,Tier1,,,,,,,,Haryana,Gurugram,powertrain,LOW,,,,28.4595,77.0266
+Suzuki Motorcycle India,Related,,,,,,,,Haryana,Gurugram,powertrain,LOW,,,,28.4595,77.0266
+Denso India,Tier1,,,,,,,,Haryana,Gurugram,electronics_HVAC,MEDIUM,,,,28.4595,77.0266
+Bosch India,Tier1,,,,,,,500530,Karnataka,Bengaluru,fuel_systems_electronics,MEDIUM,,,,12.9716,77.5946
+Minda Industries,Tier1,,,,,,,532539,Haryana,Gurugram,electrical_components,MEDIUM,,,,28.4595,77.0266
+Motherson Sumi,Tier1,,,,,,,517334,Uttar Pradesh,Noida,wiring_harness_mirrors,LOW,,,,28.5355,77.391
+Bharat Forge,Tier1,,,,,,,500493,Maharashtra,Pune,forgings_crankshaft,MEDIUM,,,,18.5204,73.8567
+Endurance Technologies,Tier1,,,,,,,540153,Maharashtra,Aurangabad,aluminium_castings,MEDIUM,,,,19.8762,75.3433
+Exide Industries,Tier1,,,,,,,500086,West Bengal,Kolkata,batteries_lead_acid,MEDIUM,,,,22.5726,88.3639
+Amara Raja Batteries,Tier1,,,,,,,500008,Andhra Pradesh,Tirupati,batteries_lead_acid,MEDIUM,,,,13.6288,79.4192
+Sharda Motor Industries,Tier1,,,,,,,535602,Delhi,New Delhi,exhaust_systems,MEDIUM,,,,28.6139,77.209
+Jay Bharat Maruti,Tier1,,,,,,,520066,Haryana,Gurugram,sheet_metal_exhaust,LOW,,,,28.4595,77.0266
+Krishna Maruti,Tier1,,,,,,,,Haryana,Gurugram,seating_sheet_metal,LOW,,,,28.4595,77.0266
+Manesar Industrial Estate suppliers,Tier2_cluster,,,,,,,,Haryana,Manesar,mixed,MEDIUM,,,,28.3673,76.9473
+Subros,Tier1,,,,,,,591165,Uttar Pradesh,Noida,HVAC_AC_compressors,LOW,,,,28.5355,77.391
+Lumax Industries,Tier1,,,,,,,523217,Haryana,Gurugram,lighting_systems,MEDIUM,,,,28.4595,77.0266
+Fiem Industries,Tier1,,,,,,,532768,Tamil Nadu,Chennai,lighting_mirrors,MEDIUM,,,,13.0827,80.2707
+Sona BLW Precision,Tier1,,,,,,,543300,Haryana,Gurugram,driveshaft_differentials,LOW,,,,28.4595,77.0266
+Steel Authority of India (SAIL),Tier2_material,,,,,,,500113,Delhi,New Delhi,steel_flat_products,HIGH,,,,28.6139,77.209
+Tata Steel,Tier2_material,,,,,,,500470,Jharkhand,Jamshedpur,steel_flat_products,HIGH,,,,22.8046,86.2029
+Hindalco Industries,Tier2_material,,,,,,,500440,Maharashtra,Mumbai,aluminium_sheets_castings,MEDIUM,,,,19.076,72.8777
+Vedanta,Tier2_material,,,,,,,500295,Rajasthan,Udaipur,zinc_lead_aluminium,MEDIUM,,,,24.5854,73.7125
+MRF Tyres,Tier1,,,,,,,500290,Tamil Nadu,Chennai,tyres_rubber,MEDIUM,,,,13.0827,80.2707
+Apollo Tyres,Tier1,,,,,,,500877,Kerala,Thrissur,tyres_rubber,MEDIUM,,,,10.5276,76.2144
+Ceat Tyres,Tier1,,,,,,,500878,Maharashtra,Mumbai,tyres_rubber,MEDIUM,,,,19.076,72.8777
+Asahi India Glass (AIS),Tier1,,,,,,,515030,Haryana,Gurugram,glass_windshield,LOW,,,,28.4595,77.0266
+Pricol,Tier1,,,,,,,540726,Tamil Nadu,Coimbatore,instruments_dashboard,MEDIUM,,,,11.0168,76.9558
+Rane Group,Tier1,,,,,,,505800,Tamil Nadu,Chennai,steering_linkages,MEDIUM,,,,13.0827,80.2707
+Magna Seating India,Tier1,,,,,,,,Maharashtra,Pune,seating_systems,MEDIUM,,,,18.5204,73.8567
+Machino Plastics,Tier1,,,,,,,533532,Haryana,Gurugram,plastic_components_bumpers,MEDIUM,,,,28.4595,77.0266

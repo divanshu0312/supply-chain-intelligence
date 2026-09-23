@@ -1,0 +1,18 @@
+edge_id,from_node_type,from_node,to_node_type,to_node,edge_type,weight,confidence,notes
+plant_model_plant_gurugram__model_alto,plant,plant_gurugram,vehicle_model,model_alto,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_gurugram__model_eeco,plant,plant_gurugram,vehicle_model,model_eeco,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_gurugram__model_super_carry,plant,plant_gurugram,vehicle_model,model_super_carry,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_manesar__model_swift,plant,plant_manesar,vehicle_model,model_swift,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_manesar__model_baleno,plant,plant_manesar,vehicle_model,model_baleno,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_manesar__model_dzire,plant,plant_manesar,vehicle_model,model_dzire,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_manesar__model_ignis,plant,plant_manesar,vehicle_model,model_ignis,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_manesar__model_fronx,plant,plant_manesar,vehicle_model,model_fronx,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_manesar__model_jimny,plant,plant_manesar,vehicle_model,model_jimny,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_manesar__model_celerio,plant,plant_manesar,vehicle_model,model_celerio,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_hansalpur__model_brezza,plant,plant_hansalpur,vehicle_model,model_brezza,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_hansalpur__model_grand_vitara,plant,plant_hansalpur,vehicle_model,model_grand_vitara,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_hansalpur__model_ertiga,plant,plant_hansalpur,vehicle_model,model_ertiga,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_hansalpur__model_xl6,plant,plant_hansalpur,vehicle_model,model_xl6,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_hansalpur__model_invicto,plant,plant_hansalpur,vehicle_model,model_invicto,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_kharkhoda__model_s-presso,plant,plant_kharkhoda,vehicle_model,model_s-presso,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures
+plant_model_plant_kharkhoda__model_wagon_r,plant,plant_kharkhoda,vehicle_model,model_wagon_r,PRODUCES,1.0,HIGH,Source: MSIL annual reports and public disclosures

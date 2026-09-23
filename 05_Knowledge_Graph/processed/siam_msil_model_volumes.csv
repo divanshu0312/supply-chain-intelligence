@@ -1,0 +1,559 @@
+month,year,date,category,sub_segment,models,production_units
+July,2019,2019-Jul-01,Passenger Cars,Compact,"New WagonR*, Celerio, Ignis, Swift,
+Baleno, OEM Model, Dzire",78998
+July,2019,2019-Jul-01,Utility Vehicles,Utility Vehicles,"Gypsy, Vitara Brezza, Ertiga, S-Cross",19464
+July,2019,2019-Jul-01,Vans,Vans,"Eeco, Omni",11847
+September,2019,2019-Sep-01,Passenger Cars,Compact,"New WagonR*, Celerio, Ignis,
+Swift, Baleno, OEM Model, Dzire",75264
+September,2019,2019-Sep-01,Utility Vehicles,Utility Vehicles,"Gypsy, Vitara Brezza, Ertiga,
+XL-6, S-Cross",18435
+October,2019,2019-Oct-01,Light Commercial Vehicles,LCV,Super Carry,1954
+October,2019,2019-Oct-01,Passenger Cars,Compact,"New WagonR*, Celerio, Ignis, Swift,
+Baleno, OEM Model, Dzire",64079
+October,2019,2019-Oct-01,Passenger Cars,Mid-Size / Executive,Ciaz,1922
+October,2019,2019-Oct-01,Passenger Cars,Mini,"Alto, S-Presso, Old WagonR*",20985
+October,2019,2019-Oct-01,Utility Vehicles,Utility Vehicles,"Gypsy, Vitara Brezza, Ertiga, XL-6,
+S-Cross",22736
+October,2019,2019-Oct-01,Vans,Vans,"Eeco, Omni",7661
+November,2019,2019-Nov-01,Passenger Cars,Compact,"New WagonR*, Celerio, Ignis,
+Swift, Baleno, OEM Model, Dzire",78133
+November,2019,2019-Nov-01,Utility Vehicles,Utility Vehicles,"Gypsy, Vitara Brezza, Ertiga, XL-6,
+S-Cross",27187
+December,2019,2019-Dec-01,Passenger Cars,Compact,"New WagonR*, Celerio, Ignis, Swift,
+Baleno, OEM Model, Dzire",62448
+December,2019,2019-Dec-01,Utility Vehicles,Utility Vehicles,"Gypsy, Vitara Brezza, Ertiga, XL-6, S-Cross",19825
+January,2020,2020-Jan-01,Passenger Cars,Compact,"New WagonR*, Celerio, Ignis, Swift, Baleno,
+OEM Model, Dzire",106803
+February,2020,2020-Feb-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift,
+Baleno, OEM Model, Dzire",75142
+February,2020,2020-Feb-01,Utility Vehicles,Utility Vehicles,"Gypsy, Vitara Brezza, Ertiga, XL-6,
+S-Cross",21737
+March,2020,2020-Mar-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+OEM Model, Dzire",50078
+March,2020,2020-Mar-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+OEM Model, Dzire",50078
+May,2020,2020-May-01,Light Commercial Vehicles,LCV,Super Carry,62
+May,2020,2020-May-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno, OEM
+Model, Dzire",1950
+May,2020,2020-May-01,Passenger Cars,Mid-Size / Executive,Ciaz,163
+May,2020,2020-May-01,Passenger Cars,Mini,"Alto, S-Presso",401
+May,2020,2020-May-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6",928
+May,2020,2020-May-01,Vans,Vans,"Omni, Eeco",210
+June,2020,2020-Jun-01,Light Commercial Vehicles,LCV,Super Carry,1266
+June,2020,2020-Jun-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+OEM Model, Dzire",26242
+June,2020,2020-Jun-01,Passenger Cars,Mid-Size / Executive,Ciaz,363
+June,2020,2020-Jun-01,Passenger Cars,Mini,"Alto, S-Presso",10048
+June,2020,2020-Jun-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6",9714
+June,2020,2020-Jun-01,Vans,Vans,Eeco,3109
+July,2020,2020-Jul-01,Light Commercial Vehicles,LCV,Super Carry,2342
+July,2020,2020-Jul-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",55390
+July,2020,2020-Jul-01,Passenger Cars,Mid-Size / Executive,Ciaz,1479
+July,2020,2020-Jul-01,Passenger Cars,Mini,"Alto, S-Presso",20638
+July,2020,2020-Jul-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6",19130
+July,2020,2020-Jul-01,Vans,Vans,Eeco,8708
+August,2020,2020-Aug-01,Light Commercial Vehicles,LCV,Super Carry,2388
+August,2020,2020-Aug-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno, Dzire , OEM Model",67348
+August,2020,2020-Aug-01,Passenger Cars,Mid-Size / Executive,Ciaz,1190
+August,2020,2020-Aug-01,Passenger Cars,Mini,"Alto, S-Presso",22208
+August,2020,2020-Aug-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6",21737
+August,2020,2020-Aug-01,Vans,Vans,Eeco,8898
+September,2020,2020-Sep-01,Light Commercial Vehicles,LCV,Super Carry,4418
+September,2020,2020-Sep-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",90924
+September,2020,2020-Sep-01,Passenger Cars,Mid-Size / Executive,Ciaz,2421
+September,2020,2020-Sep-01,Passenger Cars,Mini,"Alto, S-Presso",30492
+September,2020,2020-Sep-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6",26648
+September,2020,2020-Sep-01,Vans,Vans,Eeco,11183
+October,2020,2020-Oct-01,Passenger Cars,Compact,"Alto, S-Presso",31779
+October,2020,2020-Oct-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza,
+XL6, OEM Model",27665
+November,2020,2020-Nov-01,Light Commercial Vehicles,LCV,Super Carry,3644
+November,2020,2020-Nov-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno, Dzire , OEM
+Model",85118
+November,2020,2020-Nov-01,Passenger Cars,Mid-Size / Executive,Ciaz,1192
+November,2020,2020-Nov-01,Passenger Cars,Mini,"Alto, S-Presso",24336
+November,2020,2020-Nov-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6, OEM Model",24719
+November,2020,2020-Nov-01,Vans,Vans,Eeco,11212
+December,2020,2020-Dec-01,Light Commercial Vehicles,LCV,Super Carry,1652
+December,2020,2020-Dec-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno, Dzire ,
+OEM Model",85103
+December,2020,2020-Dec-01,Passenger Cars,Mid-Size / Executive,Ciaz,1375
+December,2020,2020-Dec-01,Passenger Cars,Mini,"Alto, S-Presso",27772
+December,2020,2020-Dec-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6, OEM
+Model",28006
+December,2020,2020-Dec-01,Vans,Vans,Eeco,11219
+January,2021,2021-Jan-01,Light Commercial Vehicles,LCV,Super Carry,4536
+January,2021,2021-Jan-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",86282
+January,2021,2021-Jan-01,Passenger Cars,Mid-Size / Executive,Ciaz,1524
+January,2021,2021-Jan-01,Passenger Cars,Mini,"Alto, S-Presso",27665
+January,2021,2021-Jan-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza,
+XL6, Jimny, OEM Model",29199
+January,2021,2021-Jan-01,Vans,Vans,Eeco,11769
+February,2021,2021-Feb-01,Light Commercial Vehicles,LCV,Super Carry,2397
+February,2021,2021-Feb-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift,
+Baleno, Dzire , OEM Model",91091
+February,2021,2021-Feb-01,Passenger Cars,Mid-Size / Executive,Ciaz,1943
+February,2021,2021-Feb-01,Passenger Cars,Mini,"Alto, S-Presso",28213
+February,2021,2021-Feb-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara
+Brezza, XL6, Jimny, OEM Model",32501
+February,2021,2021-Feb-01,Vans,Vans,Eeco,12035
+March,2021,2021-Mar-01,Light Commercial Vehicles,LCV,Super Carry,2397
+March,2021,2021-Mar-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",95186
+March,2021,2021-Mar-01,Passenger Cars,Mid-Size / Executive,Ciaz,2019
+March,2021,2021-Mar-01,Passenger Cars,Mini,"Alto, S-Presso",28519
+March,2021,2021-Mar-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza,
+XL6, Jimny, OEM Model",32421
+March,2021,2021-Mar-01,Vans,Vans,Eeco,11891
+April,2021,2021-Apr-01,Light Commercial Vehicles,LCV,Super Carry,2370
+April,2021,2021-Apr-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift,
+Baleno, Dzire , OEM Model",83432
+April,2021,2021-Apr-01,Passenger Cars,Mid-Size / Executive,Ciaz,2194
+April,2021,2021-Apr-01,Passenger Cars,Mini,"Alto, S-Presso",29056
+April,2021,2021-Apr-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara
+Brezza, XL6, Jimny, OEM
+Model",31059
+April,2021,2021-Apr-01,Vans,Vans,Eeco,11844
+May,2021,2021-May-01,Light Commercial Vehicles,LCV,Super Carry,296
+May,2021,2021-May-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",25130
+May,2021,2021-May-01,Passenger Cars,Mid-Size / Executive,Ciaz,534
+May,2021,2021-May-01,Passenger Cars,Mini,"Alto, S-Presso",4896
+May,2021,2021-May-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6,
+Jimny, OEM Model",9106
+May,2021,2021-May-01,Vans,Vans,Eeco,962
+June,2021,2021-Jun-01,Light Commercial Vehicles,LCV,Super Carry,2539
+June,2021,2021-Jun-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",89966
+June,2021,2021-Jun-01,Passenger Cars,Mid-Size / Executive,Ciaz,1166
+June,2021,2021-Jun-01,Passenger Cars,Mini,"Alto, S-Presso",26316
+June,2021,2021-Jun-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6,
+Jimny, OEM Model",35917
+June,2021,2021-Jun-01,Vans,Vans,Eeco,9672
+July,2021,2021-Jul-01,Light Commercial Vehicles,LCV,Super Carry,2894
+July,2021,2021-Jul-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",90604
+July,2021,2021-Jul-01,Passenger Cars,Mid-Size / Executive,Ciaz,2311
+July,2021,2021-Jul-01,Passenger Cars,Mini,"Alto, S-Presso",24899
+July,2021,2021-Jul-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara Brezza,
+XL6, Jimny, OEM Model",40094
+July,2021,2021-Jul-01,Vans,Vans,Eeco,9917
+August,2021,2021-Aug-01,Light Commercial Vehicles,LCV,Super Carry,2569
+August,2021,2021-Aug-01,Passenger Cars,Compact,"WagonR, Celerio, Ignis, Swift,
+Baleno, Dzire , OEM Model",47640
+August,2021,2021-Aug-01,Passenger Cars,Mid-Size / Executive,Ciaz,3001
+August,2021,2021-Aug-01,Passenger Cars,Mini,"Alto, S-Presso",20332
+August,2021,2021-Aug-01,Utility Vehicles,Utility Vehicles,"Gypsy, Ertiga, S-Cross, Vitara
+Brezza, XL6, Jimny, OEM Model",29965
+August,2021,2021-Aug-01,Vans,Vans,Eeco,10430
+September,2021,2021-Sep-01,Light Commercial Vehicles,LCV,Super Carry,3496
+September,2021,2021-Sep-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis,
+Swift , WagonR, OEM
+Model",29272
+September,2021,2021-Sep-01,Passenger Cars,Mid-Size / Executive,Ciaz,1449
+September,2021,2021-Sep-01,Passenger Cars,Mini,"Alto, S-Presso",17163
+September,2021,2021-Sep-01,Utility Vehicles,Utility Vehicles,"Ertiga, Gypsy, Jimny, S-
+Cross, Vitara Brezza, XL6,
+OEM Model",21873
+September,2021,2021-Sep-01,Vans,Vans,Eeco,8025
+October,2021,2021-Oct-01,Light Commercial Vehicles,LCV,Super Carry,4016
+October,2021,2021-Oct-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire,
+Ignis, Swift, WagonR, OEM
+Model",62824
+October,2021,2021-Oct-01,Passenger Cars,Mid-Size / Executive,Ciaz,1554
+October,2021,2021-Oct-01,Passenger Cars,Mini,"Alto, S-Presso",23632
+October,2021,2021-Oct-01,Utility Vehicles,Utility Vehicles,"Ertiga, Gypsy, Jimny, S-
+Cross, Vitara Brezza, XL6,
+OEM Model",32313
+October,2021,2021-Oct-01,Vans,Vans,Eeco,10440
+November,2021,2021-Nov-01,Light Commercial Vehicles,LCV,Super Carry,3535
+November,2021,2021-Nov-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis,
+Swift, WagonR, OEM Model",74283
+November,2021,2021-Nov-01,Passenger Cars,Mid-Size / Executive,Ciaz,2453
+November,2021,2021-Nov-01,Passenger Cars,Mini,"Alto, S-Presso",19810
+November,2021,2021-Nov-01,Utility Vehicles,Utility Vehicles,"Ertiga, Gypsy, Jimny, S-Cross,
+Vitara Brezza, XL6, OEM Model",35590
+November,2021,2021-Nov-01,Vans,Vans,Eeco,9889
+December,2021,2021-Dec-01,Light Commercial Vehicles,LCV,Super Carry,3262
+December,2021,2021-Dec-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis,
+Swift, WagonR, OEM Model",86694
+December,2021,2021-Dec-01,Passenger Cars,Mid-Size / Executive,Ciaz,1838
+December,2021,2021-Dec-01,Passenger Cars,Mini,"Alto, S-Presso",19396
+December,2021,2021-Dec-01,Utility Vehicles,Utility Vehicles,"Ertiga, Jimny, S-Cross, Vitara Brezza,
+XL6, OEM Model",31794
+December,2021,2021-Dec-01,Vans,Vans,Eeco,9045
+January,2022,2022-Jan-01,Light Commercial Vehicles,LCV,Super Carry,3715
+January,2022,2022-Jan-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis,
+Swift, WagonR, OEM Model",87165
+January,2022,2022-Jan-01,Passenger Cars,Mid-Size / Executive,Ciaz,3045
+January,2022,2022-Jan-01,Passenger Cars,Mini,"Alto, S-Presso",23321
+January,2022,2022-Jan-01,Utility Vehicles,Utility Vehicles,"Ertiga, Jimny, S-Cross, Vitara Brezza,
+XL6, OEM Model",33550
+January,2022,2022-Jan-01,Vans,Vans,Eeco,10587
+February,2022,2022-Feb-01,Light Commercial Vehicles,LCV,Super Carry,4020
+February,2022,2022-Feb-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis,
+Swift, WagonR, OEM Model",95968
+February,2022,2022-Feb-01,Passenger Cars,Mid-Size / Executive,Ciaz,3039
+February,2022,2022-Feb-01,Passenger Cars,Mini,"Alto, S-Presso",24285
+February,2022,2022-Feb-01,Utility Vehicles,Utility Vehicles,"Ertiga, Jimny, S-Cross, Vitara Brezza,
+XL6, OEM Model",33191
+February,2022,2022-Feb-01,Vans,Vans,Eeco,9189
+March,2022,2022-Mar-01,Light Commercial Vehicles,LCV,Super Carry,4181
+March,2022,2022-Mar-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis,
+Swift, WagonR, OEM Model",92359
+March,2022,2022-Mar-01,Passenger Cars,Mid-Size / Executive,Ciaz,3935
+March,2022,2022-Mar-01,Passenger Cars,Mini,"Alto, S-Presso",17317
+March,2022,2022-Mar-01,Utility Vehicles,Utility Vehicles,"Ertiga, Jimny, S-Cross, Vitara Brezza,
+XL6, OEM Model",36249
+March,2022,2022-Mar-01,Vans,Vans,Eeco,9351
+April,2022,2022-Apr-01,Light Commercial Vehicles,LCV,Super Carry,4438
+April,2022,2022-Apr-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",76978
+April,2022,2022-Apr-01,Passenger Cars,Mid-Size / Executive,Ciaz,1756
+April,2022,2022-Apr-01,Passenger Cars,Mini,"Alto, S-Presso",22655
+April,2022,2022-Apr-01,Utility Vehicles,Utility Vehicles,"Ertiga, Jimny, S-Cross, Vitara Brezza, XL6,
+OEM Model",40399
+April,2022,2022-Apr-01,Vans,Vans,Eeco,11166
+May,2022,2022-May-01,Light Commercial Vehicles,LCV,Super Carry,4400
+May,2022,2022-May-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",84810
+May,2022,2022-May-01,Passenger Cars,Mid-Size / Executive,Ciaz,1817
+May,2022,2022-May-01,Passenger Cars,Mini,"Alto, S-Presso",26199
+May,2022,2022-May-01,Utility Vehicles,Utility Vehicles,"Ertiga, Jimny, S-Cross, Vitara Brezza, XL6,
+OEM Model",36941
+May,2022,2022-May-01,Vans,Vans,Eeco,10692
+June,2022,2022-Jun-01,Light Commercial Vehicles,LCV,Super Carry,3661
+June,2022,2022-Jun-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",81021
+June,2022,2022-Jun-01,Passenger Cars,Mid-Size / Executive,Ciaz,1519
+June,2022,2022-Jun-01,Passenger Cars,Mini,"Alto, S-Presso",20145
+June,2022,2022-Jun-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",28002
+June,2022,2022-Jun-01,Vans,Vans,Eeco,10061
+July,2022,2022-Jul-01,Light Commercial Vehicles,LCV,Super Carry,4918
+July,2022,2022-Jul-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",102193
+July,2022,2022-Jul-01,Passenger Cars,Mid-Size / Executive,Ciaz,2281
+July,2022,2022-Jul-01,Passenger Cars,Mini,"Alto, S-Presso",21957
+July,2022,2022-Jul-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",40247
+July,2022,2022-Jul-01,Vans,Vans,Eeco,13294
+August,2022,2022-Aug-01,Light Commercial Vehicles,LCV,Super Carry,3774
+August,2022,2022-Aug-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",85205
+August,2022,2022-Aug-01,Passenger Cars,Mid-Size / Executive,Ciaz,2515
+August,2022,2022-Aug-01,Passenger Cars,Mini,"Alto, S-Presso",20768
+August,2022,2022-Aug-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",35697
+August,2022,2022-Aug-01,Vans,Vans,Eeco,11856
+September,2022,2022-Sep-01,Light Commercial Vehicles,LCV,Super Carry,3539
+September,2022,2022-Sep-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",92717
+September,2022,2022-Sep-01,Passenger Cars,Mid-Size / Executive,Ciaz,2654
+September,2022,2022-Sep-01,Passenger Cars,Mini,"Alto, S-Presso",35887
+September,2022,2022-Sep-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",29811
+September,2022,2022-Sep-01,Vans,Vans,Eeco,12860
+October,2022,2022-Oct-01,Light Commercial Vehicles,LCV,Super Carry,2517
+October,2022,2022-Oct-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",89919
+October,2022,2022-Oct-01,Passenger Cars,Mid-Size / Executive,Ciaz,2823
+October,2022,2022-Oct-01,Passenger Cars,Mini,"Alto, S-Presso",28218
+October,2022,2022-Oct-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",23681
+October,2022,2022-Oct-01,Vans,Vans,Eeco,8909
+November,2022,2022-Nov-01,Light Commercial Vehicles,LCV,Super Carry,1460
+November,2022,2022-Nov-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",89655
+November,2022,2022-Nov-01,Passenger Cars,Mid-Size / Executive,Ciaz,3263
+November,2022,2022-Nov-01,Passenger Cars,Mini,"Alto, S-Presso",21904
+November,2022,2022-Nov-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",29294
+November,2022,2022-Nov-01,Vans,Vans,Eeco,7210
+December,2022,2022-Dec-01,Light Commercial Vehicles,LCV,Super Carry,587
+December,2022,2022-Dec-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",72405
+December,2022,2022-Dec-01,Passenger Cars,Mid-Size / Executive,Ciaz,2829
+December,2022,2022-Dec-01,Passenger Cars,Mini,"Alto, S-Presso",11348
+December,2022,2022-Dec-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",27303
+December,2022,2022-Dec-01,Vans,Vans,Eeco,10250
+January,2023,2023-Jan-01,Light Commercial Vehicles,LCV,Super Carry,7615
+January,2023,2023-Jan-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",95642
+January,2023,2023-Jan-01,Passenger Cars,Mid-Size / Executive,Ciaz,2411
+January,2023,2023-Jan-01,Passenger Cars,Mini,"Alto, S-Presso",38469
+January,2023,2023-Jan-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",29097
+January,2023,2023-Jan-01,Vans,Vans,Eeco,12810
+February,2023,2023-Feb-01,Light Commercial Vehicles,LCV,Super Carry,3435
+February,2023,2023-Feb-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",97274
+February,2023,2023-Feb-01,Passenger Cars,Mid-Size / Executive,Ciaz,785
+February,2023,2023-Feb-01,Passenger Cars,Mini,"Alto, S-Presso",20298
+February,2023,2023-Feb-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",26651
+February,2023,2023-Feb-01,Vans,Vans,Eeco,11430
+March,2023,2023-Mar-01,Light Commercial Vehicles,LCV,Super Carry,3328
+March,2023,2023-Mar-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis,
+Swift, WagonR, OEM Model",92963
+March,2023,2023-Mar-01,Passenger Cars,Mid-Size / Executive,Ciaz,447
+March,2023,2023-Mar-01,Passenger Cars,Mini,"Alto, S-Presso",15038
+March,2023,2023-Mar-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",29440
+March,2023,2023-Mar-01,Vans,Vans,Eeco,12932
+April,2023,2023-Apr-01,Light Commercial Vehicles,LCV,Super Carry,999
+April,2023,2023-Apr-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",83256
+April,2023,2023-Apr-01,Passenger Cars,Mid-Size / Executive,Ciaz,1145
+April,2023,2023-Apr-01,Passenger Cars,Mini,"Alto, S-Presso",16918
+April,2023,2023-Apr-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, S-Cross, XL6,
+OEM Model",31877
+April,2023,2023-Apr-01,Vans,Vans,Eeco,10901
+May,2023,2023-May-01,Light Commercial Vehicles,LCV,Super Carry,4003
+May,2023,2023-May-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift,
+WagonR, OEM Model",99031
+May,2023,2023-May-01,Passenger Cars,Mid-Size / Executive,Ciaz,1953
+May,2023,2023-May-01,Passenger Cars,Mini,"Alto, S-Presso",20700
+May,2023,2023-May-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, S-Cross, XL6,
+OEM Model",40794
+May,2023,2023-May-01,Vans,Vans,Eeco,13740
+June,2023,2023-Jun-01,Light Commercial Vehicles,LCV,Super Carry,3335
+June,2023,2023-Jun-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift,
+WagonR, OEM Model",71578
+June,2023,2023-Jun-01,Passenger Cars,Mid-Size / Executive,Ciaz,2694
+June,2023,2023-Jun-01,Passenger Cars,Mini,"Alto, S-Presso",14646
+June,2023,2023-Jun-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, S-Cross, XL6,
+OEM Model",35128
+June,2023,2023-Jun-01,Vans,Vans,Eeco,9752
+July,2023,2023-Jul-01,Light Commercial Vehicles,LCV,Super Carry,3921
+July,2023,2023-Jul-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",90853
+July,2023,2023-Jul-01,Passenger Cars,Mid-Size / Executive,Ciaz,3682
+July,2023,2023-Jul-01,Passenger Cars,Mini,"Alto, S-Presso",19858
+July,2023,2023-Jul-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, S-Cross, XL6,
+OEM Model",54788
+July,2023,2023-Jul-01,Vans,Vans,Eeco,13552
+August,2023,2023-Aug-01,Light Commercial Vehicles,LCV,Super Carry,1856
+August,2023,2023-Aug-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",86124
+August,2023,2023-Aug-01,Passenger Cars,Mid-Size / Executive,Ciaz,2504
+August,2023,2023-Aug-01,Passenger Cars,Mini,"Alto, S-Presso",11932
+August,2023,2023-Aug-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",51175
+August,2023,2023-Aug-01,Vans,Vans,Eeco,11811
+September,2023,2023-Sep-01,Light Commercial Vehicles,LCV,Super Carry,1527
+September,2023,2023-Sep-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",90849
+September,2023,2023-Sep-01,Passenger Cars,Mid-Size / Executive,Ciaz,2304
+September,2023,2023-Sep-01,Passenger Cars,Mini,"Alto, S-Presso",10705
+September,2023,2023-Sep-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",56579
+September,2023,2023-Sep-01,Vans,Vans,Eeco,13014
+October,2023,2023-Oct-01,Light Commercial Vehicles,LCV,Super Carry,3207
+October,2023,2023-Oct-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR, OEM Model",90783
+October,2023,2023-Oct-01,Passenger Cars,Mid-Size / Executive,Ciaz,1334
+October,2023,2023-Oct-01,Passenger Cars,Mini,"Alto, S-Presso",14073
+October,2023,2023-Oct-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",54316
+October,2023,2023-Oct-01,Vans,Vans,Eeco,12724
+November,2023,2023-Nov-01,Light Commercial Vehicles,LCV,Super Carry,2851
+November,2023,2023-Nov-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR, OEM Model",79700
+November,2023,2023-Nov-01,Passenger Cars,Mid-Size / Executive,Ciaz,981
+November,2023,2023-Nov-01,Passenger Cars,Mini,"Alto, S-Presso",8425
+November,2023,2023-Nov-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",45483
+November,2023,2023-Nov-01,Vans,Vans,Eeco,10323
+December,2023,2023-Dec-01,Light Commercial Vehicles,LCV,Super Carry,1510
+December,2023,2023-Dec-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR, OEM Model",60596
+December,2023,2023-Dec-01,Passenger Cars,Mid-Size / Executive,Ciaz,947
+December,2023,2023-Dec-01,Passenger Cars,Mini,"Alto, S-Presso",3259
+December,2023,2023-Dec-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",44290
+December,2023,2023-Dec-01,Vans,Vans,Eeco,10426
+January,2024,2024-Jan-01,Light Commercial Vehicles,LCV,Super Carry,4109
+January,2024,2024-Jan-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR, OEM Model",106308
+January,2024,2024-Jan-01,Passenger Cars,Mid-Size / Executive,Ciaz,1214
+January,2024,2024-Jan-01,Passenger Cars,Mini,"Alto, S-Presso",21881
+January,2024,2024-Jan-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",58226
+January,2024,2024-Jan-01,Vans,Vans,Eeco,13138
+February,2024,2024-Feb-01,Light Commercial Vehicles,LCV,Super Carry,3718
+February,2024,2024-Feb-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR, OEM Model",89097
+February,2024,2024-Feb-01,Passenger Cars,Mid-Size / Executive,Ciaz,1465
+February,2024,2024-Feb-01,Passenger Cars,Mini,"Alto, S-Presso",13891
+February,2024,2024-Feb-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",56872
+February,2024,2024-Feb-01,Vans,Vans,Eeco,13218
+March,2024,2024-Mar-01,Light Commercial Vehicles,LCV,Super Carry,3397
+March,2024,2024-Mar-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR, OEM Model",83256
+March,2024,2024-Mar-01,Passenger Cars,Mid-Size / Executive,Ciaz,1395
+March,2024,2024-Mar-01,Passenger Cars,Mini,"Alto, S-Presso",13601
+March,2024,2024-Mar-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",53138
+March,2024,2024-Mar-01,Vans,Vans,Eeco,11943
+April,2024,2024-Apr-01,Light Commercial Vehicles,LCV,Super Carry,3426
+April,2024,2024-Apr-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",76845
+April,2024,2024-Apr-01,Passenger Cars,Mid-Size / Executive,Ciaz,1985
+April,2024,2024-Apr-01,Passenger Cars,Mini,"Alto, S-Presso",13702
+April,2024,2024-Apr-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",60949
+April,2024,2024-Apr-01,Vans,Vans,Eeco,12844
+May,2024,2024-May-01,Light Commercial Vehicles,LCV,Super Carry,3243
+May,2024,2024-May-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",89913
+May,2024,2024-May-01,Passenger Cars,Mid-Size / Executive,Ciaz,1438
+May,2024,2024-May-01,Passenger Cars,Mini,"Alto, S-Presso",13978
+May,2024,2024-May-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",70831
+May,2024,2024-May-01,Vans,Vans,Eeco,13804
+June,2024,2024-Jun-01,Light Commercial Vehicles,LCV,Super Carry,2165
+June,2024,2024-Jun-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",63787
+June,2024,2024-Jun-01,Passenger Cars,Mid-Size / Executive,Ciaz,806
+June,2024,2024-Jun-01,Passenger Cars,Mini,"Alto, S-Presso",10133
+June,2024,2024-Jun-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",47437
+June,2024,2024-Jun-01,Vans,Vans,Eeco,8767
+July,2024,2024-Jul-01,Light Commercial Vehicles,LCV,Super Carry,2800
+July,2024,2024-Jul-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",79662
+July,2024,2024-Jul-01,Passenger Cars,Mid-Size / Executive,Ciaz,1910
+July,2024,2024-Jul-01,Passenger Cars,Mini,"Alto, S-Presso",15695
+July,2024,2024-Jul-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",71877
+July,2024,2024-Jul-01,Vans,Vans,Eeco,13697
+August,2024,2024-Aug-01,Light Commercial Vehicles,LCV,Super Carry,3171
+August,2024,2024-Aug-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",73148
+August,2024,2024-Aug-01,Passenger Cars,Mid-Size / Executive,Ciaz,1651
+August,2024,2024-Aug-01,Passenger Cars,Mini,"Alto, S-Presso",10631
+August,2024,2024-Aug-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",68560
+August,2024,2024-Aug-01,Vans,Vans,Eeco,11792
+September,2024,2024-Sep-01,Light Commercial Vehicles,LCV,Super Carry,3034
+September,2024,2024-Sep-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",68413
+September,2024,2024-Sep-01,Passenger Cars,Mid-Size / Executive,Ciaz,1687
+September,2024,2024-Sep-01,Passenger Cars,Mini,"Alto, S-Presso",12155
+September,2024,2024-Sep-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",62752
+September,2024,2024-Sep-01,Vans,Vans,Eeco,11702
+October,2024,2024-Oct-01,Light Commercial Vehicles,LCV,Super Carry,3650
+October,2024,2024-Oct-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",75007
+October,2024,2024-Oct-01,Passenger Cars,Mid-Size / Executive,Ciaz,1380
+October,2024,2024-Oct-01,Passenger Cars,Mini,"Alto, S-Presso",12787
+October,2024,2024-Oct-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",72339
+October,2024,2024-Oct-01,Vans,Vans,Eeco,12149
+November,2024,2024-Nov-01,Light Commercial Vehicles,LCV,Super Carry,3345
+November,2024,2024-Nov-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",74336
+November,2024,2024-Nov-01,Passenger Cars,Mid-Size / Executive,Ciaz,1131
+November,2024,2024-Nov-01,Passenger Cars,Mini,"Alto, S-Presso",12351
+November,2024,2024-Nov-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",65942
+November,2024,2024-Nov-01,Vans,Vans,Eeco,11181
+December,2024,2024-Dec-01,Light Commercial Vehicles,LCV,Super Carry,2101
+December,2024,2024-Dec-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",66437
+December,2024,2024-Dec-01,Passenger Cars,Mid-Size / Executive,Ciaz,1029
+December,2024,2024-Dec-01,Passenger Cars,Mini,"Alto, S-Presso",11087
+December,2024,2024-Dec-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",64212
+December,2024,2024-Dec-01,Vans,Vans,Eeco,12788
+January,2025,2025-Jan-01,Light Commercial Vehicles,LCV,Super Carry,4867
+January,2025,2025-Jan-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",100222
+January,2025,2025-Jan-01,Passenger Cars,Mid-Size / Executive,Ciaz,2803
+January,2025,2025-Jan-01,Passenger Cars,Mini,"Alto, S-Presso",16375
+January,2025,2025-Jan-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",70305
+January,2025,2025-Jan-01,Vans,Vans,Eeco,12279
+February,2025,2025-Feb-01,Light Commercial Vehicles,LCV,Super Carry,3415
+February,2025,2025-Feb-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",89849
+February,2025,2025-Feb-01,Passenger Cars,Mid-Size / Executive,Ciaz,2900
+February,2025,2025-Feb-01,Passenger Cars,Mini,"Alto, S-Presso",12198
+February,2025,2025-Feb-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",66647
+February,2025,2025-Feb-01,Vans,Vans,Eeco,12405
+March,2025,2025-Mar-01,Light Commercial Vehicles,LCV,Super Carry,3721
+March,2025,2025-Mar-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",90602
+March,2025,2025-Mar-01,Passenger Cars,Mid-Size / Executive,Ciaz,1498
+March,2025,2025-Mar-01,Passenger Cars,Mini,"Alto, S-Presso",15167
+March,2025,2025-Mar-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",72158
+March,2025,2025-Mar-01,Vans,Vans,Eeco,11755
+April,2025,2025-Apr-01,Light Commercial Vehicles,LCV,Super Carry,3172
+April,2025,2025-Apr-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",82576
+April,2025,2025-Apr-01,Passenger Cars,Mini,"Alto, S-Presso",9714
+April,2025,2025-Apr-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",72640
+April,2025,2025-Apr-01,Vans,Vans,Eeco,11854
+May,2025,2025-May-01,Light Commercial Vehicles,LCV,Super Carry,2416
+May,2025,2025-May-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",90001
+May,2025,2025-May-01,Passenger Cars,Mini,"Alto, S-Presso",10186
+May,2025,2025-May-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",78873
+May,2025,2025-May-01,Vans,Vans,Eeco,14406
+June,2025,2025-Jun-01,Light Commercial Vehicles,LCV,Super Carry,2153
+June,2025,2025-Jun-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",55467
+June,2025,2025-Jun-01,Passenger Cars,Mini,"Alto, S-Presso",7097
+June,2025,2025-Jun-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",53677
+June,2025,2025-Jun-01,Vans,Vans,Eeco,9151
+July,2025,2025-Jul-01,Light Commercial Vehicles,LCV,Super Carry,3788
+July,2025,2025-Jul-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",87950
+July,2025,2025-Jul-01,Passenger Cars,Mini,"Alto, S-Presso",11484
+July,2025,2025-Jul-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",70241
+July,2025,2025-Jul-01,Vans,Vans,Eeco,13610
+August,2025,2025-Aug-01,Light Commercial Vehicles,LCV,Super Carry,2964
+August,2025,2025-Aug-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",75923
+August,2025,2025-Aug-01,Passenger Cars,Mini,"Alto, S-Presso",9485
+August,2025,2025-Aug-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",58587
+August,2025,2025-Aug-01,Vans,Vans,Eeco,11243
+September,2025,2025-Sep-01,Light Commercial Vehicles,LCV,Super Carry,3599
+September,2025,2025-Sep-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",93301
+September,2025,2025-Sep-01,Passenger Cars,Mini,"Alto, S-Presso",12318
+September,2025,2025-Sep-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, Fronx, Jimny, XL6, Victoris, OEM
+Models",79496
+September,2025,2025-Sep-01,Vans,Vans,Eeco,13201
+October,2025,2025-Oct-01,Light Commercial Vehicles,LCV,Super Carry,3515
+October,2025,2025-Oct-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",85310
+October,2025,2025-Oct-01,Passenger Cars,Mini,"Alto, S-Presso",12011
+October,2025,2025-Oct-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, e Vitara, Fronx, Jimny, XL6,
+Victoris, OEM Models",78450
+October,2025,2025-Oct-01,Vans,Vans,Eeco,12853
+November,2025,2025-Nov-01,Light Commercial Vehicles,LCV,Super Carry,3814
+November,2025,2025-Nov-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",91471
+November,2025,2025-Nov-01,Passenger Cars,Mini,"Alto, S-Presso",16170
+November,2025,2025-Nov-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, e Vitara, Fronx, Jimny, XL6,
+Victoris, OEM Models",86867
+November,2025,2025-Nov-01,Vans,Vans,Eeco,13233
+December,2025,2025-Dec-01,Light Commercial Vehicles,LCV,Super Carry,3348
+December,2025,2025-Dec-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",89275
+December,2025,2025-Dec-01,Passenger Cars,Mini,"Alto, S-Presso",19187
+December,2025,2025-Dec-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, e Vitara, Fronx, Jimny, XL6,
+Victoris, OEM Models",87451
+December,2025,2025-Dec-01,Vans,Vans,Eeco,12678
+January,2026,2026-Jan-01,Light Commercial Vehicles,LCV,Super Carry,4169
+January,2026,2026-Jan-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",88968
+January,2026,2026-Jan-01,Passenger Cars,Mini,"Alto, S-Presso",19976
+January,2026,2026-Jan-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, e Vitara, Fronx, Jimny, Victoris,
+XL6, OEM Models",99856
+January,2026,2026-Jan-01,Vans,Vans,Eeco,13177
+February,2026,2026-Feb-01,Light Commercial Vehicles,LCV,Super Carry,3895
+February,2026,2026-Feb-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",88084
+February,2026,2026-Feb-01,Passenger Cars,Mini,"Alto, S-Presso",15783
+February,2026,2026-Feb-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, e Vitara, Fronx, Jimny, Victoris,
+XL6, OEM Models",102834
+February,2026,2026-Feb-01,Vans,Vans,Eeco,12911
+March,2026,2026-Mar-01,Light Commercial Vehicles,LCV,Super Carry,3991
+March,2026,2026-Mar-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",92421
+March,2026,2026-Mar-01,Passenger Cars,Mini,"Alto, S-Presso",19862
+March,2026,2026-Mar-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, e Vitara, Fronx, Jimny, Victoris,
+XL6, OEM Models",102622
+March,2026,2026-Mar-01,Vans,Vans,Eeco,13037
+April,2026,2026-Apr-01,Light Commercial Vehicles,LCV,Super Carry,3468
+April,2026,2026-Apr-01,Passenger Cars,Compact,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",88623
+April,2026,2026-Apr-01,Passenger Cars,Mini,"Alto, S-Presso",17745
+April,2026,2026-Apr-01,Utility Vehicles,Utility Vehicles,"Brezza, Ertiga, e Vitara, Fronx, Jimny, Victoris,
+XL6, OEM Models",87518
+April,2026,2026-Apr-01,Vans,Vans,Eeco,12211

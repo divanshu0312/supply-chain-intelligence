@@ -1,0 +1,622 @@
+{
+  "ts": 1790151929.217083,
+  "value": {
+    "executive_summary": "A nationwide truck drivers strike is impacting logistics across India, with goods movement halted for an estimated two weeks. This disruption primarily affects the supply chain, posing a medium risk to MSIL's operations. The modelled impact includes potential production losses and revenue shortfalls.",
+    "impact_assessment": "The truck drivers strike across India is disrupting the movement of goods from ports and vendors, creating a significant supply chain bottleneck. This event is classified as a medium severity logistics disruption with an estimated duration of two weeks. The primary channel affected is supply, with potential impacts on production continuity at key plants like Gurugram, Manesar, and Hansalpur, each facing approximately 4.7% capacity risk.\n\nThe modelled financial impact for MSIL is estimated at a Base Case revenue loss of estimated ₹159.8 crore, with an Adverse Scenario projecting a loss of estimated ₹269.4 crore. The highest-risk material identified is Steel and Sheet Metal, with a risk score of 0.425, highlighting a critical area for procurement attention.",
+    "mitigation_recommendations": "IMMEDIATE ACTIONS (0–48 hours)\n  • Escalate to VP-Procurement for Jay Bharat Maruti (Steel), Krishna Maruti (Steel) — substitutability is LOW (no near-term alternate qualified). Determine exact days-of-cover in MSIL's inbound buffer and calculate the date when production is affected if no new shipment arrives.\n  • Logistics to validate that no in-transit shipments from India are stranded. Identify any consignments at Kandla / Mundra port and initiate diversion to alternate port (JNPT / Chennai) if required.\nSHORT-TERM ACTIONS (Week 1–2)\n  • Activate alternate sourcing from Steel Authority of India (SAIL) (Delhi), Tata Steel (Jharkhand) — substitutability is HIGH meaning these suppliers can be ramped up with short lead time. Issue spot purchase orders to cover the 2-week disruption window.\n  • Request Jay Bharat Maruti (Haryana), Krishna Maruti (Haryana), Bharat Forge (Maharashtra) to increase dispatch frequency or release strategic buffer stock on a short-term basis to bridge any supply gap.\n  • Finance to pre-approve emergency procurement budget for spot purchases of Steel & Sheet Metal, Argon Co2 Welding Gas, Tin Solder Electronics at up to 15% cost premium over last contracted price. This is cheaper than a production stoppage.\n  • Production Planning to re-sequence the 2-week schedule at Hansalpur and Manesar — prioritise higher-margin models (Grand Vitara, Brezza) and defer entry-level variants if Steel & Sheet Metal allocation is constrained.\nMEDIUM-TERM ACTIONS (1–3 months)\n  • Build safety stock for Steel & Sheet Metal, Argon Co2 Welding Gas, Tin Solder Electronics from 2 weeks to 6 weeks at the two most exposed plants. Benchmark against ACMA industry norm of 4–6 weeks for Tier-1 inputs.\n  • Launch RFQ to qualify at least one additional Tier-1 source for Steel — currently Jay Bharat Maruti, Krishna Maruti are the only qualified source(s). Single-source dependency is the primary risk amplifier in this event.\nLONG-TERM / STRUCTURAL ACTIONS (3–12 months)\n  • Dual-sourcing mandate: Procurement policy should require a minimum two qualified sources for all materials classified LOW substitutability. This event exposed 2 such material-supplier pair(s). Target: second source qualified within 6 months for each.\n  • Geographic diversification: Assess share of supply from India-based suppliers for the top-5 critical materials. Where concentration exceeds 50%, develop an out-of-region alternate (e.g. Maharashtra / Tamil Nadu Tier-1 cluster).\n  • Include supply resilience (substitutability score, geographic concentration, days-of-cover) as a mandatory criterion in annual supplier performance reviews.",
+    "watchlist": "• Kandla / Mundra port congestion index — any increase in vessel waiting time signals continued logistics blockage beyond the initial disruption window.\n• MCX Steel (HRC) futures — a sustained >10% move over any 5-trading-day window triggers model re-score and procurement escalation.\n• Tier-1 supplier inventory-cover confirmations for Steel & Sheet Metal, Argon Co2 Welding Gas, Tin Solder Electronics — written statements due within 7 days. Flag any supplier reporting <2 weeks cover for immediate escalation.",
+    "confidence_disclosure": "The confidence in this assessment is high, based on the available data and modelling. However, the analysis relies on public data proxies and lacks specific internal details.\n\n• Internal Bill of Materials (BOM) data is not integrated.\n• Specific Tier-2 and Tier-3 supplier locations are not mapped.\n• Real-time commodity and freight rate feeds are not utilized.\n• Confirmed model mix and precise inventory cover are not factored in.",
+    "supplier_impact": [
+      {
+        "name": "Jay Bharat Maruti",
+        "tier": "Tier1",
+        "location": "Gurugram, Haryana",
+        "material": "Steel",
+        "substitutability": "LOW",
+        "geo_exposed": false,
+        "risk": "HIGH",
+        "owner": "Procurement",
+        "timing": "0-48 hours",
+        "action": "Escalate single-source risk; identify emergency alternate and qualification lead time.",
+        "why_it_matters": "LOW substitutability means production risk rises quickly if supply slips.",
+        "proof_needed": "Approved alternate source list, current inventory cover, and qualification timeline."
+      },
+      {
+        "name": "Krishna Maruti",
+        "tier": "Tier1",
+        "location": "Gurugram, Haryana",
+        "material": "Steel",
+        "substitutability": "LOW",
+        "geo_exposed": false,
+        "risk": "HIGH",
+        "owner": "Procurement",
+        "timing": "0-48 hours",
+        "action": "Escalate single-source risk; identify emergency alternate and qualification lead time.",
+        "why_it_matters": "LOW substitutability means production risk rises quickly if supply slips.",
+        "proof_needed": "Approved alternate source list, current inventory cover, and qualification timeline."
+      },
+      {
+        "name": "Bharat Forge",
+        "tier": "Tier1",
+        "location": "Pune, Maharashtra",
+        "material": "Steel",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Denso India",
+        "tier": "Tier1",
+        "location": "Gurugram, Haryana",
+        "material": "Semiconductor",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Bosch India",
+        "tier": "Tier1",
+        "location": "Bengaluru, Karnataka",
+        "material": "Semiconductor",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Pricol",
+        "tier": "Tier1",
+        "location": "Coimbatore, Tamil Nadu",
+        "material": "Semiconductor",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Endurance Technologies",
+        "tier": "Tier1",
+        "location": "Aurangabad, Maharashtra",
+        "material": "Aluminium",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Sharda Motor Industries",
+        "tier": "Tier1",
+        "location": "New Delhi, Delhi",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "MRF Tyres",
+        "tier": "Tier1",
+        "location": "Chennai, Tamil Nadu",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Apollo Tyres",
+        "tier": "Tier1",
+        "location": "Thrissur, Kerala",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      }
+    ],
+    "risk_trail": "[1] TRIGGER: logistics disruption in India (MEDIUM severity, 2-week estimated duration)\n[2] SUPPLY EXPOSURE: 0 supplier(s) directly in India (none identified in our supplier database). Low-substitutability suppliers at risk: Jay Bharat Maruti, Krishna Maruti.\n[3] MATERIALS IMPACTED: Steel & Sheet Metal (cost share 18%, risk score 0.42); Argon Co2 Welding Gas (cost share 30%, risk score 0.40); Tin Solder Electronics (cost share 7%, risk score 0.40). Propagation traced via MSIL knowledge graph (189 nodes, 1062 edges).\n[4] PLANT EXPOSURE: Gurugram: 4.7% capacity at risk (200K annual capacity); Manesar: 4.7% capacity at risk (550K annual capacity); Hansalpur: 4.7% capacity at risk (750K annual capacity). Capacity at risk is proportional to each plant's dependency on the affected material mix.\n[5] FINANCIAL QUANTIFICATION: Monte Carlo (10,000 trials) → Base Case: ₹160 Cr revenue / 2,392 units at risk; Adverse Scenario: ₹269 Cr / 4,032 units; EBITDA sensitivity: ₹21 Cr (base case).",
+    "risk_areas": [
+      {
+        "area": "Supply — Steel & Sheet Metal",
+        "rating": "MEDIUM",
+        "evidence": "18% of MSIL material cost. 3-wk safety stock. No pre-qualified alternate: Jay Bharat Maruti, Krishna Maruti."
+      },
+      {
+        "area": "Supply — Argon Co2 Welding Gas",
+        "rating": "MEDIUM",
+        "evidence": "30% of MSIL material cost. 3-wk safety stock."
+      },
+      {
+        "area": "Supply — Tin Solder Electronics",
+        "rating": "MEDIUM",
+        "evidence": "7% of MSIL material cost. 1-wk buffer (JIT — most vulnerable)."
+      },
+      {
+        "area": "Supply — Aluminium Components",
+        "rating": "LOW",
+        "evidence": "8% of MSIL material cost. 3-wk safety stock."
+      },
+      {
+        "area": "Supplier Geographic Exposure",
+        "rating": "LOW",
+        "evidence": "No Tier-1 suppliers based in India. Risk is via freight routes and commodity pricing only."
+      },
+      {
+        "area": "Supply Substitutability",
+        "rating": "HIGH",
+        "evidence": "2 supplier(s) rated LOW substitutability — no pre-qualified alternate: Jay Bharat Maruti, Krishna Maruti. A disruption here cannot be rerouted without a qualification lead time of 3–6 months."
+      },
+      {
+        "area": "Customer Demand",
+        "rating": "NONE",
+        "evidence": "Supply-side event only. Retail buyer demand in India is unaffected — the India disruption does not alter purchasing decisions."
+      },
+      {
+        "area": "Emergency Procurement Cost",
+        "rating": "MEDIUM",
+        "evidence": "Spot purchases to cover 2-week gap estimated at 10–15% premium over contracted price. Pre-approved budget needed within 48 hours to avoid production stoppage."
+      }
+    ],
+    "quant_logic": "STEP 1 — Monthly units at risk by plant (deterministic base, before Monte Carlo):\n  Gurugram: 200K/yr ÷ 12 = 16,666/mo × 4.7% risk index = 787 units/month\n  Manesar: 550K/yr ÷ 12 = 45,833/mo × 4.7% risk index = 2,165 units/month\n  Hansalpur: 750K/yr ÷ 12 = 62,500/mo × 4.7% risk index = 2,931 units/month\n  Kharkhoda: 500K/yr ÷ 12 = 41,666/mo × 3.4% risk index = 1,427 units/month\n  Total monthly base: 7,310 units/month\n\nSTEP 2 — Monte Carlo Base Case over 2-week disruption (10,000 trials):\n  Monthly base: 7,310 units/mo × 0.46 months (2 wks / 4.33)\n  Applied: severity distribution + partial-supply probability + substitution relief\n  Base Case result: 2,392 units at risk  [0.33x ratio vs monthly base x duration]\n\nSTEP 3 — Revenue conversion (Base Case):\n  2,392 units × Rs.6.68L avg revenue/vehicle (MSIL FY25) = Rs.160 Cr\n  = 0.11% of MSIL annual revenue (Rs.1,45,000 Cr base)\n\nSTEP 4 — EBITDA sensitivity (Base Case):\n  Rs.160 Cr × 13.3% EBITDA margin (FY25 reported) = Rs.21 Cr profit at risk\n\nSTEP 5 — Adverse scenario stress (1-in-10 downside):\n  4,031 units | Rs.269 Cr | 1.69x base case\n  (Stress factor: longer disruption, broader supply failure, spot-price spike)",
+    "vehicle_impact": [
+      {
+        "plant": "Hansalpur (Gujarat)",
+        "models": "Jimny, Fronx, Baleno, Grand Vitara",
+        "annual_capacity": 750000,
+        "units_at_risk": 2931,
+        "pct_capacity": 4.7,
+        "revenue_cr": 64
+      },
+      {
+        "plant": "Manesar (Haryana)",
+        "models": "Baleno, Brezza, Grand Vitara, Ertiga, XL6",
+        "annual_capacity": 550000,
+        "units_at_risk": 2165,
+        "pct_capacity": 4.7,
+        "revenue_cr": 47
+      },
+      {
+        "plant": "Kharkhoda (Haryana)",
+        "models": "Brezza, Victoris (public reports; exact line mix to confirm)",
+        "annual_capacity": 500000,
+        "units_at_risk": 1427,
+        "pct_capacity": 3.4,
+        "revenue_cr": 31
+      },
+      {
+        "plant": "Gurugram (Haryana)",
+        "models": "Alto K10, S-Presso, WagonR, Swift, Dzire",
+        "annual_capacity": 200000,
+        "units_at_risk": 787,
+        "pct_capacity": 4.7,
+        "revenue_cr": 17
+      }
+    ],
+    "radar_scores": {
+      "Energy / Fuel": 0.4,
+      "Logistics": 0.55,
+      "Commodity\nPrices": 0.42,
+      "Supplier\nExposure": 0.55,
+      "Demand\nImpact": 0.1,
+      "FX / Financial": 0.2,
+      "Regulatory": 0.15
+    },
+    "consequence_ribbon": {
+      "mode": "risk",
+      "unit": "Rs. Cr",
+      "title": "Consequence Ribbon - Where Impact Concentrates",
+      "subtitle": "Ribbon width is proportional to estimated base-case revenue at risk.",
+      "nodes": [
+        {
+          "id": "event",
+          "label": "Event trigger",
+          "stage": "Event",
+          "color": "#003087"
+        },
+        {
+          "id": "impact",
+          "label": "Impact Rs.160 Cr",
+          "stage": "Financial impact",
+          "color": "#c0392b"
+        },
+        {
+          "id": "mat_1",
+          "label": "Steel & Sheet Metal",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_1_1",
+          "label": "Jay Bharat Maruti",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "plant_1",
+          "label": "Hansalpur (Gujarat)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_2",
+          "label": "Manesar (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_3",
+          "label": "Kharkhoda (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_4",
+          "label": "Gurugram (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "s_1_2",
+          "label": "Krishna Maruti",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_2",
+          "label": "Argon Co2 Welding Gas",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_2_1",
+          "label": "Argon Co2 Welding Gas suppl...",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_3",
+          "label": "Tin Solder Electronics",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_3_1",
+          "label": "Bosch India",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "s_3_2",
+          "label": "Denso India",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_4",
+          "label": "Aluminium Components",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_4_1",
+          "label": "Endurance Technologies",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        }
+      ],
+      "links": [
+        {
+          "source": "event",
+          "target": "mat_1",
+          "value": 50.411134020618555,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Steel & Sheet Metal: Rs.50 Cr share, risk score 0.42"
+        },
+        {
+          "source": "mat_1",
+          "target": "s_1_1",
+          "value": 25.205567010309277,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "LOW substitutability means production risk rises quickly if supply slips."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_1",
+          "value": 10.145637035596186,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_2",
+          "value": 7.450702198015949,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_3",
+          "value": 4.914292939116903,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_4",
+          "value": 2.694934837580237,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "mat_1",
+          "target": "s_1_2",
+          "value": 25.205567010309277,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "LOW substitutability means production risk rises quickly if supply slips."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_1",
+          "value": 10.145637035596186,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_2",
+          "value": 7.450702198015949,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_3",
+          "value": 4.914292939116903,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_4",
+          "value": 2.694934837580237,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_2",
+          "value": 79.07628865979382,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Argon Co2 Welding Gas: Rs.79 Cr share, risk score 0.40"
+        },
+        {
+          "source": "mat_2",
+          "target": "s_2_1",
+          "value": 79.07628865979382,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Internal supplier master/BOM is needed to confirm exact supplier linkage."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_1",
+          "value": 31.82944952343902,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_2",
+          "value": 23.37475199377553,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_3",
+          "value": 15.417389612915775,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_4",
+          "value": 8.45469752966349,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_3",
+          "value": 18.451134020618557,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Tin Solder Electronics: Rs.18 Cr share, risk score 0.40"
+        },
+        {
+          "source": "mat_3",
+          "target": "s_3_1",
+          "value": 9.225567010309279,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Material category is activated by this scenario; supplier is a named public-data proxy."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_1",
+          "value": 3.7134357777345524,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_2",
+          "value": 2.727054399273812,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_3",
+          "value": 1.7986954548401737,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_4",
+          "value": 0.9863813784607405,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "mat_3",
+          "target": "s_3_2",
+          "value": 9.225567010309279,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Material category is activated by this scenario; supplier is a named public-data proxy."
+        },
+        {
+          "source": "s_3_2",
+          "target": "plant_1",
+          "value": 3.7134357777345524,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_3_2",
+          "target": "plant_2",
+          "value": 2.727054399273812,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_3_2",
+          "target": "plant_3",
+          "value": 1.7986954548401737,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_3_2",
+          "target": "plant_4",
+          "value": 0.9863813784607405,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_4",
+          "value": 11.861443298969075,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Aluminium Components: Rs.12 Cr share, risk score 0.23"
+        },
+        {
+          "source": "mat_4",
+          "target": "s_4_1",
+          "value": 11.861443298969075,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Material category is activated by this scenario; supplier is a named public-data proxy."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_1",
+          "value": 4.774417428515854,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_2",
+          "value": 3.5062127990663305,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_3",
+          "value": 2.312608441937367,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_4",
+          "value": 1.2682046294495237,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "plant_1",
+          "target": "impact",
+          "value": 64.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Hansalpur (Gujarat): Rs.64 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_2",
+          "target": "impact",
+          "value": 47.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Manesar (Haryana): Rs.47 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_3",
+          "target": "impact",
+          "value": 31.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Kharkhoda (Haryana): Rs.31 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_4",
+          "target": "impact",
+          "value": 17.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Gurugram (Haryana): Rs.17 Cr estimated base-case exposure."
+        }
+      ]
+    },
+    "generated_at": "2026-09-23 13:55",
+    "engine": "gemini-2.5-flash-lite (Google AI Studio REST)",
+    "raw_text": "EXECUTIVE SUMMARY\nA nationwide truck drivers strike is impacting logistics across India, with goods movement halted for an estimated two weeks. This disruption primarily affects the supply chain, posing a medium risk to MSIL's operations. The modelled impact includes potential production losses and revenue shortfalls.\n\nIMPACT ASSESSMENT\nThe truck drivers strike across India is disrupting the movement of goods from ports and vendors, creating a significant supply chain bottleneck. This event is classified as a medium severity logistics disruption with an estimated duration of two weeks. The primary channel affected is supply, with potential impacts on production continuity at key plants like Gurugram, Manesar, and Hansalpur, each facing approximately 4.7% capacity risk.\n\nThe modelled financial impact for MSIL is estimated at a Base Case revenue loss of estimated ₹159.8 crore, with an Adverse Scenario projecting a loss of estimated ₹269.4 crore. The highest-risk material identified is Steel and Sheet Metal, with a risk score of 0.425, highlighting a critical area for procurement attention.\n\nMITIGATION RECOMMENDATIONS\n• Prepare contingency plans for alternative logistics and transportation routes.\n• Monitor spot prices and supplier lead times for Steel and Sheet Metal closely.\n• Validate internal inventory cover for critical components, especially Steel and Sheet Metal.\n• Engage with key logistics providers to understand their contingency plans and capacity.\n\nWATCHLIST — NEXT 30 DAYS\n• Escalation of strike duration beyond the initial two weeks.\n• Significant increases in spot prices for Steel and Sheet Metal.\n• Any further disruption to port operations or vendor deliveries.\n\nCONFIDENCE AND DATA LIMITATIONS\nThe confidence in this assessment is high, based on the available data and modelling. However, the analysis relies on public data proxies and lacks specific internal details.\n\n• Internal Bill of Materials (BOM) data is not integrated.\n• Specific Tier-2 and Tier-3 supplier locations are not mapped.\n• Real-time commodity and freight rate feeds are not utilized.\n• Confirmed model mix and precise inventory cover are not factored in.",
+    "api_error": "",
+    "api_load": {
+      "prompt_chars": 6550,
+      "max_output_tokens": 1200,
+      "timeout_seconds": 30,
+      "response_time_s": 2.93,
+      "calls_this_assessment": 1
+    }
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "ts": 1782376618.668475,
+  "value": {
+    "executive_summary": "A financial or credit market shock centred on India has triggered a high-rated supply chain risk for MSIL by compressing domestic vehicle demand over an estimated 20-week horizon. Under the base case scenario, the modelled impact is 125,109 units in lost production and ₹8,398 Cr in estimated revenue exposure. Adverse scenario projections reach 200,174 units and ₹13,438 Cr in revenue, with EBITDA sensitivity of approximately ₹863 Cr in the base case.",
+    "impact_assessment": "MSIL's Gurugram, Manesar, Hansalpur facilities are the primary locus of exposure, with Steel & Sheet Metal identified as the highest-risk input material based on graph-propagation across the MSIL knowledge graph (188 nodes, 1026 edges). Key materials at risk include Steel & Sheet Metal, Rubber Components, Paint Shop & Energy. Of these, Jay Bharat Maruti, Krishna Maruti carry LOW substitutability — no pre-qualified alternate source exists, making them the highest-priority escalation point. The event also triggers a demand-side signal, amplifying the overall risk rating beyond the supply channel alone.\n\nMonte Carlo simulation (10,000 trials) translates exposure into 125,109 units (base case) and 200,174 units (adverse scenario) production impact for the disruption window. Up to 23.8% of effective monthly capacity at the most exposed plant is assessed to be at risk at peak. Revenue sensitivity is ₹8,398 Cr (base case) to ₹13,438 Cr (adverse scenario), with EBITDA sensitivity of ₹863 Cr in the base case. Figures are scenario projections based on public data.",
+    "mitigation_recommendations": "IMMEDIATE ACTIONS (0–48 hours)\n  • Escalate to VP-Procurement for Jay Bharat Maruti (Steel), Krishna Maruti (Steel) — substitutability is LOW (no near-term alternate qualified). Determine exact days-of-cover in MSIL's inbound buffer and calculate the date when production is affected if no new shipment arrives.\n  • Logistics to validate that no in-transit shipments from India are stranded. Identify any consignments at Kandla / Mundra port and initiate diversion to alternate port (JNPT / Chennai) if required.\nSHORT-TERM ACTIONS (Week 1–2)\n  • Activate alternate sourcing from Steel Authority of India (SAIL) (Delhi), Tata Steel (Jharkhand) — substitutability is HIGH meaning these suppliers can be ramped up with short lead time. Issue spot purchase orders to cover the 20-week disruption window.\n  • Request Jay Bharat Maruti (Haryana), Krishna Maruti (Haryana), Bharat Forge (Maharashtra) to increase dispatch frequency or release strategic buffer stock on a short-term basis to bridge any supply gap.\n  • Finance to pre-approve emergency procurement budget for spot purchases of Steel & Sheet Metal, Rubber Components, Paint Shop & Energy at up to 15% cost premium over last contracted price. This is cheaper than a production stoppage.\n  • Production Planning to re-sequence the 20-week schedule at Hansalpur and Manesar — prioritise higher-margin models (Grand Vitara, Brezza) and defer entry-level variants if Steel & Sheet Metal allocation is constrained.\nMEDIUM-TERM ACTIONS (1–3 months)\n  • Build safety stock for Steel & Sheet Metal, Rubber Components, Paint Shop & Energy from 20 weeks to 24 weeks at the two most exposed plants. Benchmark against ACMA industry norm of 4–6 weeks for Tier-1 inputs.\n  • Launch RFQ to qualify at least one additional Tier-1 source for Steel — currently Jay Bharat Maruti, Krishna Maruti are the only qualified source(s). Single-source dependency is the primary risk amplifier in this event.\nLONG-TERM / STRUCTURAL ACTIONS (3–12 months)\n  • Dual-sourcing mandate: Procurement policy should require a minimum two qualified sources for all materials classified LOW substitutability. This event exposed 2 such material-supplier pair(s). Target: second source qualified within 6 months for each.\n  • Geographic diversification: Assess share of supply from India-based suppliers for the top-5 critical materials. Where concentration exceeds 50%, develop an out-of-region alternate (e.g. Maharashtra / Tamil Nadu Tier-1 cluster).\n  • Include supply resilience (substitutability score, geographic concentration, days-of-cover) as a mandatory criterion in annual supplier performance reviews.",
+    "watchlist": "• Kandla / Mundra port congestion index — any increase in vessel waiting time signals continued logistics blockage beyond the initial disruption window.\n• MCX Steel (HRC) futures — a sustained >10% move over any 5-trading-day window triggers model re-score and procurement escalation.\n• Tier-1 supplier inventory-cover confirmations for Steel & Sheet Metal, Rubber Components, Paint Shop & Energy — written statements due within 7 days. Flag any supplier reporting <2 weeks cover for immediate escalation.",
+    "confidence_disclosure": "Overall Assessment Confidence: MEDIUM (74/100)\n\nModel is calibrated at 60/60 (100%) on 15 backtest events (5 locked historical + 10 regression) using public data. Key inputs are public proxies; actual outcomes depend on live inventory buffers and procurement decisions not captured in this model.\n• SIAM model-level production data (paywalled at INR 4,400/month) — BSE SEBI LODR filings used as proxy.\n• Bloomberg commodity price feeds — MCX India public historical data used; intraday volatility not captured.\n• Internal MSIL inventory buffer levels — public annual report constants used; actual buffers may differ.\n• Tier-2 and Tier-3 supplier locations in India — not publicly available; sub-tier exposure is not directly modelled.\n\nUpgrade path to HIGH confidence: (1) SIAM subscription, (2) Bloomberg API, (3) internal MSIL supplier database. See PROGRESS.md Way Forward.",
+    "supplier_impact": [
+      {
+        "name": "Jay Bharat Maruti",
+        "tier": "Tier1",
+        "location": "Gurugram, Haryana",
+        "material": "Steel",
+        "substitutability": "LOW",
+        "geo_exposed": false,
+        "risk": "HIGH",
+        "owner": "Procurement",
+        "timing": "0-48 hours",
+        "action": "Escalate single-source risk; identify emergency alternate and qualification lead time.",
+        "why_it_matters": "LOW substitutability means production risk rises quickly if supply slips.",
+        "proof_needed": "Approved alternate source list, current inventory cover, and qualification timeline."
+      },
+      {
+        "name": "Krishna Maruti",
+        "tier": "Tier1",
+        "location": "Gurugram, Haryana",
+        "material": "Steel",
+        "substitutability": "LOW",
+        "geo_exposed": false,
+        "risk": "HIGH",
+        "owner": "Procurement",
+        "timing": "0-48 hours",
+        "action": "Escalate single-source risk; identify emergency alternate and qualification lead time.",
+        "why_it_matters": "LOW substitutability means production risk rises quickly if supply slips.",
+        "proof_needed": "Approved alternate source list, current inventory cover, and qualification timeline."
+      },
+      {
+        "name": "Bharat Forge",
+        "tier": "Tier1",
+        "location": "Pune, Maharashtra",
+        "material": "Steel",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Sharda Motor Industries",
+        "tier": "Tier1",
+        "location": "New Delhi, Delhi",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "MRF Tyres",
+        "tier": "Tier1",
+        "location": "Chennai, Tamil Nadu",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Apollo Tyres",
+        "tier": "Tier1",
+        "location": "Thrissur, Kerala",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Ceat Tyres",
+        "tier": "Tier1",
+        "location": "Mumbai, Maharashtra",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Magna Seating India",
+        "tier": "Tier1",
+        "location": "Pune, Maharashtra",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Machino Plastics",
+        "tier": "Tier1",
+        "location": "Gurugram, Haryana",
+        "material": "Rubber",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Steel Authority of India (SAIL)",
+        "tier": "Tier2_material",
+        "location": "New Delhi, Delhi",
+        "material": "Steel",
+        "substitutability": "HIGH",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      }
+    ],
+    "risk_trail": "[1] TRIGGER: financial or credit market shock in India (HIGH severity, 20-week estimated duration)\n[2] SUPPLY EXPOSURE: 0 supplier(s) directly in India (none identified in our supplier database). Low-substitutability suppliers at risk: Jay Bharat Maruti, Krishna Maruti.\n[3] MATERIALS IMPACTED: Steel & Sheet Metal (cost share 18%, risk score 0.64); Rubber Components (cost share 6%, risk score 0.60); Paint Shop & Energy (cost share 4%, risk score 0.09). Propagation traced via MSIL knowledge graph (188 nodes, 1026 edges).\n[4] PLANT EXPOSURE: Gurugram: 23.8% capacity at risk (200K annual capacity); Manesar: 23.8% capacity at risk (550K annual capacity); Hansalpur: 23.7% capacity at risk (750K annual capacity). Capacity at risk is proportional to each plant's dependency on the affected material mix.\n[5] FINANCIAL QUANTIFICATION: Monte Carlo (10,000 trials) → Base Case: ₹8,398 Cr revenue / 125,109 units at risk; Adverse Scenario: ₹13,438 Cr / 200,174 units; EBITDA sensitivity: ₹863 Cr (base case).",
+    "risk_areas": [
+      {
+        "area": "Supply — Steel & Sheet Metal",
+        "rating": "HIGH",
+        "evidence": "18% of MSIL material cost. 3-wk safety stock. No pre-qualified alternate: Jay Bharat Maruti, Krishna Maruti."
+      },
+      {
+        "area": "Supply — Rubber Components",
+        "rating": "HIGH",
+        "evidence": "6% of MSIL material cost. 4-wk safety stock."
+      },
+      {
+        "area": "Supply — Paint Shop & Energy",
+        "rating": "LOW",
+        "evidence": "4% of MSIL material cost. No buffer — daily delivery required."
+      },
+      {
+        "area": "Supply — Argon Co2 Welding Gas",
+        "rating": "LOW",
+        "evidence": "30% of MSIL material cost. 3-wk safety stock."
+      },
+      {
+        "area": "Supplier Geographic Exposure",
+        "rating": "LOW",
+        "evidence": "No Tier-1 suppliers based in India. Risk is via freight routes and commodity pricing only."
+      },
+      {
+        "area": "Supply Substitutability",
+        "rating": "HIGH",
+        "evidence": "2 supplier(s) rated LOW substitutability — no pre-qualified alternate: Jay Bharat Maruti, Krishna Maruti. A disruption here cannot be rerouted without a qualification lead time of 3–6 months."
+      },
+      {
+        "area": "Production — Gurugram (Haryana)",
+        "rating": "MEDIUM",
+        "evidence": "200K-unit/year plant. 23.8% capacity index exposed = ~3,964 units/month at risk. Makes: Alto K10, S-Presso, WagonR, Swift, Dzire."
+      },
+      {
+        "area": "Production — Manesar (Haryana)",
+        "rating": "MEDIUM",
+        "evidence": "550K-unit/year plant. 23.8% capacity index exposed = ~10,900 units/month at risk. Makes: Baleno, Brezza, Grand Vitara, Ertiga, XL6."
+      },
+      {
+        "area": "Vehicle Model Output",
+        "rating": "HIGH",
+        "evidence": "Most at-risk models: Alto K10, S-Presso, Baleno, Brezza. Dispatch delays expected for 20 weeks. Export orders (if applicable) are also affected."
+      },
+      {
+        "area": "Customer Demand",
+        "rating": "MEDIUM",
+        "evidence": "Event also suppresses retail demand. ~125,109 fewer vehicles estimated over the disruption window."
+      },
+      {
+        "area": "Emergency Procurement Cost",
+        "rating": "MEDIUM",
+        "evidence": "Spot purchases to cover 20-week gap estimated at 10–15% premium over contracted price. Pre-approved budget needed within 48 hours to avoid production stoppage."
+      }
+    ],
+    "quant_logic": "STEP 1 — Monthly units at risk by plant (deterministic base, before Monte Carlo):\n  Gurugram: 200K/yr ÷ 12 = 16,666/mo × 23.8% risk index = 3,964 units/month\n  Manesar: 550K/yr ÷ 12 = 45,833/mo × 23.8% risk index = 10,900 units/month\n  Hansalpur: 750K/yr ÷ 12 = 62,500/mo × 23.7% risk index = 14,820 units/month\n  Total monthly base: 29,684 units/month\n\nSTEP 2 — Monte Carlo Base Case over 20-week disruption (10,000 trials):\n  Monthly base: 29,684 units/mo × 4.62 months (20 wks / 4.33)\n  Applied: severity distribution + partial-supply probability + substitution relief\n  Base Case result: 125,109 units at risk  [4.21x ratio vs monthly base x duration]\n\nSTEP 3 — Revenue conversion (Base Case):\n  125,109 units × Rs.6.68L avg revenue/vehicle (MSIL FY25) = Rs.8398 Cr\n  = 5.79% of MSIL annual revenue (Rs.1,45,000 Cr base)\n\nSTEP 4 — EBITDA sensitivity (Base Case):\n  Rs.8398 Cr × 13.3% EBITDA margin (FY25 reported) = Rs.863 Cr profit at risk\n\nSTEP 5 — Adverse scenario stress (1-in-10 downside):\n  200,174 units | Rs.13438 Cr | 1.60x base case\n  (Stress factor: longer disruption, broader supply failure, spot-price spike)",
+    "vehicle_impact": [
+      {
+        "plant": "Hansalpur (Gujarat)",
+        "models": "Jimny, Fronx, Baleno, Grand Vitara",
+        "annual_capacity": 750000,
+        "units_at_risk": 14820,
+        "pct_capacity": 23.7,
+        "revenue_cr": 4193
+      },
+      {
+        "plant": "Manesar (Haryana)",
+        "models": "Baleno, Brezza, Grand Vitara, Ertiga, XL6",
+        "annual_capacity": 550000,
+        "units_at_risk": 10900,
+        "pct_capacity": 23.8,
+        "revenue_cr": 3084
+      },
+      {
+        "plant": "Gurugram (Haryana)",
+        "models": "Alto K10, S-Presso, WagonR, Swift, Dzire",
+        "annual_capacity": 200000,
+        "units_at_risk": 3964,
+        "pct_capacity": 23.8,
+        "revenue_cr": 1122
+      }
+    ],
+    "radar_scores": {
+      "Energy / Fuel": 0.23,
+      "Logistics": 0.2,
+      "Commodity\nPrices": 0.64,
+      "Supplier\nExposure": 0.55,
+      "Demand\nImpact": 0.9,
+      "FX / Financial": 0.82,
+      "Regulatory": 0.4
+    },
+    "consequence_ribbon": {
+      "mode": "risk",
+      "unit": "Rs. Cr",
+      "title": "Consequence Ribbon - Where Impact Concentrates",
+      "subtitle": "Ribbon width is proportional to estimated base-case revenue at risk.",
+      "nodes": [
+        {
+          "id": "event",
+          "label": "Event trigger",
+          "stage": "Event",
+          "color": "#003087"
+        },
+        {
+          "id": "impact",
+          "label": "Impact Rs.8,398 Cr",
+          "stage": "Financial impact",
+          "color": "#c0392b"
+        },
+        {
+          "id": "mat_1",
+          "label": "Steel & Sheet Metal",
+          "stage": "Material / input",
+          "color": "#ef4444"
+        },
+        {
+          "id": "s_1_1",
+          "label": "Jay Bharat Maruti",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "plant_1",
+          "label": "Hansalpur (Gujarat)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_2",
+          "label": "Manesar (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_3",
+          "label": "Gurugram (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "s_1_2",
+          "label": "Krishna Maruti",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_2",
+          "label": "Rubber Components",
+          "stage": "Material / input",
+          "color": "#ef4444"
+        },
+        {
+          "id": "s_2_1",
+          "label": "Apollo Tyres",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "s_2_2",
+          "label": "Ceat Tyres",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_3",
+          "label": "Paint Shop & Energy",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_3_1",
+          "label": "Paint Shop & Energy supplie...",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_4",
+          "label": "Argon Co2 Welding Gas",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_4_1",
+          "label": "Argon Co2 Welding Gas suppl...",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        }
+      ],
+      "links": [
+        {
+          "source": "event",
+          "target": "mat_1",
+          "value": 5295.324485153519,
+          "color": "rgba(239,68,68,0.30)",
+          "detail": "Steel & Sheet Metal: Rs.5,295 Cr share, risk score 0.64"
+        },
+        {
+          "source": "mat_1",
+          "target": "s_1_1",
+          "value": 2647.6622425767596,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "LOW substitutability means production risk rises quickly if supply slips."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_1",
+          "value": 1321.7820910970775,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_2",
+          "value": 972.1860169194816,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_3",
+          "value": 353.69413456020055,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "mat_1",
+          "target": "s_1_2",
+          "value": 2647.6622425767596,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "LOW substitutability means production risk rises quickly if supply slips."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_1",
+          "value": 1321.7820910970775,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_2",
+          "value": 972.1860169194816,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_3",
+          "value": 353.69413456020055,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_2",
+          "value": 1661.2782698520846,
+          "color": "rgba(239,68,68,0.30)",
+          "detail": "Rubber Components: Rs.1,661 Cr share, risk score 0.60"
+        },
+        {
+          "source": "mat_2",
+          "target": "s_2_1",
+          "value": 830.6391349260423,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Material category is activated by this scenario; supplier is a named public-data proxy."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_1",
+          "value": 414.67673446182823,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_2",
+          "value": 304.9995347198374,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_3",
+          "value": 110.96286574437664,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "mat_2",
+          "target": "s_2_2",
+          "value": 830.6391349260423,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Material category is activated by this scenario; supplier is a named public-data proxy."
+        },
+        {
+          "source": "s_2_2",
+          "target": "plant_1",
+          "value": 414.67673446182823,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_2_2",
+          "target": "plant_2",
+          "value": 304.9995347198374,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_2_2",
+          "target": "plant_3",
+          "value": 110.96286574437664,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_3",
+          "value": 169.63496999934063,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Paint Shop & Energy: Rs.170 Cr share, risk score 0.09"
+        },
+        {
+          "source": "mat_3",
+          "target": "s_3_1",
+          "value": 169.63496999934063,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Internal supplier master/BOM is needed to confirm exact supplier linkage."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_1",
+          "value": 84.68620421564891,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_2",
+          "value": 62.287682757229014,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_3",
+          "value": 22.6610830264627,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_4",
+          "value": 1272.2622749950547,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Argon Co2 Welding Gas: Rs.1,272 Cr share, risk score 0.09"
+        },
+        {
+          "source": "mat_4",
+          "target": "s_4_1",
+          "value": 1272.2622749950547,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Internal supplier master/BOM is needed to confirm exact supplier linkage."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_1",
+          "value": 635.1465316173668,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_2",
+          "value": 467.1576206792176,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_3",
+          "value": 169.95812269847022,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "plant_1",
+          "target": "impact",
+          "value": 4193.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Hansalpur (Gujarat): Rs.4,193 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_2",
+          "target": "impact",
+          "value": 3084.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Manesar (Haryana): Rs.3,084 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_3",
+          "target": "impact",
+          "value": 1122.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Gurugram (Haryana): Rs.1,122 Cr estimated base-case exposure."
+        }
+      ]
+    },
+    "generated_at": "2026-06-25 14:06",
+    "engine": "template_v1 (Gemini fallback)",
+    "api_error": "Gemini call failed (ConnectError); template fallback used.",
+    "api_load": {
+      "prompt_chars": 0,
+      "max_output_tokens": 0,
+      "timeout_seconds": 30,
+      "calls_this_assessment": 1
+    }
+  }
+}

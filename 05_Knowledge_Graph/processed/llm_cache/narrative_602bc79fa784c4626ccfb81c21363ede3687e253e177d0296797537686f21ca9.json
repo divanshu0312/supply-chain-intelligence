@@ -1,0 +1,50 @@
+{
+  "ts": 1782907607.688022,
+  "value": {
+    "executive_summary": "A commodity price shock centred on India has triggered a medium-rated supply chain risk for MSIL by disrupting inbound material supply over an estimated 4-week horizon. Under the base case scenario, the modelled impact is 1,000 units in lost production and ₹100 Cr in estimated revenue exposure. Adverse scenario projections reach 2,000 units and ₹200 Cr in revenue, with EBITDA sensitivity of approximately ₹10 Cr in the base case.",
+    "impact_assessment": "MSIL's MSIL primary facilities facilities are the primary locus of exposure, with steel identified as the highest-risk input material based on graph-propagation across the MSIL knowledge graph (0 nodes, 0 edges). Key materials at risk include steel. The risk pathway is primarily through the supply channel; retail demand is not directly impacted by this event type.\n\nMonte Carlo simulation (10,000 trials) translates exposure into 1,000 units (base case) and 2,000 units (adverse scenario) production impact for the disruption window. Up to 0% of effective monthly capacity at the most exposed plant is assessed to be at risk at peak. Revenue sensitivity is ₹100 Cr (base case) to ₹200 Cr (adverse scenario), with EBITDA sensitivity of ₹10 Cr in the base case. Figures are scenario projections based on public data.",
+    "mitigation_recommendations": "IMMEDIATE ACTIONS (0–48 hours)\n  • Activate secondary or domestic steel suppliers outside India for spot procurement to reduce geographic concentration.\nSHORT-TERM ACTIONS (Week 1–2)\n  • Convene cross-functional task force (Procurement, Logistics, Finance) within 48 hours to review Tier-1 exposure in India.\n  • Finance to pre-approve emergency procurement budget for spot purchases at up to 15% cost premium.\nMEDIUM-TERM ACTIONS (1–3 months)\n  • Build safety stock for steel to 8 weeks at key plants.\nLONG-TERM / STRUCTURAL ACTIONS (3–12 months)\n  • Implement dual-sourcing policy for all LOW-substitutability materials; target second source qualified within 6 months.",
+    "watchlist": "• Official government announcements from India on duration and scope of the commodity price shock.\n• MCX Steel (HRC) futures — >10% upward move triggers model re-score.\n• Tier-1 supplier inventory-cover confirmations for steel due by 08 Jul 2026.",
+    "confidence_disclosure": "Overall Assessment Confidence: MEDIUM (68/100)\n\nModel is calibrated at 60/60 (100%) on 15 backtest events (5 locked historical + 10 regression) using public data. Key inputs are public proxies; actual outcomes depend on live inventory buffers and procurement decisions not captured in this model.\n• SIAM model-level production data (paywalled at INR 4,400/month) — BSE SEBI LODR filings used as proxy.\n• Bloomberg commodity price feeds — MCX India public historical data used; intraday volatility not captured.\n• Internal MSIL inventory buffer levels — public annual report constants used; actual buffers may differ.\n• Tier-2 and Tier-3 supplier locations in India — not publicly available; sub-tier exposure is not directly modelled.\n\nUpgrade path to HIGH confidence: (1) SIAM subscription, (2) Bloomberg API, (3) internal MSIL supplier database. See PROGRESS.md Way Forward.",
+    "supplier_impact": [],
+    "risk_trail": "[1] TRIGGER: commodity price shock in India (MEDIUM severity, 4-week estimated duration)\n[2] SUPPLY EXPOSURE: 0 supplier(s) directly in India (none identified in our supplier database). No low-substitutability exposure identified.\n[3] MATERIALS IMPACTED: steel. Propagation traced via MSIL knowledge graph (0 nodes, 0 edges).\n[4] PLANT EXPOSURE: MSIL primary facilities. Capacity at risk is proportional to each plant's dependency on the affected material mix.\n[5] FINANCIAL QUANTIFICATION: Monte Carlo (10,000 trials) → Base Case: ₹100 Cr revenue / 1,000 units at risk; Adverse Scenario: ₹200 Cr / 2,000 units; EBITDA sensitivity: ₹10 Cr (base case).",
+    "risk_areas": [
+      {
+        "area": "Supplier Geographic Exposure",
+        "rating": "LOW",
+        "evidence": "No Tier-1 suppliers based in India. Risk is via freight routes and commodity pricing only."
+      },
+      {
+        "area": "Customer Demand",
+        "rating": "NONE",
+        "evidence": "Supply-side event only. Retail buyer demand in India is unaffected — the India disruption does not alter purchasing decisions."
+      },
+      {
+        "area": "Emergency Procurement Cost",
+        "rating": "MEDIUM",
+        "evidence": "Spot purchases to cover 4-week gap estimated at 10–15% premium over contracted price. Pre-approved budget needed within 48 hours to avoid production stoppage."
+      }
+    ],
+    "quant_logic": "STEP 1 — Monthly units at risk by plant (deterministic base, before Monte Carlo):\n  Total monthly base: 0 units/month\n\nSTEP 2 — Monte Carlo Base Case over 4-week disruption (10,000 trials):\n  Monthly base: 0 units/mo × 0.92 months (4 wks / 4.33)\n  Applied: severity distribution + partial-supply probability + substitution relief\n  Base Case result: 1,000 units at risk  [n/a ratio vs monthly base x duration]\n\nSTEP 3 — Revenue conversion (Base Case):\n  1,000 units × Rs.6.68L avg revenue/vehicle (MSIL FY25) = Rs.100 Cr\n  = 0.10% of MSIL annual revenue (Rs.1,45,000 Cr base)\n\nSTEP 4 — EBITDA sensitivity (Base Case):\n  Rs.100 Cr × 13.3% EBITDA margin (FY25 reported) = Rs.10 Cr profit at risk\n\nSTEP 5 — Adverse scenario stress (1-in-10 downside):\n  2,000 units | Rs.200 Cr | 2.00x base case\n  (Stress factor: longer disruption, broader supply failure, spot-price spike)",
+    "vehicle_impact": [],
+    "radar_scores": {
+      "Energy / Fuel": 0.15,
+      "Logistics": 0.2,
+      "Commodity\nPrices": 0.8,
+      "Supplier\nExposure": 0.17,
+      "Demand\nImpact": 0.1,
+      "FX / Financial": 0.55,
+      "Regulatory": 0.15
+    },
+    "consequence_ribbon": {},
+    "generated_at": "2026-07-01 17:36",
+    "engine": "template_v1 (Gemini fallback)",
+    "api_error": "Gemini call failed (URLError); template fallback used.",
+    "api_load": {
+      "prompt_chars": 0,
+      "max_output_tokens": 0,
+      "timeout_seconds": 30,
+      "calls_this_assessment": 1
+    }
+  }
+}

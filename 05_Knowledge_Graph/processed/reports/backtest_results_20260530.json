@@ -1,0 +1,171 @@
+{
+  "total_score": 60,
+  "max_score": 60,
+  "cases": [
+    {
+      "case_id": "BT-001",
+      "name": "COVID-19 National Lockdown",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Magnitude: P50 units=353,349 vs min=60",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-002",
+      "name": "Global Semiconductor Shortage",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Magnitude: P50 units=331,658 vs min=50,000",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-003",
+      "name": "NBFC / IL&FS Credit Crisis",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Magnitude: criteria met (demand-side event)",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-004",
+      "name": "Russia-Ukraine War \u2014 Commodity Spike",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Magnitude: criteria met (demand-side event)",
+        "PASS Entities: ['palladium'] found in top materials",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-005",
+      "name": "Manesar Plant Labor Violence",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Magnitude: criteria met (demand-side event)",
+        "PASS Entities: no specific material requirement",
+        "PASS Manesar RSI=0.750"
+      ]
+    },
+    {
+      "case_id": "BT-006",
+      "name": "Red Sea Houthi Shipping Disruption",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Revenue: P50 Rs.2355.0 Cr >= min Rs.200 Cr",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-007",
+      "name": "RBI Repo Rate Cut 100bps \u2014 Positive Demand",
+      "score": 4,
+      "notes": [
+        "PASS Channel: demand_opportunity == expected demand_opportunity",
+        "PASS Magnitude: criteria met (demand-side event)",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-008",
+      "name": "India GST Cut Sub-4m Cars \u2014 Positive Demand",
+      "score": 4,
+      "notes": [
+        "PASS Channel: demand_opportunity == expected demand_opportunity",
+        "PASS Uplift: Rs.32650.1 Cr >= min Rs.1000 Cr",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-009",
+      "name": "Myanmar Coup \u2014 Zero MSIL Impact",
+      "score": 4,
+      "notes": [
+        "PASS Channel: no_material_impact == expected no_material_impact",
+        "PASS Magnitude: criteria met (demand-side event)",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-010",
+      "name": "India Inflation CPI 8% Demand Squeeze",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Revenue: P50 Rs.8010.4 Cr >= min Rs.500 Cr",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-011",
+      "name": "Renesas Naka Semiconductor Fab Fire Japan",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Revenue: P50 Rs.6739.4 Cr >= min Rs.500 Cr",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-012",
+      "name": "Honda India Market Exit \u2014 Positive MSIL",
+      "score": 4,
+      "notes": [
+        "PASS Channel: demand_opportunity == expected demand_opportunity",
+        "PASS Magnitude: criteria met (demand-side event)",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-013",
+      "name": "Haryana Flash Flood Manesar Plants",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Magnitude: criteria met (demand-side event)",
+        "PASS Entities: no specific material requirement",
+        "PASS Manesar RSI=0.637"
+      ]
+    },
+    {
+      "case_id": "BT-014",
+      "name": "COVID-19 National Lockdown Demand Collapse",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Revenue: P50 Rs.23720.2 Cr >= min Rs.3000 Cr",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    },
+    {
+      "case_id": "BT-015",
+      "name": "OPEC+ Oil Spike India Petrol Rise",
+      "score": 4,
+      "notes": [
+        "PASS Direction: negative impact predicted (channel=supply)",
+        "PASS Revenue: P50 Rs.4898.4 Cr >= min Rs.300 Cr",
+        "PASS Entities: no specific material requirement",
+        "PASS Plant specificity: criteria met"
+      ]
+    }
+  ]
+}

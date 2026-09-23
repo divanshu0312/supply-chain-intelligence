@@ -1,0 +1,38 @@
+# MSIL Supply Chain Intelligence System - Dashboard Runtime Dependencies
+# Install: pip install -r requirements.txt
+# Python 3.10-3.12 recommended on Windows/company laptops.
+# No OS-level/native binary tools are required for the dashboard or PDF export.
+# Optional model retraining/data recollection packages are in requirements-advanced-ml.txt.
+
+# ── Data & ML core ─────────────────────────────────────────
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+networkx>=3.1
+
+# ── Forecast consumption ───────────────────────────────────
+# The dashboard reads precomputed forecast CSVs. Prophet/PyTorch training
+# dependencies are optional and kept out of the default Windows setup.
+
+# ── Visualisation & Dashboard ──────────────────────────────
+streamlit>=1.35
+plotly>=5.18
+matplotlib>=3.7
+
+# ── PDF generation ─────────────────────────────────────────
+reportlab>=4.1
+pypdf>=4.0
+pdfplumber>=0.10
+
+# ── Data fetching ──────────────────────────────────────────
+requests>=2.31
+yfinance>=0.2           # commodity price fallback
+
+# ── LLM narrative/classification ───────────────────────────
+# System still works without GOOGLE_API_KEY, but installing this lets Gemini
+# activate as soon as the key is present in .env or the environment.
+google-genai>=1.0
+
+# ── Web scraping / model retraining ────────────────────────
+# See requirements-advanced-ml.txt when refreshing raw data or retraining models.

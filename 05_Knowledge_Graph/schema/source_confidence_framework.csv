@@ -1,0 +1,5 @@
+confidence_level,score,definition,examples
+High,0.90,"Official, directly observed, or explicitly stated by the entity/source.","MSIL annual report; official PPAC dataset; World Bank Pink Sheet; statutory filings."
+Medium,0.65,"Credible but indirect, aggregated, or not specific to MSIL.","SIAM/FADA releases; ACMA directory; UN Comtrade HS-code imports; supplier annual reports."
+Low,0.40,"Public-web inference or category-level assumption requiring validation.","Supplier category inferred from website; material dependency inferred from product type."
+Unknown,0.20,"Unverified, stale, or placeholder assumption.","Uncited web claim; unmatched scraped record; manually entered assumption."

@@ -1,0 +1,10 @@
+edge_type,from_node,to_node,required_properties,description
+AFFECTS_COMMODITY,Event,Commodity,"direction,lag_days,impact_strength,confidence","Event can move a commodity price or availability."
+COMMODITY_FEEDS_MATERIAL,Commodity,Material,"dependency_strength,substitutability,confidence","Commodity affects MSIL-relevant material/input category."
+MATERIAL_USED_BY_SUPPLIER_CATEGORY,Material,SupplierCategory,"usage_strength,confidence","Supplier category depends on this material."
+SUPPLIER_CATEGORY_AFFECTS_PLANT,SupplierCategory,Plant,"criticality,confidence","Supplier category disruption can affect plant operations."
+PLANT_PRODUCES_MODEL,Plant,VehicleModel,"production_relevance,confidence","Plant is publicly linked to model or model family."
+EVENT_DISRUPTS_GEOGRAPHY,Event,Geography,"severity,duration_estimate,confidence","Event disrupts country/state/route/port/chokepoint."
+GEOGRAPHY_AFFECTS_COMMODITY,Geography,Commodity,"exposure_type,confidence","Geography matters for production, trade, routing, or pricing."
+EVENT_AFFECTS_DEMAND,Event,VehicleModel,"direction,elasticity_assumption,confidence","Event can alter customer demand for vehicle category."
+IMPACT_RECOMMENDS_ACTION,ImpactChannel,Action,"priority,time_horizon","Impact channel maps to operational response."

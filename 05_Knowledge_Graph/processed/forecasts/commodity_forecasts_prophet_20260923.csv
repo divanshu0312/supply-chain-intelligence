@@ -1,0 +1,109 @@
+forecast_date,commodity,price_p50,price_p10,price_p90,model
+2026-11-01,"Crude oil, average",108.4644,80.6975,136.2313,local_pinksheet_fallback
+2026-12-01,"Crude oil, average",117.1416,74.7318,159.5513,local_pinksheet_fallback
+2027-01-01,"Crude oil, average",126.5129,70.4164,182.6093,local_pinksheet_fallback
+2027-02-01,"Crude oil, average",136.6339,66.6773,206.5905,local_pinksheet_fallback
+2027-03-01,"Crude oil, average",147.5646,63.0937,232.0355,local_pinksheet_fallback
+2027-04-01,"Crude oil, average",159.3698,59.4339,259.3057,local_pinksheet_fallback
+2027-05-01,"Crude oil, average",172.1194,55.5408,288.6979,local_pinksheet_fallback
+2027-06-01,"Crude oil, average",185.8889,51.291,320.4869,local_pinksheet_fallback
+2027-07-01,"Crude oil, average",200.76,46.5763,354.9437,local_pinksheet_fallback
+2027-08-01,"Crude oil, average",216.8208,41.295,392.3466,local_pinksheet_fallback
+2027-09-01,"Crude oil, average",234.1665,35.346,432.987,local_pinksheet_fallback
+2027-10-01,"Crude oil, average",252.8998,30.129,477.1739,local_pinksheet_fallback
+2026-11-01,"Natural gas, US",2.6956,2.0055,3.3857,local_pinksheet_fallback
+2026-12-01,"Natural gas, US",2.48,1.5821,3.3778,local_pinksheet_fallback
+2027-01-01,"Natural gas, US",2.2816,1.2699,3.2932,local_pinksheet_fallback
+2027-02-01,"Natural gas, US",2.099,1.0243,3.1737,local_pinksheet_fallback
+2027-03-01,"Natural gas, US",1.9311,0.879,3.0365,local_pinksheet_fallback
+2027-04-01,"Natural gas, US",1.7766,0.879,2.8907,local_pinksheet_fallback
+2027-05-01,"Natural gas, US",1.6345,0.879,2.7416,local_pinksheet_fallback
+2027-06-01,"Natural gas, US",1.5037,0.879,2.5925,local_pinksheet_fallback
+2027-07-01,"Natural gas, US",1.3834,0.879,2.4459,local_pinksheet_fallback
+2027-08-01,"Natural gas, US",1.2728,0.879,2.3031,local_pinksheet_fallback
+2027-09-01,"Natural gas, US",1.1709,0.879,2.1651,local_pinksheet_fallback
+2027-10-01,"Natural gas, US",1.0773,0.879,2.0326,local_pinksheet_fallback
+2026-11-01,Copper,14626.6452,10882.224,18371.0664,local_pinksheet_fallback
+2026-12-01,Copper,15796.7768,10077.7327,21515.8209,local_pinksheet_fallback
+2027-01-01,Copper,17060.519,9495.7994,24625.2385,local_pinksheet_fallback
+2027-02-01,Copper,18425.3605,8991.5759,27859.145,local_pinksheet_fallback
+2027-03-01,Copper,19899.3893,8508.3142,31290.4644,local_pinksheet_fallback
+2027-04-01,Copper,21491.3405,8014.779,34967.9019,local_pinksheet_fallback
+2027-05-01,Copper,23210.6477,7489.7897,38931.5057,local_pinksheet_fallback
+2027-06-01,Copper,25067.4995,6916.691,43218.308,local_pinksheet_fallback
+2027-07-01,Copper,27072.8995,6280.9127,47864.8863,local_pinksheet_fallback
+2027-08-01,Copper,29238.7314,5568.7187,52908.7442,local_pinksheet_fallback
+2027-09-01,Copper,31577.8299,4766.4857,58389.1742,local_pinksheet_fallback
+2027-10-01,Copper,34104.0563,4062.957,64347.875,local_pinksheet_fallback
+2026-11-01,Aluminum,3959.388,2945.7847,4972.9913,local_pinksheet_fallback
+2026-12-01,Aluminum,4276.139,2728.0113,5824.2667,local_pinksheet_fallback
+2027-01-01,Aluminum,4618.2302,2570.4838,6665.9765,local_pinksheet_fallback
+2027-02-01,Aluminum,4987.6886,2433.992,7541.3851,local_pinksheet_fallback
+2027-03-01,Aluminum,5386.7037,2303.1746,8470.2328,local_pinksheet_fallback
+2027-04-01,Aluminum,5817.64,2169.5761,9465.7038,local_pinksheet_fallback
+2027-05-01,Aluminum,6283.0512,2027.4631,10538.6392,local_pinksheet_fallback
+2027-06-01,Aluminum,6785.6952,1872.3271,11699.0634,local_pinksheet_fallback
+2027-07-01,Aluminum,7328.5509,1700.2238,12956.8779,local_pinksheet_fallback
+2027-08-01,Aluminum,7914.8349,1507.4351,14322.2348,local_pinksheet_fallback
+2027-09-01,Aluminum,8548.0217,1290.2731,15805.7704,local_pinksheet_fallback
+2027-10-01,Aluminum,9231.8635,1099.83,17418.7724,local_pinksheet_fallback
+2026-11-01,Nickel,19722.4122,14673.4747,24771.3497,local_pinksheet_fallback
+2026-12-01,Nickel,20683.7339,13195.4224,28172.0455,local_pinksheet_fallback
+2027-01-01,Nickel,21691.913,12073.6102,31310.2158,local_pinksheet_fallback
+2027-02-01,Nickel,22749.2333,11101.6259,34396.8408,local_pinksheet_fallback
+2027-03-01,Nickel,23858.0902,10200.9225,37515.2579,local_pinksheet_fallback
+2027-04-01,Nickel,25020.9956,9331.0956,40710.8957,local_pinksheet_fallback
+2027-05-01,Nickel,26240.5841,8467.5128,44013.6554,local_pinksheet_fallback
+2027-06-01,Nickel,27519.6185,7593.2862,47445.9508,local_pinksheet_fallback
+2027-07-01,Nickel,28860.9964,6695.7512,51026.2416,local_pinksheet_fallback
+2027-08-01,Nickel,30267.7565,5764.7037,54770.8094,local_pinksheet_fallback
+2027-09-01,Nickel,31743.0858,5641.731,58694.7415,local_pinksheet_fallback
+2027-10-01,Nickel,33290.3265,5641.731,62812.5213,local_pinksheet_fallback
+2026-11-01,Zinc,3760.884,2798.0977,4723.6703,local_pinksheet_fallback
+2026-12-01,Zinc,4061.7547,2591.2424,5532.267,local_pinksheet_fallback
+2027-01-01,Zinc,4386.6951,2441.6125,6331.7777,local_pinksheet_fallback
+2027-02-01,Zinc,4737.6307,2311.9638,7163.2976,local_pinksheet_fallback
+2027-03-01,Zinc,5116.6412,2187.7049,8045.5775,local_pinksheet_fallback
+2027-04-01,Zinc,5525.9725,2060.8044,8991.1405,local_pinksheet_fallback
+2027-05-01,Zinc,5968.0503,1925.8162,10010.2843,local_pinksheet_fallback
+2027-06-01,Zinc,6445.4943,1778.4579,11112.5306,local_pinksheet_fallback
+2027-07-01,Zinc,6961.1338,1614.983,12307.2846,local_pinksheet_fallback
+2027-08-01,Zinc,7518.0245,1431.8598,13604.1892,local_pinksheet_fallback
+2027-09-01,Zinc,8119.4665,1225.5852,15013.3478,local_pinksheet_fallback
+2027-10-01,Zinc,8769.0238,1044.69,16545.4819,local_pinksheet_fallback
+2026-11-01,Lead,2006.2968,1492.6848,2519.9088,local_pinksheet_fallback
+2026-12-01,Lead,2021.2239,1289.4627,2752.9851,local_pinksheet_fallback
+2027-01-01,Lead,2036.262,1133.3732,2939.1508,local_pinksheet_fallback
+2027-02-01,Lead,2051.412,1001.0891,3101.735,local_pinksheet_fallback
+2027-03-01,Lead,2066.6748,883.6411,3249.7084,local_pinksheet_fallback
+2027-04-01,Lead,2082.0511,776.4606,3387.6415,local_pinksheet_fallback
+2027-05-01,Lead,2097.5417,676.8508,3518.2326,local_pinksheet_fallback
+2027-06-01,Lead,2113.1477,597.444,3643.23,local_pinksheet_fallback
+2027-07-01,Lead,2128.8697,597.444,3763.8417,local_pinksheet_fallback
+2027-08-01,Lead,2144.7088,597.444,3880.9429,local_pinksheet_fallback
+2027-09-01,Lead,2160.6656,597.444,3995.1916,local_pinksheet_fallback
+2027-10-01,Lead,2176.7412,597.444,4107.0971,local_pinksheet_fallback
+2026-11-01,"Rubber, TSR20 **",2.3868,1.7758,2.9978,local_pinksheet_fallback
+2026-12-01,"Rubber, TSR20 **",2.5777,1.6445,3.511,local_pinksheet_fallback
+2027-01-01,"Rubber, TSR20 **",2.784,1.5495,4.0184,local_pinksheet_fallback
+2027-02-01,"Rubber, TSR20 **",3.0067,1.4673,4.5461,local_pinksheet_fallback
+2027-03-01,"Rubber, TSR20 **",3.2472,1.3884,5.106,local_pinksheet_fallback
+2027-04-01,"Rubber, TSR20 **",3.507,1.3079,5.7061,local_pinksheet_fallback
+2027-05-01,"Rubber, TSR20 **",3.7876,1.2222,6.3529,local_pinksheet_fallback
+2027-06-01,"Rubber, TSR20 **",4.0906,1.1287,7.0524,local_pinksheet_fallback
+2027-07-01,"Rubber, TSR20 **",4.4178,1.0249,7.8107,local_pinksheet_fallback
+2027-08-01,"Rubber, TSR20 **",4.7712,0.9087,8.6337,local_pinksheet_fallback
+2027-09-01,"Rubber, TSR20 **",5.1529,0.7778,9.528,local_pinksheet_fallback
+2027-10-01,"Rubber, TSR20 **",5.5652,0.663,10.5004,local_pinksheet_fallback
+2026-11-01,"Iron ore, cfr spot",99.9488,74.3619,125.5357,local_pinksheet_fallback
+2026-12-01,"Iron ore, cfr spot",91.9529,58.6624,125.2434,local_pinksheet_fallback
+2027-01-01,"Iron ore, cfr spot",84.5967,47.0861,122.1072,local_pinksheet_fallback
+2027-02-01,"Iron ore, cfr spot",77.8289,37.9805,117.6773,local_pinksheet_fallback
+2027-03-01,"Iron ore, cfr spot",71.6026,32.592,112.5903,local_pinksheet_fallback
+2027-04-01,"Iron ore, cfr spot",65.8744,32.592,107.1822,local_pinksheet_fallback
+2027-05-01,"Iron ore, cfr spot",60.6045,32.592,101.6526,local_pinksheet_fallback
+2027-06-01,"Iron ore, cfr spot",55.7561,32.592,96.1278,local_pinksheet_fallback
+2027-07-01,"Iron ore, cfr spot",51.2956,32.592,90.6906,local_pinksheet_fallback
+2027-08-01,"Iron ore, cfr spot",47.192,32.592,85.3959,local_pinksheet_fallback
+2027-09-01,"Iron ore, cfr spot",43.4166,32.592,80.2797,local_pinksheet_fallback
+2027-10-01,"Iron ore, cfr spot",39.9433,32.592,75.3654,local_pinksheet_fallback

@@ -1,0 +1,10 @@
+{
+  "event_type": "government_policy_domestic",
+  "geography": "India",
+  "commodity": "",
+  "confidence": "high",
+  "reason": "The event describes a mandatory implementation of E85 in the Indian market, which is a government policy change.",
+  "needs_human_review": false,
+  "source": "llm",
+  "note": "type: commodity_price_shock → government_policy_domestic"
+}

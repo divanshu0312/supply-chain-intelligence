@@ -1,0 +1,2 @@
+date,index_name,value,source_url
+2026-05-23,PLACEHOLDER — No freight data available,,Tried: (1) FRED BDIYINDEX https://fred.stlouisfed.org/graph/fredgraph.csv?id=BDIYINDEX (2) World Bank Pink Sheet freight rows. Both returned no data.

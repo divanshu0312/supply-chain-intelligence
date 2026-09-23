@@ -1,0 +1,23 @@
+# secrets
+.env
+*.env
+!.env.template
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / tools
+.DS_Store
+.matplotlib-cache/
+
+# generated at runtime (the repo ships one sample of each)
+05_Knowledge_Graph/processed/reports/tmp_*.png
+05_Knowledge_Graph/processed/reports/data_refresh_2*.json
+05_Knowledge_Graph/processed/reports/data_refresh_2*.md
+05_Knowledge_Graph/processed/reports/data_refresh_job*
+05_Knowledge_Graph/processed/reports/gdelt_relevant_latest.csv
+05_Knowledge_Graph/raw_data/gdelt_daily/gdelt_recent_*.csv
+05_Knowledge_Graph/processed/reports/MSIL_SC_Assessment_*.pdf

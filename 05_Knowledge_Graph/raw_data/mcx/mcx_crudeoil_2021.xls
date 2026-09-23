@@ -1,0 +1,57 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:x='urn:schemas-microsoft-com:office:excel' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+
+</style>
+<!--[if gte mso 9]>
+
+<![endif]-->
+</head>
+<body>
+<table rules="all" border="1" id="ctl00_cph_InnerContainerRight_C004_rgHDetailsMonth_ctl00" style="width:100%;table-layout:auto;empty-cells:show;">
+	<colgroup>
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+	</colgroup>
+<thead>
+		<tr>
+			<th scope="col">Instrument Type</th><th scope="col">Month</th><th scope="col">Year</th><th scope="col">Segment</th><th scope="col">Commodity</th><th scope="col">Traded Contract(Lots)</th><th scope="col">Total Value (Lacs)</th><th scope="col">Avg Daily Turnover (Lacs)</th><th scope="col">PremiumTurnover Value (Lacs)</th>
+		</tr>
+	</thead><tbody>
+	<tr>
+		<td>FUTCOM</td><td>JAN</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">695851</td><td style="mso-number-format:0\.00;">2637878.01</td><td style="mso-number-format:0\.00;">10184.8571814671814</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>FEB</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1722106</td><td style="mso-number-format:0\.00;">7388418.71</td><td style="mso-number-format:0\.00;">28526.7131660231660</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAR</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">2314136</td><td style="mso-number-format:0\.00;">10478174.16</td><td style="mso-number-format:0\.00;">40456.2708880308880</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>APR</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">2145969</td><td style="mso-number-format:0\.00;">9768590.40</td><td style="mso-number-format:0\.00;">37716.5652509652509</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAY</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1790536</td><td style="mso-number-format:0\.00;">8543866.69</td><td style="mso-number-format:0\.00;">32987.9022779922779</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>JUN</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1294219</td><td style="mso-number-format:0\.00;">6763992.96</td><td style="mso-number-format:0\.00;">26115.8029343629343</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>JUL</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1547494</td><td style="mso-number-format:0\.00;">8355441.74</td><td style="mso-number-format:0\.00;">32260.3928185328185</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>AUG</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1450488</td><td style="mso-number-format:0\.00;">7293984.29</td><td style="mso-number-format:0\.00;">28162.1015057915057</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>SEP</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1180373</td><td style="mso-number-format:0\.00;">6223135.39</td><td style="mso-number-format:0\.00;">24027.5497683397683</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>OCT</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1470332</td><td style="mso-number-format:0\.00;">8867333.90</td><td style="mso-number-format:0\.00;">34236.8104247104247</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>NOV</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1614187</td><td style="mso-number-format:0\.00;">9250980.12</td><td style="mso-number-format:0\.00;">35718.0699613899613</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>DEC</td><td style="mso-number-format:0;">2021</td><td>ENERGY</td><td>CRUDEOIL</td><td style="mso-number-format:0;">1857735</td><td style="mso-number-format:0\.00;">9890313.35</td><td style="mso-number-format:0\.00;">38186.5380308880308</td><td>-</td>
+	</tr>
+	</tbody>
+
+</table></body></html>

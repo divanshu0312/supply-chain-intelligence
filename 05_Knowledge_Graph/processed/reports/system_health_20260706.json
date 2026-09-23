@@ -1,0 +1,271 @@
+{
+  "generated_at": "2026-07-06T18:10:14",
+  "overall_status": "PASS",
+  "counts": {
+    "PASS": 43,
+    "ERROR_FAIL": 0,
+    "WARN": 0
+  },
+  "hard_failures": [],
+  "warnings": [],
+  "checks": [
+    {
+      "name": "Required file: PROGRESS.md",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "PROGRESS.md"
+    },
+    {
+      "name": "Required file: METHODOLOGY.md",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "METHODOLOGY.md"
+    },
+    {
+      "name": "Required file: requirements.txt",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "requirements.txt"
+    },
+    {
+      "name": "Required file: app.py",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "04_Scripts/scripts/app.py"
+    },
+    {
+      "name": "Required file: 26_scoring_engine.py",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "04_Scripts/scripts/26_scoring_engine.py"
+    },
+    {
+      "name": "Required file: 40_reasoning_engine.py",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "04_Scripts/scripts/40_reasoning_engine.py"
+    },
+    {
+      "name": "Required file: 38_board_pdf.py",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "04_Scripts/scripts/38_board_pdf.py"
+    },
+    {
+      "name": "Required file: msil_supply_chain_kg.pkl",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/kg/msil_supply_chain_kg.pkl"
+    },
+    {
+      "name": "Required file: msil_supply_chain_kg.graphml",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/kg/msil_supply_chain_kg.graphml"
+    },
+    {
+      "name": "KG plants",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/kg/nodes/plants.csv"
+    },
+    {
+      "name": "KG plants row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "6 rows"
+    },
+    {
+      "name": "KG vehicle models",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/kg/nodes/vehicle_models.csv"
+    },
+    {
+      "name": "KG vehicle models row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "63 rows"
+    },
+    {
+      "name": "KG materials",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/kg/nodes/materials.csv"
+    },
+    {
+      "name": "KG materials row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "18 rows"
+    },
+    {
+      "name": "KG suppliers",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/kg/nodes/suppliers.csv"
+    },
+    {
+      "name": "KG suppliers row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "36 rows"
+    },
+    {
+      "name": "KG model-material edges",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/kg/edges/model_uses_material.csv"
+    },
+    {
+      "name": "KG model-material edges row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "715 rows"
+    },
+    {
+      "name": "World Bank focus data",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/processed/worldbank_pinksheet_msil_focus.csv"
+    },
+    {
+      "name": "World Bank focus data row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "13,595 rows"
+    },
+    {
+      "name": "PPAC fuel prices",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/processed/ppac_retail_fuel_prices.csv"
+    },
+    {
+      "name": "PPAC fuel prices row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "3,263 rows"
+    },
+    {
+      "name": "MSIL production volumes",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/processed/siam_msil_model_volumes.csv"
+    },
+    {
+      "name": "MSIL production volumes row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "435 rows"
+    },
+    {
+      "name": "FADA retail data",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/processed/fada_msil_retail_monthly.csv"
+    },
+    {
+      "name": "FADA retail data row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "48 rows"
+    },
+    {
+      "name": "USD/INR FX data",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/processed/rbi_inr_usd_2015_2026.csv"
+    },
+    {
+      "name": "USD/INR FX data row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "2,602 rows"
+    },
+    {
+      "name": "Comtrade public preview",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/raw_data/comtrade_india_imports_public.csv"
+    },
+    {
+      "name": "Comtrade public preview row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "60 rows"
+    },
+    {
+      "name": "Freight proxy",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "05_Knowledge_Graph/processed/freight_cost_index.csv"
+    },
+    {
+      "name": "Freight proxy row count",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "1 rows"
+    },
+    {
+      "name": "Knowledge graph scale",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "189 nodes, 1062 edges"
+    },
+    {
+      "name": "Scoring engine",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "rating=LOW, P50=1263.3 Cr"
+    },
+    {
+      "name": "Reasoning engine",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "9 explained connections"
+    },
+    {
+      "name": "GDELT relevance filter",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "Sample high-impact event retained"
+    },
+    {
+      "name": "Restart prompt freshness",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "Reflects Phase 7 completion"
+    },
+    {
+      "name": "Today's live dashboard cache",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "cache_date=20260706"
+    },
+    {
+      "name": "Public data refresh report",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "generated_at=2026-07-06T18:03:45"
+    },
+    {
+      "name": "Gemini API key configuration",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "GOOGLE_API_KEY is configured; runtime network/quota is checked during app use"
+    },
+    {
+      "name": "Today's stress-test report",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "stress_test_20260706.json"
+    },
+    {
+      "name": "Today's extended-validation report",
+      "status": "PASS",
+      "severity": "INFO",
+      "detail": "extended_validation_20260706.csv"
+    }
+  ]
+}

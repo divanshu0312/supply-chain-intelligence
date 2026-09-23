@@ -1,0 +1,44 @@
+edge_id,from_node_type,from_node,to_node_type,to_node,edge_type,exposure_level,weight,rationale
+geo_event_geo_haryana__event_infrastructure_failure,geography,geo_haryana,event_type,event_infrastructure_failure,EXPOSED_TO,HIGH,0.9,Both MSIL plants in Haryana; grid/water/CNG critical; gas failure halts paint shop ovens
+geo_event_geo_haryana__event_labor_disruption,geography,geo_haryana,event_type,event_labor_disruption,EXPOSED_TO,HIGH,0.9,Manesar/Gurugram industrial clusters
+geo_event_geo_haryana__event_agricultural_weather_domestic,geography,geo_haryana,event_type,event_agricultural_weather_domestic,EXPOSED_TO,MEDIUM,0.5,"Rural demand signal, not direct production"
+geo_event_geo_haryana__event_epidemic_health_domestic,geography,geo_haryana,event_type,event_epidemic_health_domestic,EXPOSED_TO,HIGH,0.9,Plant concentration risk
+geo_event_geo_haryana__event_government_policy_domestic,geography,geo_haryana,event_type,event_government_policy_domestic,EXPOSED_TO,HIGH,0.8,"Plant location, regulatory exposure"
+geo_event_geo_haryana__event_commodity_price_shock,geography,geo_haryana,event_type,event_commodity_price_shock,EXPOSED_TO,HIGH,0.7,Gas/CNG price shock directly raises plant energy cost; paint shop oven heating is gas-dependent
+geo_event_geo_haryana__event_company_specific_event,geography,geo_haryana,event_type,event_company_specific_event,EXPOSED_TO,HIGH,0.9,Direct Haryana plant events; supplier fires in Gurugram/Manesar vendor cluster
+geo_event_geo_gujarat__event_natural_disaster,geography,geo_gujarat,event_type,event_natural_disaster,EXPOSED_TO,HIGH,0.8,Cyclone/flood risk for Gujarat plant
+geo_event_geo_gujarat__event_epidemic_health_domestic,geography,geo_gujarat,event_type,event_epidemic_health_domestic,EXPOSED_TO,HIGH,0.8,SMG plant concentration
+geo_event_geo_japan__event_natural_disaster,geography,geo_japan,event_type,event_natural_disaster,EXPOSED_TO,HIGH,0.9,Earthquake risk; Suzuki HQ; Tier-2 parts
+geo_event_geo_japan__event_currency_macro_shock,geography,geo_japan,event_type,event_currency_macro_shock,EXPOSED_TO,HIGH,0.9,JPY/INR rate directly hits royalties
+geo_event_geo_japan__event_technology_shortage,geography,geo_japan,event_type,event_technology_shortage,EXPOSED_TO,HIGH,0.8,Semiconductor + electronics from Japan
+geo_event_geo_china__event_technology_shortage,geography,geo_china,event_type,event_technology_shortage,EXPOSED_TO,HIGH,0.9,90%+ of global semiconductor supply chain
+geo_event_geo_china__event_sanctions_export_control,geography,geo_china,event_type,event_sanctions_export_control,EXPOSED_TO,HIGH,0.85,US-China trade tension; EV material exports
+geo_event_geo_china__event_logistics_disruption,geography,geo_china,event_type,event_logistics_disruption,EXPOSED_TO,HIGH,0.8,Port congestion; shipping chokepoints
+geo_event_geo_middle_east__event_armed_conflict,geography,geo_middle_east,event_type,event_armed_conflict,EXPOSED_TO,HIGH,0.9,Oil supply + MSIL export market
+geo_event_geo_middle_east__event_commodity_price_shock,geography,geo_middle_east,event_type,event_commodity_price_shock,EXPOSED_TO,HIGH,0.9,Crude oil spike from Gulf conflict
+geo_event_geo_russia__event_sanctions_export_control,geography,geo_russia,event_type,event_sanctions_export_control,EXPOSED_TO,HIGH,0.9,Russia = ~40% palladium; sanctions risk
+geo_event_geo_russia__event_armed_conflict,geography,geo_russia,event_type,event_armed_conflict,EXPOSED_TO,HIGH,0.85,Ukraine war; commodity spike
+geo_event_geo_south_africa__event_labor_disruption,geography,geo_south_africa,event_type,event_labor_disruption,EXPOSED_TO,HIGH,0.8,Platinum mines; frequent mine strikes
+geo_event_geo_south_africa__event_natural_disaster,geography,geo_south_africa,event_type,event_natural_disaster,EXPOSED_TO,MEDIUM,0.5,Mine flooding risk
+geo_event_geo_drc_congo__event_armed_conflict,geography,geo_drc_congo,event_type,event_armed_conflict,EXPOSED_TO,HIGH,0.8,Cobalt; supply disruption from conflict
+geo_event_geo_indonesia__event_natural_disaster,geography,geo_indonesia,event_type,event_natural_disaster,EXPOSED_TO,MEDIUM,0.6,Nickel; volcanic/earthquake risk
+geo_event_geo_germany__event_regulatory_tax_change,geography,geo_germany,event_type,event_regulatory_tax_change,EXPOSED_TO,MEDIUM,0.5,Bosch/ZF; EU emission norms affect parts
+geo_event_geo_gujarat__event_logistics_disruption,geography,geo_gujarat,event_type,event_logistics_disruption,EXPOSED_TO,HIGH,0.85,"Mundra port — Japan-origin precision parts (transmissions, ECUs) import gateway; Gujarat supplier (Hindalco, EKC) road freight to Haryana plants"
+geo_event_geo_maharashtra__event_logistics_disruption,geography,geo_maharashtra,event_type,event_logistics_disruption,EXPOSED_TO,HIGH,0.75,"JNPT/Nhava Sheva — secondary auto-parts import port; Pune cluster (Bharat Forge, Endurance) ships to Haryana via NH48/NH-160"
+geo_event_geo_maharashtra__event_labor_disruption,geography,geo_maharashtra,event_type,event_labor_disruption,EXPOSED_TO,MEDIUM,0.6,"Pune auto cluster strikes (Bharat Forge, Endurance); precedent: 2019-2022 auto sector slowdown + component plant stoppages"
+geo_event_geo_jharkhand__event_logistics_disruption,geography,geo_jharkhand,event_type,event_logistics_disruption,EXPOSED_TO,MEDIUM,0.7,SAIL Bokaro + Tata Steel Jamshedpur steel coil supply via DFC Western Corridor and NH-33 to Haryana plants; disruption adds 5-7 day delay
+geo_event_geo_jharkhand__event_natural_disaster,geography,geo_jharkhand,event_type,event_natural_disaster,EXPOSED_TO,LOW,0.4,Flooding in Jamshedpur/Jharkhand belt delays Tata Steel/SAIL steel coil supply to Haryana
+geo_event_geo_tamil_nadu__event_logistics_disruption,geography,geo_tamil_nadu,event_type,event_logistics_disruption,EXPOSED_TO,MEDIUM,0.6,"Chennai port + road freight; MRF/Rane/Pricol ship tyres, steering, instruments to Haryana; Tamil Nadu cyclone risk affects port"
+geo_event_geo_tamil_nadu__event_labor_disruption,geography,geo_tamil_nadu,event_type,event_labor_disruption,EXPOSED_TO,MEDIUM,0.55,"Tamil Nadu auto component cluster (MRF, Rane Group, Pricol); TN auto sector has precedent of plant-level strikes"
+geo_event_geo_india__event_logistics_disruption,geography,geo_india,event_type,event_logistics_disruption,EXPOSED_TO,HIGH,0.85,"National trucker strike, railway disruption, or simultaneous port closure (Mundra + JNPT) halts all-India inbound supply to Haryana plants; NH48 is MSIL's critical domestic freight artery"
+geo_event_geo_japan__event_logistics_disruption,geography,geo_japan,event_type,event_logistics_disruption,EXPOSED_TO,HIGH,0.8,"Nagoya/Osaka port closure (earthquake, typhoon, strike) delays Japan-origin transmissions, ECUs, precision stamping dies; 3-4 week sea transit + 2-3 week buffer stock window"
+geo_event_geo_india__event_financial_credit_shock,geography,geo_india,event_type,event_financial_credit_shock,EXPOSED_TO,HIGH,0.9,NBFC/bank credit; auto loan demand
+geo_event_geo_india__event_demand_shock,geography,geo_india,event_type,event_demand_shock,EXPOSED_TO,HIGH,0.9,Primary MSIL market
+geo_event_geo_india__event_government_policy_domestic,geography,geo_india,event_type,event_government_policy_domestic,EXPOSED_TO,HIGH,0.9,"GST, scrappage, FAME, BS norms"
+geo_event_geo_india__event_agricultural_weather_domestic,geography,geo_india,event_type,event_agricultural_weather_domestic,EXPOSED_TO,HIGH,0.8,Monsoon → rural demand → MSIL volumes
+geo_event_geo_india__event_epidemic_health_domestic,geography,geo_india,event_type,event_epidemic_health_domestic,EXPOSED_TO,HIGH,0.9,National epidemic affects entire MSIL plant network workforce and all-India demand; COVID 2020 precedent
+geo_event_geo_india__event_cyber_data_event,geography,geo_india,event_type,event_cyber_data_event,EXPOSED_TO,HIGH,0.8,MSIL IT/OT systems; dealer DMS network across 3500+ dealers; national cyber incidents
+geo_event_geo_india__event_social_reputational,geography,geo_india,event_type,event_social_reputational,EXPOSED_TO,HIGH,0.7,Brand/product recall events affect India-wide MSIL market; ARENA/NEXUS retail network
+geo_event_geo_india__event_labor_disruption,geography,geo_india,event_type,event_labor_disruption,EXPOSED_TO,MEDIUM,0.6,National truckers/logistics strikes affect all-India inbound supply chain for MSIL plants
+geo_event_geo_india__event_competitor_market_event,geography,geo_india,event_type,event_competitor_market_event,EXPOSED_TO,HIGH,0.9,India is MSIL's primary market; competitor launches/recalls directly affect MSIL market share
+geo_event_geo_india__event_regulatory_tax_change,geography,geo_india,event_type,event_regulatory_tax_change,EXPOSED_TO,HIGH,0.9,"Indian regulatory changes (BS norms, import duties, GST) affect MSIL directly"

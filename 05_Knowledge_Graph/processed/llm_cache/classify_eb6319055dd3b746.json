@@ -1,0 +1,10 @@
+{
+  "event_type": "commodity_price_shock",
+  "geography": "India",
+  "commodity": "crude_oil",
+  "confidence": "high",
+  "reason": "The price of diesel, a derivative of crude oil, has increased.",
+  "needs_human_review": false,
+  "source": "llm",
+  "note": ""
+}

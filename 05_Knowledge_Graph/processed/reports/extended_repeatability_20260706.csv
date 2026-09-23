@@ -1,0 +1,25 @@
+scenario,stable,signature,unique_runs
+GST cut small cars,True,"('LOW', 'demand_opportunity', 0.0, 0.0, 'positive', 3617.1)",1
+Income tax relief,True,"('LOW', 'demand_opportunity', 0.0, 0.0, 'positive', 5948.9)",1
+Repo rate cut,True,"('MEDIUM', 'demand_opportunity', 0.0, 0.0, 'positive', 2800.1)",1
+Fuel price cut,True,"('MEDIUM', 'demand_opportunity', 0.0, 0.0, 'positive', 1109.8)",1
+Good monsoon,True,"('LOW', 'demand_opportunity', 1002.1, 1688.9, 'positive', 2297.9)",1
+Competitor recall,True,"('LOW', 'demand_opportunity', 324.7, 547.2, 'positive', 1674.4)",1
+Iran Israel oil shock,True,"('LOW', 'supply', 1263.3, 2129.2, '', 0)",1
+Taiwan chip earthquake,True,"('MEDIUM', 'supply', 6727.8, 11338.7, '', 0)",1
+Steel export ban,True,"('MEDIUM', 'demand', 3063.4, 5162.9, 'negative', 0)",1
+Red Sea freight disruption,True,"('MEDIUM', 'supply', 3907.0, 6584.6, '', 0)",1
+NBFC credit squeeze,True,"('MEDIUM', 'demand', 6828.9, 11509.1, 'negative', 0)",1
+Bad monsoon,True,"('MEDIUM', 'demand', 4595.8, 7353.3, 'negative', 0)",1
+Manesar strike,True,"('CRITICAL', 'supply', 1925.1, 3244.6, '', 0)",1
+Kharkhoda emergency,True,"('CRITICAL', 'supply', 749.0, 1262.4, '', 0)",1
+Hyundai Chennai plant strike,True,"('LOW', 'demand_opportunity', 0.0, 0.0, 'positive', 1255.8)",1
+Tata EV battery shortage,True,"('LOW', 'demand_opportunity', 324.7, 547.2, 'positive', 1674.4)",1
+Toyota supplier fire,True,"('LOW', 'demand_opportunity', 227.8, 384.0, 'positive', 1255.8)",1
+Kia logistics delay,True,"('LOW', 'demand_opportunity', 202.9, 342.0, 'positive', 1046.5)",1
+Cricket final,True,"('LOW', 'no_material_impact', 0.0, 0.0, 'neutral', 0)",1
+Movie release,True,"('LOW', 'no_material_impact', 0.0, 0.0, 'neutral', 0)",1
+Smartphone launch,True,"('LOW', 'no_material_impact', 0.0, 0.0, 'neutral', 0)",1
+Airline strike in Chile,True,"('LOW', 'no_material_impact', 0.0, 0.0, 'neutral', 0)",1
+Coffee price rise,True,"('LOW', 'no_material_impact', 0.0, 0.0, 'neutral', 0)",1
+Fashion brand scandal,True,"('LOW', 'no_material_impact', 0.0, 0.0, 'neutral', 0)",1

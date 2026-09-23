@@ -1,0 +1,57 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:x='urn:schemas-microsoft-com:office:excel' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+
+</style>
+<!--[if gte mso 9]>
+
+<![endif]-->
+</head>
+<body>
+<table rules="all" border="1" id="ctl00_cph_InnerContainerRight_C004_rgHDetailsMonth_ctl00" style="width:100%;table-layout:auto;empty-cells:show;">
+	<colgroup>
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+	</colgroup>
+<thead>
+		<tr>
+			<th scope="col">Instrument Type</th><th scope="col">Month</th><th scope="col">Year</th><th scope="col">Segment</th><th scope="col">Commodity</th><th scope="col">Traded Contract(Lots)</th><th scope="col">Total Value (Lacs)</th><th scope="col">Avg Daily Turnover (Lacs)</th><th scope="col">PremiumTurnover Value (Lacs)</th>
+		</tr>
+	</thead><tbody>
+	<tr>
+		<td>FUTCOM</td><td>JAN</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">886004</td><td style="mso-number-format:0\.00;">3708640.28</td><td style="mso-number-format:0\.00;">14430.5069260700389</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>FEB</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">729936</td><td style="mso-number-format:0\.00;">3283522.19</td><td style="mso-number-format:0\.00;">12776.3509338521400</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAR</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">733503</td><td style="mso-number-format:0\.00;">3288655.47</td><td style="mso-number-format:0\.00;">12796.3247859922178</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>APR</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">779032</td><td style="mso-number-format:0\.00;">3495539.58</td><td style="mso-number-format:0\.00;">13601.3213229571984</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAY</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">955775</td><td style="mso-number-format:0\.00;">4061137.20</td><td style="mso-number-format:0\.00;">15802.0902723735408</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>JUN</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">816903</td><td style="mso-number-format:0\.00;">3551084.48</td><td style="mso-number-format:0\.00;">13817.4493385214007</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>JUL</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">428308</td><td style="mso-number-format:0\.00;">4768396.24</td><td style="mso-number-format:0\.00;">18554.0709727626459</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>AUG</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">318951</td><td style="mso-number-format:0\.00;">3536506.12</td><td style="mso-number-format:0\.00;">13760.7242023346303</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>SEP</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">410663</td><td style="mso-number-format:0\.00;">4605157.36</td><td style="mso-number-format:0\.00;">17918.9002334630350</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>OCT</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">351511</td><td style="mso-number-format:0\.00;">3863174.52</td><td style="mso-number-format:0\.00;">15031.8074708171206</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>NOV</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">261850</td><td style="mso-number-format:0\.00;">2870169.94</td><td style="mso-number-format:0\.00;">11167.9764202334630</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>DEC</td><td style="mso-number-format:0;">2019</td><td>BASE METALS</td><td>COPPER</td><td style="mso-number-format:0;">253780</td><td style="mso-number-format:0\.00;">2789639.08</td><td style="mso-number-format:0\.00;">10854.6267704280155</td><td>-</td>
+	</tr>
+	</tbody>
+
+</table></body></html>

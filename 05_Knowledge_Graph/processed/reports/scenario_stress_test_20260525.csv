@@ -1,0 +1,23 @@
+scenario,event_type,rating,primary_channel,risk_revenue_p50_cr,risk_units_p50,demand_direction,opportunity_revenue_cr,opportunity_units,demand_loss_revenue_cr,warnings,review_flag
+GST reduction small cars,government_policy_domestic,LOW,demand_opportunity,367.0,5491.7,positive,4049.9,60329,0.0,,OK: plausible directional uplift
+GST hike SUVs,government_policy_domestic,MEDIUM,demand,3512.4,52323.0,negative,0.0,0,3512.4,,OK
+Repo rate cut,government_policy_domestic,LOW,demand_opportunity,367.0,5491.7,positive,5023.1,74827,0.0,,OK
+Income tax relief below 12 lakh,government_policy_domestic,LOW,demand_opportunity,825.6,12355.9,positive,6802.9,101340,0.0,,OK: disposable income uplift captured
+EV subsidy extended,government_policy_domestic,LOW,demand_opportunity,367.0,5491.7,positive,1801.7,26839,0.0,,OK
+Iran-Israel oil war,armed_conflict,MEDIUM,supply,3372.6,50473.2,,0.0,0,0.0,,OK
+Semiconductor shortage,technology_shortage,MEDIUM,supply,6492.5,97163.5,,0.0,0,0.0,,OK
+NBFC credit squeeze,financial_credit_shock,HIGH,demand,8763.1,130540.0,negative,0.0,0,8763.1,,OK
+Good monsoon rural demand,agricultural_weather_domestic,LOW,demand_opportunity,742.2,11107.1,positive,2372.0,35334,0.0,,OK
+Bad monsoon rural demand,agricultural_weather_domestic,MEDIUM,demand,4743.9,70668.0,negative,0.0,0,4743.9,,OK
+Manesar strike,company_specific_event,MEDIUM,supply,1089.2,16300.4,,0.0,0,0.0,,OK
+Kharkhoda emergency,company_specific_event,HIGH,supply,256.2,3834.9,,0.0,0,0.0,,OK
+Gujarat cyclone,natural_disaster,MEDIUM,supply,1640.7,24554.6,,0.0,0,0.0,,OK
+Red Sea logistics,logistics_disruption,LOW,supply,2706.0,40496.4,,0.0,0,0.0,,OK
+Yen appreciation,currency_macro_shock,LOW,supply,1289.7,19300.5,,0.0,0,0.0,,OK
+Competitor recall,competitor_market_event,LOW,demand_opportunity,0.0,0.0,positive,1674.4,24942,0.0,,OK
+Competitor launch,competitor_market_event,LOW,demand,1674.4,24942.0,negative,0.0,0,1674.4,,OK
+Cyber attack supplier,cyber_data_event,LOW,supply,175.9,2632.5,,0.0,0,0.0,,OK
+Petrol price hike,commodity_price_shock,LOW,supply,2083.7,31183.2,,0.0,0,0.0,,OK
+Steel price spike,commodity_price_shock,MEDIUM,supply,4688.3,70162.5,,0.0,0,0.0,,OK
+Brand safety award,social_reputational,LOW,demand_opportunity,0.0,0.0,positive,669.7,9977,0.0,,OK
+Brand recall scandal,social_reputational,MEDIUM,demand,4185.9,62356.0,negative,0.0,0,4185.9,,OK

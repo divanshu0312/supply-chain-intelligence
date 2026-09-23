@@ -1,0 +1,57 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:x='urn:schemas-microsoft-com:office:excel' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+
+</style>
+<!--[if gte mso 9]>
+
+<![endif]-->
+</head>
+<body>
+<table rules="all" border="1" id="ctl00_cph_InnerContainerRight_C004_rgHDetailsMonth_ctl00" style="width:100%;table-layout:auto;empty-cells:show;">
+	<colgroup>
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+	</colgroup>
+<thead>
+		<tr>
+			<th scope="col">Instrument Type</th><th scope="col">Month</th><th scope="col">Year</th><th scope="col">Segment</th><th scope="col">Commodity</th><th scope="col">Traded Contract(Lots)</th><th scope="col">Total Value (Lacs)</th><th scope="col">Avg Daily Turnover (Lacs)</th><th scope="col">PremiumTurnover Value (Lacs)</th>
+		</tr>
+	</thead><tbody>
+	<tr>
+		<td>FUTCOM</td><td>JAN</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">3408526</td><td style="mso-number-format:0\.00;">13454282.62</td><td style="mso-number-format:0\.00;">52148.3822480620155</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>FEB</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">2401181</td><td style="mso-number-format:0\.00;">9770966.58</td><td style="mso-number-format:0\.00;">37871.9634883720930</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAR</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">2534861</td><td style="mso-number-format:0\.00;">11487989.30</td><td style="mso-number-format:0\.00;">44527.0903100775193</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>APR</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">2375011</td><td style="mso-number-format:0\.00;">8882240.27</td><td style="mso-number-format:0\.00;">34427.2878682170542</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAY</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">2431469</td><td style="mso-number-format:0\.00;">9206118.59</td><td style="mso-number-format:0\.00;">35682.6301937984496</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>JUN</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">2412759</td><td style="mso-number-format:0\.00;">9634948.43</td><td style="mso-number-format:0\.00;">37344.7613565891472</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>JUL</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">2848132</td><td style="mso-number-format:0\.00;">10233980.76</td><td style="mso-number-format:0\.00;">39666.5920930232558</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>AUG</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">2477919</td><td style="mso-number-format:0\.00;">7933735.10</td><td style="mso-number-format:0\.00;">30750.9112403100775</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>SEP</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">3337616</td><td style="mso-number-format:0\.00;">11469125.42</td><td style="mso-number-format:0\.00;">44453.9744961240310</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>OCT</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">3438548</td><td style="mso-number-format:0\.00;">13295058.39</td><td style="mso-number-format:0\.00;">51531.2340697674418</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>NOV</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">3334567</td><td style="mso-number-format:0\.00;">16579755.50</td><td style="mso-number-format:0\.00;">64262.6182170542635</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>DEC</td><td style="mso-number-format:0;">2025</td><td>ENERGY</td><td>NATURALGAS</td><td style="mso-number-format:0;">3654265</td><td style="mso-number-format:0\.00;">17883950.23</td><td style="mso-number-format:0\.00;">69317.6365503875968</td><td>-</td>
+	</tr>
+	</tbody>
+
+</table></body></html>

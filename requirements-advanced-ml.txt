@@ -1,0 +1,21 @@
+# MSIL Supply Chain Intelligence System - Optional Advanced Dependencies
+# Install only when you need to refresh raw data or retrain forecasting/GAT models:
+#   pip install -r requirements-advanced-ml.txt
+#
+# These are intentionally separate from requirements.txt so first-time Windows
+# dashboard setup is not blocked by large ML wheels or browser automation.
+
+# 12-month commodity forecast retraining
+prophet>=1.1.4
+
+# 4-week LSTM forecast and graph attention model experiments
+torch>=2.0
+torch-geometric>=2.4
+
+# Phase 1 data recollection and spreadsheet processing
+selenium>=4.18
+webdriver-manager>=4.0
+websocket-client>=1.8,<2.0
+beautifulsoup4>=4.12
+lxml>=4.9
+openpyxl>=3.1

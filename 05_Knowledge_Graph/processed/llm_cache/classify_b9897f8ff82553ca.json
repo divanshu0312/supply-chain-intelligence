@@ -1,0 +1,10 @@
+{
+  "event_type": "armed_conflict",
+  "geography": "Middle East",
+  "commodity": "",
+  "confidence": "high",
+  "reason": "The event describes an armed conflict in the Middle East that could disrupt global shipping routes.",
+  "needs_human_review": false,
+  "source": "llm",
+  "note": ""
+}

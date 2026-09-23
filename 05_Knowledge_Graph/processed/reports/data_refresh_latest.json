@@ -1,0 +1,230 @@
+{
+  "generated_at": "2026-07-06T18:03:45",
+  "mode": "smart",
+  "overall_status": "PASS",
+  "steps": [
+    {
+      "step": "live_layer",
+      "status": "PASS",
+      "seconds": 0.7,
+      "cache_date": "20260706",
+      "output_tail": ""
+    },
+    {
+      "step": "worldbank_pinksheet",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; using latest cached World Bank Pink Sheet."
+    },
+    {
+      "step": "fx_rates",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; using cached USD/INR and JPY/INR."
+    },
+    {
+      "step": "pgm_prices",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; using cached platinum/palladium prices."
+    },
+    {
+      "step": "freight_cost_index",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; using cached freight proxy."
+    },
+    {
+      "step": "rbi_rate_proxy",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; using cached RBI/rate proxy."
+    },
+    {
+      "step": "fada_msil_retail",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; FADA publishes monthly, so daily redownload is unnecessary."
+    },
+    {
+      "step": "oem_production",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; OEM production filings are monthly."
+    },
+    {
+      "step": "supplier_enrichment",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; supplier enrichment does not need daily rebuild."
+    },
+    {
+      "step": "knowledge_graph",
+      "status": "SKIP",
+      "seconds": 0,
+      "output_tail": "Fresh enough; no upstream public dataset changed."
+    }
+  ],
+  "freshness": [
+    {
+      "dataset": "Daily intelligence",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/live_cache/daily_intelligence_20260706.json",
+      "file_mtime": "2026-07-06T15:11:30",
+      "file_age_days": 0,
+      "data_max_date": "2026-07-06",
+      "data_age_days": 0,
+      "freshness_threshold_days": 1
+    },
+    {
+      "dataset": "Daily alerts",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/reports/alerts_2026-07-06.json",
+      "file_mtime": "2026-07-06T15:11:30",
+      "file_age_days": 0,
+      "data_max_date": null,
+      "data_age_days": null,
+      "freshness_threshold_days": 1
+    },
+    {
+      "dataset": "Commodity 12-month forecast",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/forecasts/commodity_forecasts_prophet_20260706.csv",
+      "file_mtime": "2026-07-06T15:11:30",
+      "file_age_days": 0,
+      "data_max_date": "2027-08-01",
+      "data_age_days": -391,
+      "freshness_threshold_days": 2
+    },
+    {
+      "dataset": "Commodity 4-week forecast",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/forecasts/commodity_forecasts_lstm_20260706.csv",
+      "file_mtime": "2026-07-06T15:11:30",
+      "file_age_days": 0,
+      "data_max_date": "2026-08-03",
+      "data_age_days": -28,
+      "freshness_threshold_days": 2
+    },
+    {
+      "dataset": "12-week risk outlook",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/forecasts/risk_outlook_20260706.json",
+      "file_mtime": "2026-07-06T15:11:31",
+      "file_age_days": 0,
+      "data_max_date": "2026-07-06",
+      "data_age_days": 0,
+      "freshness_threshold_days": 1
+    },
+    {
+      "dataset": "GDELT daily raw",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/raw_data/gdelt_daily/gdelt_20260705.csv",
+      "file_mtime": "2026-07-06T15:11:02",
+      "file_age_days": 0,
+      "data_max_date": "2026-07-05",
+      "data_age_days": 1,
+      "freshness_threshold_days": 2
+    },
+    {
+      "dataset": "World Bank Pink Sheet",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/worldbank_pinksheet_msil_focus.csv",
+      "file_mtime": "2026-06-24T16:09:02",
+      "file_age_days": 12,
+      "data_max_date": "2026-05-01",
+      "data_age_days": 66,
+      "freshness_threshold_days": 75
+    },
+    {
+      "dataset": "USD/INR FX",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/rbi_inr_usd_2015_2026.csv",
+      "file_mtime": "2026-07-06T18:02:58",
+      "file_age_days": 0,
+      "data_max_date": "2026-07-03",
+      "data_age_days": 3,
+      "freshness_threshold_days": 10
+    },
+    {
+      "dataset": "JPY/INR FX",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/jpy_inr_2015_2026.csv",
+      "file_mtime": "2026-07-06T18:02:58",
+      "file_age_days": 0,
+      "data_max_date": "2026-07-03",
+      "data_age_days": 3,
+      "freshness_threshold_days": 10
+    },
+    {
+      "dataset": "PGM prices",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/pgm_prices_monthly.csv",
+      "file_mtime": "2026-06-24T16:09:02",
+      "file_age_days": 12,
+      "data_max_date": "2026-06-01",
+      "data_age_days": 35,
+      "freshness_threshold_days": 75
+    },
+    {
+      "dataset": "Freight cost index",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/freight_cost_index.csv",
+      "file_mtime": "2026-06-24T16:01:40",
+      "file_age_days": 12,
+      "data_max_date": "2026-05-23",
+      "data_age_days": 44,
+      "freshness_threshold_days": 45
+    },
+    {
+      "dataset": "RBI rate proxy",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/rbi_repo_rate.csv",
+      "file_mtime": "2026-06-24T16:01:41",
+      "file_age_days": 12,
+      "data_max_date": "2026-05-23",
+      "data_age_days": 44,
+      "freshness_threshold_days": 120
+    },
+    {
+      "dataset": "FADA MSIL retail",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/fada_msil_retail_monthly.csv",
+      "file_mtime": "2026-06-24T16:03:18",
+      "file_age_days": 12,
+      "data_max_date": "2026-05-01",
+      "data_age_days": 66,
+      "freshness_threshold_days": 75
+    },
+    {
+      "dataset": "OEM production",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/siam_all_oem_monthly.csv",
+      "file_mtime": "2026-06-24T15:59:45",
+      "file_age_days": 12,
+      "data_max_date": "2026-05-01",
+      "data_age_days": 66,
+      "freshness_threshold_days": 75
+    },
+    {
+      "dataset": "Supplier enrichment",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/processed/msil_suppliers_enriched.csv",
+      "file_mtime": "2026-06-24T15:59:56",
+      "file_age_days": 12,
+      "data_max_date": null,
+      "data_age_days": null,
+      "freshness_threshold_days": 90
+    },
+    {
+      "dataset": "Knowledge graph",
+      "status": "FRESH",
+      "latest_file": "05_Knowledge_Graph/kg/msil_supply_chain_kg.pkl",
+      "file_mtime": "2026-07-02T12:32:59",
+      "file_age_days": 4,
+      "data_max_date": null,
+      "data_age_days": null,
+      "freshness_threshold_days": 90
+    }
+  ]
+}

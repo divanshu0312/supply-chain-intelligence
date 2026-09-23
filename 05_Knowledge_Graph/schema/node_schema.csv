@@ -1,0 +1,10 @@
+node_type,required_fields,description,initial_source_strategy
+Event,"event_id,event_type,event_date,geography,severity,description,source,confidence","Real-world event or user-entered scenario.","GDELT, ACLED, ReliefWeb, official news/government sources, analyst input."
+Commodity,"commodity_id,name,unit,source,latest_price,latest_date","Tradeable or tracked input commodity.","World Bank Pink Sheet, MCX, PPAC, IMF, LME/paid providers."
+Material,"material_id,name,category,linked_commodity_ids,confidence","MSIL-relevant raw/intermediate material category.","Public BOM/category inference, supplier websites, annual reports."
+SupplierCategory,"supplier_category_id,name,materials_used,criticality_default","Supplier category rather than exact supplier when public named links are weak.","ACMA, supplier websites, annual reports, industry directories."
+Plant,"plant_id,name,location,public_source,confidence","Publicly known MSIL production location.","MSIL annual reports, investor presentations, official filings."
+VehicleModel,"model_id,name,segment,fuel_type,price_band,confidence","Public MSIL vehicle model category.","MSIL website, sales releases, SIAM/FADA/VAHAN."
+Geography,"geo_id,name,type,country,risk_tags","Country, state, port, logistics chokepoint, or region.","Official datasets, GDELT, ACLED, port authorities."
+ImpactChannel,"channel_id,name,description","Reusable causal mechanism connecting events to business impacts.","Expert-defined taxonomy, historical event review."
+Action,"action_id,name,owner_function,time_horizon","Recommended mitigation or monitoring action.","Expert-defined playbooks, historical lessons."

@@ -1,0 +1,472 @@
+{
+  "ts": 1783520910.536444,
+  "value": {
+    "executive_summary": "A domestic government policy change centred on India has triggered a medium-rated supply chain risk for MSIL by compressing domestic vehicle demand over an estimated 8-week horizon. Under the base case scenario, the modelled impact is 49,885 units in lost production and ₹3,349 Cr in estimated revenue exposure. Adverse scenario projections reach 79,816 units and ₹5,358 Cr in revenue, with EBITDA sensitivity of approximately ₹64 Cr in the base case.",
+    "impact_assessment": "MSIL's MSIL primary facilities facilities are the primary locus of exposure, with Lithium identified as the highest-risk input material based on graph-propagation across the MSIL knowledge graph (189 nodes, 1062 edges). Key materials at risk include Lithium, Cobalt, Paint Shop & Energy. The event also triggers a demand-side signal, amplifying the overall risk rating beyond the supply channel alone.\n\nMonte Carlo simulation (10,000 trials) translates exposure into 49,885 units (base case) and 79,816 units (adverse scenario) production impact for the disruption window. Up to 5.2% of effective monthly capacity at the most exposed plant is assessed to be at risk at peak. Revenue sensitivity is ₹3,349 Cr (base case) to ₹5,358 Cr (adverse scenario), with EBITDA sensitivity of ₹64 Cr in the base case. Figures are scenario projections based on public data.",
+    "mitigation_recommendations": "IMMEDIATE ACTIONS (0–48 hours)\n  • Procurement to call top-3 Lithium suppliers and confirm current inventory cover in days and next scheduled dispatch.\n  • Logistics to validate that no in-transit shipments from India are stranded. Identify any consignments at Kandla / Mundra port and initiate diversion to alternate port (JNPT / Chennai) if required.\nSHORT-TERM ACTIONS (Week 1–2)\n  • Request Exide Industries (West Bengal), Amara Raja Batteries (Andhra Pradesh) to increase dispatch frequency or release strategic buffer stock on a short-term basis to bridge any supply gap.\n  • Finance to pre-approve emergency procurement budget for spot purchases of Lithium, Cobalt, Paint Shop & Energy at up to 15% cost premium over last contracted price. This is cheaper than a production stoppage.\n  • Production Planning to re-sequence the 8-week schedule at Hansalpur and Manesar — prioritise higher-margin models (Grand Vitara, Brezza) and defer entry-level variants if Lithium allocation is constrained.\nMEDIUM-TERM ACTIONS (1–3 months)\n  • Build safety stock for Lithium, Cobalt, Paint Shop & Energy from 8 weeks to 12 weeks at the two most exposed plants. Benchmark against ACMA industry norm of 4–6 weeks for Tier-1 inputs.\nLONG-TERM / STRUCTURAL ACTIONS (3–12 months)\n  • Dual-sourcing mandate: Procurement policy should require a minimum two qualified sources for all materials classified LOW substitutability. This event exposed 0 such material-supplier pair(s). Target: second source qualified within 6 months for each.\n  • Geographic diversification: Assess share of supply from India-based suppliers for the top-5 critical materials. Where concentration exceeds 50%, develop an out-of-region alternate (e.g. Maharashtra / Tamil Nadu Tier-1 cluster).\n  • Include supply resilience (substitutability score, geographic concentration, days-of-cover) as a mandatory criterion in annual supplier performance reviews.",
+    "watchlist": "• Kandla / Mundra port congestion index — any increase in vessel waiting time signals continued logistics blockage beyond the initial disruption window.\n• LME Lithium Carbonate (CME) price — a sustained >10% move over any 5-trading-day window triggers model re-score and procurement escalation.\n• Tier-1 supplier inventory-cover confirmations for Lithium, Cobalt, Paint Shop & Energy — written statements due within 7 days. Flag any supplier reporting <2 weeks cover for immediate escalation.",
+    "confidence_disclosure": "Overall Assessment Confidence: MEDIUM (74/100)\n\nModel is calibrated at 60/60 (100%) on 15 backtest events (5 locked historical + 10 regression) using public data. Key inputs are public proxies; actual outcomes depend on live inventory buffers and procurement decisions not captured in this model.\n• SIAM model-level production data (paywalled at INR 4,400/month) — BSE SEBI LODR filings used as proxy.\n• Bloomberg commodity price feeds — MCX India public historical data used; intraday volatility not captured.\n• Internal MSIL inventory buffer levels — public annual report constants used; actual buffers may differ.\n• Tier-2 and Tier-3 supplier locations in India — not publicly available; sub-tier exposure is not directly modelled.\n\nUpgrade path to HIGH confidence: (1) SIAM subscription, (2) Bloomberg API, (3) internal MSIL supplier database. See PROGRESS.md Way Forward.",
+    "supplier_impact": [
+      {
+        "name": "Exide Industries",
+        "tier": "Tier1",
+        "location": "Kolkata, West Bengal",
+        "material": "Lithium",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      },
+      {
+        "name": "Amara Raja Batteries",
+        "tier": "Tier1",
+        "location": "Tirupati, Andhra Pradesh",
+        "material": "Lithium",
+        "substitutability": "MEDIUM",
+        "geo_exposed": false,
+        "risk": "MEDIUM",
+        "owner": "Procurement",
+        "timing": "7 days",
+        "action": "Confirm inventory cover and available surge capacity.",
+        "why_it_matters": "Material category is activated by this scenario; supplier is a named public-data proxy.",
+        "proof_needed": "Supplier inventory-cover statement and next two dispatch dates."
+      }
+    ],
+    "risk_trail": "[1] TRIGGER: domestic government policy change in India (MEDIUM severity, 8-week estimated duration)\n[2] SUPPLY EXPOSURE: 0 supplier(s) directly in India (none identified in our supplier database). No low-substitutability exposure identified.\n[3] MATERIALS IMPACTED: Lithium (cost share 1%, risk score 0.24); Cobalt (cost share 1%, risk score 0.23); Paint Shop & Energy (cost share 4%, risk score 0.06). Propagation traced via MSIL knowledge graph (189 nodes, 1062 edges).\n[4] PLANT EXPOSURE: Hansalpur: 5.2% capacity at risk (750K annual capacity); Gurugram: 2.3% capacity at risk (200K annual capacity); Manesar: 2.3% capacity at risk (550K annual capacity). Capacity at risk is proportional to each plant's dependency on the affected material mix.\n[5] FINANCIAL QUANTIFICATION: Monte Carlo (10,000 trials) → Base Case: ₹3,349 Cr revenue / 49,885 units at risk; Adverse Scenario: ₹5,358 Cr / 79,816 units; EBITDA sensitivity: ₹64 Cr (base case).",
+    "risk_areas": [
+      {
+        "area": "Supply — Lithium",
+        "rating": "LOW",
+        "evidence": "1% of MSIL material cost. 3-wk safety stock."
+      },
+      {
+        "area": "Supply — Cobalt",
+        "rating": "LOW",
+        "evidence": "1% of MSIL material cost. 3-wk safety stock."
+      },
+      {
+        "area": "Supply — Paint Shop & Energy",
+        "rating": "LOW",
+        "evidence": "4% of MSIL material cost. No buffer — daily delivery required."
+      },
+      {
+        "area": "Supply — Argon Co2 Welding Gas",
+        "rating": "LOW",
+        "evidence": "30% of MSIL material cost. 3-wk safety stock."
+      },
+      {
+        "area": "Supplier Geographic Exposure",
+        "rating": "LOW",
+        "evidence": "No Tier-1 suppliers based in India. Risk is via freight routes and commodity pricing only."
+      },
+      {
+        "area": "Production — Hansalpur (Gujarat)",
+        "rating": "LOW",
+        "evidence": "750K-unit/year plant. 5.2% capacity index exposed = ~3,278 units/month at risk. Makes: Jimny, Fronx, Baleno, Grand Vitara."
+      },
+      {
+        "area": "Vehicle Model Output",
+        "rating": "HIGH",
+        "evidence": "Most at-risk models: Jimny, Fronx. Dispatch delays expected for 8 weeks. Export orders (if applicable) are also affected."
+      },
+      {
+        "area": "Customer Demand",
+        "rating": "MEDIUM",
+        "evidence": "Event also suppresses retail demand. ~49,885 fewer vehicles estimated over the disruption window."
+      },
+      {
+        "area": "Emergency Procurement Cost",
+        "rating": "MEDIUM",
+        "evidence": "Spot purchases to cover 8-week gap estimated at 10–15% premium over contracted price. Pre-approved budget needed within 48 hours to avoid production stoppage."
+      }
+    ],
+    "quant_logic": "STEP 1 — Monthly units at risk by plant (deterministic base, before Monte Carlo):\n  Hansalpur: 750K/yr ÷ 12 = 62,500/mo × 5.2% risk index = 3,278 units/month\n  Gurugram: 200K/yr ÷ 12 = 16,666/mo × 2.3% risk index = 396 units/month\n  Manesar: 550K/yr ÷ 12 = 45,833/mo × 2.3% risk index = 1,090 units/month\n  Kharkhoda: 500K/yr ÷ 12 = 41,666/mo × 1.7% risk index = 718 units/month\n  Total monthly base: 5,482 units/month\n\nSTEP 2 — Monte Carlo Base Case over 8-week disruption (10,000 trials):\n  Monthly base: 5,482 units/mo × 1.85 months (8 wks / 4.33)\n  Applied: severity distribution + partial-supply probability + substitution relief\n  Base Case result: 49,885 units at risk  [9.1x ratio vs monthly base x duration]\n\nSTEP 3 — Revenue conversion (Base Case):\n  49,885 units × Rs.6.68L avg revenue/vehicle (MSIL FY25) = Rs.3349 Cr\n  = 2.31% of MSIL annual revenue (Rs.1,45,000 Cr base)\n\nSTEP 4 — EBITDA sensitivity (Base Case):\n  Rs.3349 Cr × 13.3% EBITDA margin (FY25 reported) = Rs.64 Cr profit at risk\n\nSTEP 5 — Adverse scenario stress (1-in-10 downside):\n  79,816 units | Rs.5358 Cr | 1.60x base case\n  (Stress factor: longer disruption, broader supply failure, spot-price spike)",
+    "vehicle_impact": [
+      {
+        "plant": "Hansalpur (Gujarat)",
+        "models": "Jimny, Fronx, Baleno, Grand Vitara",
+        "annual_capacity": 750000,
+        "units_at_risk": 3278,
+        "pct_capacity": 5.2,
+        "revenue_cr": 2002
+      },
+      {
+        "plant": "Manesar (Haryana)",
+        "models": "Baleno, Brezza, Grand Vitara, Ertiga, XL6",
+        "annual_capacity": 550000,
+        "units_at_risk": 1090,
+        "pct_capacity": 2.3,
+        "revenue_cr": 666
+      },
+      {
+        "plant": "Kharkhoda (Haryana)",
+        "models": "Brezza, Victoris (public reports; exact line mix to confirm)",
+        "annual_capacity": 500000,
+        "units_at_risk": 718,
+        "pct_capacity": 1.7,
+        "revenue_cr": 439
+      },
+      {
+        "plant": "Gurugram (Haryana)",
+        "models": "Alto K10, S-Presso, WagonR, Swift, Dzire",
+        "annual_capacity": 200000,
+        "units_at_risk": 396,
+        "pct_capacity": 2.3,
+        "revenue_cr": 242
+      }
+    ],
+    "radar_scores": {
+      "Energy / Fuel": 0.23,
+      "Logistics": 0.2,
+      "Commodity\nPrices": 0.24,
+      "Supplier\nExposure": 0.17,
+      "Demand\nImpact": 0.9,
+      "FX / Financial": 0.2,
+      "Regulatory": 0.82
+    },
+    "consequence_ribbon": {
+      "mode": "risk",
+      "unit": "Rs. Cr",
+      "title": "Consequence Ribbon - Where Impact Concentrates",
+      "subtitle": "Ribbon width is proportional to estimated base-case revenue at risk.",
+      "nodes": [
+        {
+          "id": "event",
+          "label": "Event trigger",
+          "stage": "Event",
+          "color": "#003087"
+        },
+        {
+          "id": "impact",
+          "label": "Impact Rs.3,349 Cr",
+          "stage": "Financial impact",
+          "color": "#c0392b"
+        },
+        {
+          "id": "mat_1",
+          "label": "Lithium",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_1_1",
+          "label": "Amara Raja Batteries",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "plant_1",
+          "label": "Hansalpur (Gujarat)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_2",
+          "label": "Manesar (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_3",
+          "label": "Kharkhoda (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "plant_4",
+          "label": "Gurugram (Haryana)",
+          "stage": "Plant / output",
+          "color": "#0ea5e9"
+        },
+        {
+          "id": "s_1_2",
+          "label": "Exide Industries",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_2",
+          "label": "Cobalt",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_2_1",
+          "label": "Cobalt supplier validation gap",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_3",
+          "label": "Paint Shop & Energy",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_3_1",
+          "label": "Paint Shop & Energy supplie...",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        },
+        {
+          "id": "mat_4",
+          "label": "Argon Co2 Welding Gas",
+          "stage": "Material / input",
+          "color": "#f97316"
+        },
+        {
+          "id": "s_4_1",
+          "label": "Argon Co2 Welding Gas suppl...",
+          "stage": "Named supplier / gap",
+          "color": "#6366f1"
+        }
+      ],
+      "links": [
+        {
+          "source": "event",
+          "target": "mat_1",
+          "value": 315.6917275512609,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Lithium: Rs.316 Cr share, risk score 0.24"
+        },
+        {
+          "source": "mat_1",
+          "target": "s_1_1",
+          "value": 157.84586377563045,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Material category is activated by this scenario; supplier is a named public-data proxy."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_1",
+          "value": 94.35873970702065,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_2",
+          "value": 31.39007025218569,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_3",
+          "value": 20.691052313377657,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_1_1",
+          "target": "plant_4",
+          "value": 11.406001503046452,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "mat_1",
+          "target": "s_1_2",
+          "value": 157.84586377563045,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Material category is activated by this scenario; supplier is a named public-data proxy."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_1",
+          "value": 94.35873970702065,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_2",
+          "value": 31.39007025218569,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_3",
+          "value": 20.691052313377657,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_1_2",
+          "target": "plant_4",
+          "value": 11.406001503046452,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_2",
+          "value": 295.9609945793071,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Cobalt: Rs.296 Cr share, risk score 0.23"
+        },
+        {
+          "source": "mat_2",
+          "target": "s_2_1",
+          "value": 295.9609945793071,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Internal supplier master/BOM is needed to confirm exact supplier linkage."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_1",
+          "value": 176.92263695066373,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_2",
+          "value": 58.85638172284818,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_3",
+          "value": 38.795723087583106,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_2_1",
+          "target": "plant_4",
+          "value": 21.3862528182121,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_3",
+          "value": 322.0055621022861,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Paint Shop & Energy: Rs.322 Cr share, risk score 0.06"
+        },
+        {
+          "source": "mat_3",
+          "target": "s_3_1",
+          "value": 322.0055621022861,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Internal supplier master/BOM is needed to confirm exact supplier linkage."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_1",
+          "value": 192.49182900232213,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_2",
+          "value": 64.0357433144588,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_3",
+          "value": 42.209746719290415,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_3_1",
+          "target": "plant_4",
+          "value": 23.26824306621476,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "event",
+          "target": "mat_4",
+          "value": 2415.041715767146,
+          "color": "rgba(249,115,22,0.28)",
+          "detail": "Argon Co2 Welding Gas: Rs.2,415 Cr share, risk score 0.06"
+        },
+        {
+          "source": "mat_4",
+          "target": "s_4_1",
+          "value": 2415.041715767146,
+          "color": "rgba(99,102,241,0.26)",
+          "detail": "Internal supplier master/BOM is needed to confirm exact supplier linkage."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_1",
+          "value": 1443.6887175174159,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Hansalpur (Gujarat)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_2",
+          "value": 480.268074858441,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Manesar (Haryana)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_3",
+          "value": 316.57310039467814,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Kharkhoda (Haryana)."
+        },
+        {
+          "source": "s_4_1",
+          "target": "plant_4",
+          "value": 174.51182299661073,
+          "color": "rgba(14,165,233,0.24)",
+          "detail": "Estimated plant consequence routed via Gurugram (Haryana)."
+        },
+        {
+          "source": "plant_1",
+          "target": "impact",
+          "value": 2002.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Hansalpur (Gujarat): Rs.2,002 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_2",
+          "target": "impact",
+          "value": 666.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Manesar (Haryana): Rs.666 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_3",
+          "target": "impact",
+          "value": 439.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Kharkhoda (Haryana): Rs.439 Cr estimated base-case exposure."
+        },
+        {
+          "source": "plant_4",
+          "target": "impact",
+          "value": 242.0,
+          "color": "rgba(192,57,43,0.30)",
+          "detail": "Gurugram (Haryana): Rs.242 Cr estimated base-case exposure."
+        }
+      ]
+    },
+    "generated_at": "2026-07-08 19:58",
+    "engine": "template_v1 (Gemini fallback)",
+    "api_error": "Gemini call failed (RuntimeError: Gemini HTTP 503: {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",     \"status\": \"UNAVAILABLE\"   } }); template fallback used.",
+    "api_load": {
+      "prompt_chars": 0,
+      "max_output_tokens": 0,
+      "timeout_seconds": 30,
+      "calls_this_assessment": 1
+    }
+  }
+}

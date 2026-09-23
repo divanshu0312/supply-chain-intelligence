@@ -1,0 +1,136 @@
+node_id,node_type,model_name,segment,fuel_type,avg_monthly_units,material_dependency_profile,data_source
+model_alto_s-presso,vehicle_model,"Alto, S-Presso",Unknown,Unknown,17952.0,standard,siam_msil_model_volumes.csv
+model_alto_s-presso_old_wagonr*,vehicle_model,"Alto, S-Presso, Old WagonR*",Unknown,Unknown,20985.0,standard,siam_msil_model_volumes.csv
+"model_baleno_celerio_dzire
+ignis_swift_wagonr_oem
+model",vehicle_model,"Baleno, Celerio, Dzire,
+Ignis, Swift, WagonR, OEM
+Model",Unknown,Unknown,62824.0,standard,siam_msil_model_volumes.csv
+"model_baleno_celerio_dzire_ignis
+swift__wagonr_oem
+model",vehicle_model,"Baleno, Celerio, Dzire, Ignis,
+Swift , WagonR, OEM
+Model",Unknown,Unknown,29272.0,standard,siam_msil_model_volumes.csv
+"model_baleno_celerio_dzire_ignis
+swift_wagonr_oem_model",vehicle_model,"Baleno, Celerio, Dzire, Ignis,
+Swift, WagonR, OEM Model",Unknown,Unknown,88239.0,standard,siam_msil_model_volumes.csv
+"model_baleno_celerio_dzire_ignis_swift
+wagonr_oem_model",vehicle_model,"Baleno, Celerio, Dzire, Ignis, Swift,
+WagonR, OEM Model",Unknown,Unknown,85304.0,standard,siam_msil_model_volumes.csv
+"model_baleno_celerio_dzire_ignis_swift_wagonr
+oem_model",vehicle_model,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR,
+OEM Model",Unknown,Unknown,84412.0,standard,siam_msil_model_volumes.csv
+model_baleno_celerio_dzire_ignis_swift_wagonr_oem_model,vehicle_model,"Baleno, Celerio, Dzire, Ignis, Swift, WagonR, OEM Model",Unknown,Unknown,84957.0,standard,siam_msil_model_volumes.csv
+"model_brezza_ertiga_fronx_jimny_s-cross_xl6
+oem_model",vehicle_model,"Brezza, Ertiga, Fronx, Jimny, S-Cross, XL6,
+OEM Model",Unknown,Unknown,40647.0,standard,siam_msil_model_volumes.csv
+model_brezza_ertiga_fronx_jimny_xl6_oem_model,vehicle_model,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Model",Unknown,Unknown,53448.0,standard,siam_msil_model_volumes.csv
+model_brezza_ertiga_fronx_jimny_xl6_oem_models,vehicle_model,"Brezza, Ertiga, Fronx, Jimny, XL6, OEM Models",Unknown,Unknown,66692.0,standard,siam_msil_model_volumes.csv
+"model_brezza_ertiga_fronx_jimny_xl6_victoris_oem
+models",vehicle_model,"Brezza, Ertiga, Fronx, Jimny, XL6, Victoris, OEM
+Models",Unknown,Unknown,79496.0,standard,siam_msil_model_volumes.csv
+"model_brezza_ertiga_jimny_s-cross_xl6_oem
+model",vehicle_model,"Brezza, Ertiga, Jimny, S-Cross, XL6, OEM
+Model",Unknown,Unknown,29922.0,standard,siam_msil_model_volumes.csv
+"model_brezza_ertiga_e_vitara_fronx_jimny_victoris
+xl6_oem_models",vehicle_model,"Brezza, Ertiga, e Vitara, Fronx, Jimny, Victoris,
+XL6, OEM Models",Unknown,Unknown,98208.0,standard,siam_msil_model_volumes.csv
+"model_brezza_ertiga_e_vitara_fronx_jimny_xl6
+victoris_oem_models",vehicle_model,"Brezza, Ertiga, e Vitara, Fronx, Jimny, XL6,
+Victoris, OEM Models",Unknown,Unknown,84256.0,standard,siam_msil_model_volumes.csv
+model_ciaz,vehicle_model,Ciaz,Sedan,Petrol,1848.0,standard_plus_electronics,siam_msil_model_volumes.csv
+model_eeco,vehicle_model,Eeco,Van,Petrol/CNG,11230.0,commercial_grade,siam_msil_model_volumes.csv
+model_eeco_omni,vehicle_model,"Eeco, Omni",Unknown,Unknown,9754.0,standard,siam_msil_model_volumes.csv
+"model_ertiga_gypsy_jimny_s-
+cross_vitara_brezza_xl6
+oem_model",vehicle_model,"Ertiga, Gypsy, Jimny, S-
+Cross, Vitara Brezza, XL6,
+OEM Model",Unknown,Unknown,27093.0,standard,siam_msil_model_volumes.csv
+"model_ertiga_gypsy_jimny_s-cross
+vitara_brezza_xl6_oem_model",vehicle_model,"Ertiga, Gypsy, Jimny, S-Cross,
+Vitara Brezza, XL6, OEM Model",Unknown,Unknown,35590.0,standard,siam_msil_model_volumes.csv
+"model_ertiga_jimny_s-cross_vitara_brezza
+xl6_oem_model",vehicle_model,"Ertiga, Jimny, S-Cross, Vitara Brezza,
+XL6, OEM Model",Unknown,Unknown,33696.0,standard,siam_msil_model_volumes.csv
+"model_ertiga_jimny_s-cross_vitara_brezza_xl6
+oem_model",vehicle_model,"Ertiga, Jimny, S-Cross, Vitara Brezza, XL6,
+OEM Model",Unknown,Unknown,38670.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_ertiga_s-cross_vitara
+brezza_xl6_jimny_oem
+model",vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara
+Brezza, XL6, Jimny, OEM
+Model",Unknown,Unknown,31059.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_ertiga_s-cross_vitara
+brezza_xl6_jimny_oem_model",vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara
+Brezza, XL6, Jimny, OEM Model",Unknown,Unknown,31233.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_ertiga_s-cross_vitara_brezza
+xl6_jimny_oem_model",vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara Brezza,
+XL6, Jimny, OEM Model",Unknown,Unknown,33905.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_ertiga_s-cross_vitara_brezza
+xl6_oem_model",vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara Brezza,
+XL6, OEM Model",Unknown,Unknown,27665.0,standard,siam_msil_model_volumes.csv
+model_gypsy_ertiga_s-cross_vitara_brezza_xl6,vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6",Unknown,Unknown,15631.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_ertiga_s-cross_vitara_brezza_xl6
+jimny_oem_model",vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6,
+Jimny, OEM Model",Unknown,Unknown,22512.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_ertiga_s-cross_vitara_brezza_xl6_oem
+model",vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6, OEM
+Model",Unknown,Unknown,28006.0,standard,siam_msil_model_volumes.csv
+model_gypsy_ertiga_s-cross_vitara_brezza_xl6_oem_model,vehicle_model,"Gypsy, Ertiga, S-Cross, Vitara Brezza, XL6, OEM Model",Unknown,Unknown,24719.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_vitara_brezza_ertiga
+xl-6_s-cross",vehicle_model,"Gypsy, Vitara Brezza, Ertiga,
+XL-6, S-Cross",Unknown,Unknown,18435.0,standard,siam_msil_model_volumes.csv
+model_gypsy_vitara_brezza_ertiga_s-cross,vehicle_model,"Gypsy, Vitara Brezza, Ertiga, S-Cross",Unknown,Unknown,19464.0,standard,siam_msil_model_volumes.csv
+"model_gypsy_vitara_brezza_ertiga_xl-6
+s-cross",vehicle_model,"Gypsy, Vitara Brezza, Ertiga, XL-6,
+S-Cross",Unknown,Unknown,23887.0,standard,siam_msil_model_volumes.csv
+model_gypsy_vitara_brezza_ertiga_xl-6_s-cross,vehicle_model,"Gypsy, Vitara Brezza, Ertiga, XL-6, S-Cross",Unknown,Unknown,19825.0,standard,siam_msil_model_volumes.csv
+"model_new_wagonr*_celerio_ignis
+swift_baleno_oem_model_dzire",vehicle_model,"New WagonR*, Celerio, Ignis,
+Swift, Baleno, OEM Model, Dzire",Unknown,Unknown,76698.0,standard,siam_msil_model_volumes.csv
+"model_new_wagonr*_celerio_ignis_swift
+baleno_oem_model_dzire",vehicle_model,"New WagonR*, Celerio, Ignis, Swift,
+Baleno, OEM Model, Dzire",Unknown,Unknown,68508.0,standard,siam_msil_model_volumes.csv
+"model_new_wagonr*_celerio_ignis_swift_baleno
+oem_model_dzire",vehicle_model,"New WagonR*, Celerio, Ignis, Swift, Baleno,
+OEM Model, Dzire",Unknown,Unknown,106803.0,standard,siam_msil_model_volumes.csv
+model_omni_eeco,vehicle_model,"Omni, Eeco",Unknown,Unknown,210.0,standard,siam_msil_model_volumes.csv
+model_super_carry,vehicle_model,Super Carry,LCV,Petrol/CNG,3129.0,commercial_grade,siam_msil_model_volumes.csv
+"model_wagonr_celerio_ignis_swift
+baleno_dzire__oem_model",vehicle_model,"WagonR, Celerio, Ignis, Swift,
+Baleno, Dzire , OEM Model",Unknown,Unknown,74054.0,standard,siam_msil_model_volumes.csv
+"model_wagonr_celerio_ignis_swift
+baleno_oem_model_dzire",vehicle_model,"WagonR, Celerio, Ignis, Swift,
+Baleno, OEM Model, Dzire",Unknown,Unknown,75142.0,standard,siam_msil_model_volumes.csv
+"model_wagonr_celerio_ignis_swift_baleno
+dzire__oem_model",vehicle_model,"WagonR, Celerio, Ignis, Swift, Baleno,
+Dzire , OEM Model",Unknown,Unknown,76212.0,standard,siam_msil_model_volumes.csv
+"model_wagonr_celerio_ignis_swift_baleno
+oem_model_dzire",vehicle_model,"WagonR, Celerio, Ignis, Swift, Baleno,
+OEM Model, Dzire",Unknown,Unknown,42133.0,standard,siam_msil_model_volumes.csv
+"model_wagonr_celerio_ignis_swift_baleno_dzire_
+oem_model",vehicle_model,"WagonR, Celerio, Ignis, Swift, Baleno, Dzire ,
+OEM Model",Unknown,Unknown,85103.0,standard,siam_msil_model_volumes.csv
+"model_wagonr_celerio_ignis_swift_baleno_dzire__oem
+model",vehicle_model,"WagonR, Celerio, Ignis, Swift, Baleno, Dzire , OEM
+Model",Unknown,Unknown,85118.0,standard,siam_msil_model_volumes.csv
+model_wagonr_celerio_ignis_swift_baleno_dzire__oem_model,vehicle_model,"WagonR, Celerio, Ignis, Swift, Baleno, Dzire , OEM Model",Unknown,Unknown,67348.0,standard,siam_msil_model_volumes.csv
+"model_wagonr_celerio_ignis_swift_baleno_oem
+model_dzire",vehicle_model,"WagonR, Celerio, Ignis, Swift, Baleno, OEM
+Model, Dzire",Unknown,Unknown,1950.0,standard,siam_msil_model_volumes.csv
+model_alto,vehicle_model,Alto,Entry Hatchback,Petrol,,high_rubber_high_steel,MODEL_META_hardcoded
+model_s-presso,vehicle_model,S-Presso,Micro SUV,Petrol/CNG,,high_rubber_high_steel,MODEL_META_hardcoded
+model_wagon_r,vehicle_model,Wagon R,Hatchback,Petrol/CNG,,standard,MODEL_META_hardcoded
+model_wagonr,vehicle_model,WagonR,Hatchback,Petrol/CNG,,standard,MODEL_META_hardcoded
+model_swift,vehicle_model,Swift,Premium Hatchback,Petrol,,standard_plus_electronics,MODEL_META_hardcoded
+model_baleno,vehicle_model,Baleno,Premium Hatchback,Petrol,,high_electronics,MODEL_META_hardcoded
+model_dzire,vehicle_model,Dzire,Compact Sedan,Petrol,,standard_plus_electronics,MODEL_META_hardcoded
+model_ertiga,vehicle_model,Ertiga,MPV,Petrol/CNG,,high_steel_seating,MODEL_META_hardcoded
+model_brezza,vehicle_model,Brezza,Compact SUV,Petrol,,high_aluminium_electronics,MODEL_META_hardcoded
+model_grand_vitara,vehicle_model,Grand Vitara,Mid SUV,Petrol/Hybrid,,high_electronics_lithium,MODEL_META_hardcoded
+model_jimny,vehicle_model,Jimny,Lifestyle 4x4,Petrol,,high_steel,MODEL_META_hardcoded
+model_fronx,vehicle_model,Fronx,Crossover,Petrol,,standard_plus_electronics,MODEL_META_hardcoded
+model_invicto,vehicle_model,Invicto,Premium MPV,Petrol/Hybrid,,high_electronics_lithium,MODEL_META_hardcoded
+model_ignis,vehicle_model,Ignis,Compact Hatchback,Petrol,,standard_plus_electronics,MODEL_META_hardcoded
+model_xl6,vehicle_model,XL6,MPV,Petrol/CNG,,high_steel_seating,MODEL_META_hardcoded
+model_celerio,vehicle_model,Celerio,Hatchback,Petrol/CNG,,standard,MODEL_META_hardcoded

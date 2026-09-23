@@ -1,0 +1,14 @@
+node_id,node_type,commodity_name,price_unit,price_source,latest_price,latest_date,mom_change_pct,yoy_change_pct,volatility_30d
+commodity_aluminum,commodity,Aluminum,($/mt),WorldBank_PinkSheet,3666.1,2026-05-01,1.840354459213578,49.71067343463507,3.7325191693888846
+commodity_copper,commodity,Copper,($/mt),WorldBank_PinkSheet,13543.19,2026-05-01,4.572865640848267,42.066698975556434,4.27254980781443
+commodity_crude_oil_average,commodity,"Crude oil, average",($/bbl),WorldBank_PinkSheet,100.43,2026-05-01,-3.3490520642863952,60.04780876494025,12.41752749326725
+commodity_iron_ore_cfr_spot,commodity,"Iron ore, cfr spot",($/dmtu),WorldBank_PinkSheet,108.64,2026-05-01,2.442244224422452,12.034649891719097,3.631342813400447
+commodity_lead,commodity,Lead,($/mt),WorldBank_PinkSheet,1991.48,2026-05-01,3.19351244915409,1.7228961818414046,2.3986993945917994
+commodity_natural_gas_index,commodity,Natural gas index,(2010=100),WorldBank_PinkSheet,123.16,2026-05-01,4.870572207084467,21.196614839598492,19.339906106021512
+commodity_nickel,commodity,Nickel,($/mt),WorldBank_PinkSheet,18805.77,2026-05-01,4.6998597006948195,22.54677015650546,6.110532188737111
+commodity_platinum,commodity,Platinum,($/troy oz),WorldBank_PinkSheet,1998.39,2026-05-01,-1.443535898523418,104.02143950995408,13.420047313701644
+commodity_rubber_rss3,commodity,"Rubber, RSS3",($/kg),WorldBank_PinkSheet,2.69,2026-05-01,7.171314741035872,22.831050228310513,4.0182559840046315
+commodity_rubber_tsr20_**,commodity,"Rubber, TSR20 **",($/kg),WorldBank_PinkSheet,2.21,2026-05-01,7.281553398058249,30.000000000000004,3.5722250682871133
+commodity_tin,commodity,Tin,($/mt),WorldBank_PinkSheet,53562.79,2026-05-01,9.746569522653935,67.48227159919415,6.398150234675404
+commodity_zinc,commodity,Zinc,($/mt),WorldBank_PinkSheet,3482.3,2026-05-01,3.522493838831564,31.687320609445745,3.1696674670874776
+commodity_palladium,commodity,Palladium,USD/troy oz,Yahoo_Finance_PA_F,1257.1,2026-06-01,,,

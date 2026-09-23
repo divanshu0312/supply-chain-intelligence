@@ -1,0 +1,61 @@
+{
+  "cache_date": "20260923",
+  "generated_at": "2026-09-23T12:57:30+05:30",
+  "daily_intelligence_json": "daily_intelligence_20260923.json",
+  "alerts_json": "alerts_2026-09-23.json",
+  "prophet_csv": "commodity_forecasts_prophet_20260923.csv",
+  "lstm_csv": "commodity_forecasts_lstm_20260923.csv",
+  "risk_outlook_json": "risk_outlook_20260923.json",
+  "daily_source": "GDELT public event feed + curated Google News RSS searches",
+  "live_fetch_ok": true,
+  "commodity_meta": {
+    "source": "refreshed",
+    "commodities": [
+      {
+        "commodity": "Crude oil, average",
+        "source": "local_pinksheet_fallback",
+        "points": 2924
+      },
+      {
+        "commodity": "Natural gas, US",
+        "source": "local_pinksheet_fallback",
+        "points": 2780
+      },
+      {
+        "commodity": "Copper",
+        "source": "local_pinksheet_fallback",
+        "points": 797
+      },
+      {
+        "commodity": "Aluminum",
+        "source": "local_pinksheet_fallback",
+        "points": 797
+      },
+      {
+        "commodity": "Nickel",
+        "source": "local_pinksheet_fallback",
+        "points": 797
+      },
+      {
+        "commodity": "Zinc",
+        "source": "local_pinksheet_fallback",
+        "points": 797
+      },
+      {
+        "commodity": "Lead",
+        "source": "local_pinksheet_fallback",
+        "points": 797
+      },
+      {
+        "commodity": "Rubber, TSR20 **",
+        "source": "local_pinksheet_fallback",
+        "points": 1126
+      },
+      {
+        "commodity": "Iron ore, cfr spot",
+        "source": "local_pinksheet_fallback",
+        "points": 797
+      }
+    ]
+  }
+}

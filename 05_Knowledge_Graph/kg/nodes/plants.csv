@@ -1,0 +1,7 @@
+node_id,node_type,plant_name,city,state,lat,lon,annual_capacity_units,haryana_risk_flag,data_source
+plant_gurugram,plant,Gurugram Plant,Gurugram,Haryana,28.4595,77.0266,,True,msil_plants.csv
+plant_manesar,plant,Manesar Plant,Manesar,Haryana,28.3673,76.9473,,True,msil_plants.csv
+plant_hansalpur,plant,Suzuki Motor Gujarat (SMG),Hansalpur,Gujarat,22.838,72.3078,750000.0,False,msil_plants.csv
+plant_rohtak,plant,Rohtak R&D Centre,Rohtak,Haryana,28.8955,76.5682,,True,msil_plants.csv
+plant_gurugram,plant,Gurugram Regional Parts Distribution,Gurugram,Haryana,28.4595,77.0266,,True,msil_plants.csv
+plant_hansalpur,plant,Hansalpur Regional Parts Distribution,Hansalpur,Gujarat,22.838,72.3078,,False,msil_plants.csv

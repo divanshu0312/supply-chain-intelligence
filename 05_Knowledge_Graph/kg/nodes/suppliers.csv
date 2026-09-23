@@ -1,0 +1,37 @@
+node_id,node_type,supplier_name,tier,state,city,lat,lon,material_category,bse_code,substitutability,confidence
+supplier_tier-1_suppliers,supplier,Tier-1 Suppliers,,,,,,,,,MEDIUM
+supplier_tier-2_suppliers,supplier,Tier-2 Suppliers,,,,,,,,,MEDIUM
+supplier_suzuki_motor_gujarat_private_limited_smg,supplier,Suzuki Motor Gujarat Private Limited (SMG),,,,,,,,,MEDIUM
+supplier_toshiba_denso_suzuki_gujarat_tdsg,supplier,Toshiba Denso Suzuki Gujarat (TDSG),,,,,,,,,MEDIUM
+supplier_maruti_suzuki_toyotsu_india_private_limited,supplier,Maruti Suzuki Toyotsu India Private Limited,,,,,,,,,MEDIUM
+supplier_dnv_business_assurance_india_pvt._ltd.,supplier,DNV Business Assurance India Pvt. Ltd.,,,,,,,,,MEDIUM
+supplier_maruti_suzuki_powertrain,supplier,Maruti Suzuki Powertrain,Tier1,Haryana,Gurugram,28.4595,77.0266,powertrain,,LOW,MEDIUM
+supplier_suzuki_motorcycle_india,supplier,Suzuki Motorcycle India,Related,Haryana,Gurugram,28.4595,77.0266,powertrain,,LOW,MEDIUM
+supplier_denso_india,supplier,Denso India,Tier1,Haryana,Gurugram,28.4595,77.0266,electronics_HVAC,,MEDIUM,MEDIUM
+supplier_bosch_india,supplier,Bosch India,Tier1,Karnataka,Bengaluru,12.9716,77.5946,fuel_systems_electronics,500530.0,MEDIUM,MEDIUM
+supplier_minda_industries,supplier,Minda Industries,Tier1,Haryana,Gurugram,28.4595,77.0266,electrical_components,532539.0,MEDIUM,MEDIUM
+supplier_motherson_sumi,supplier,Motherson Sumi,Tier1,Uttar Pradesh,Noida,28.5355,77.391,wiring_harness_mirrors,517334.0,LOW,MEDIUM
+supplier_bharat_forge,supplier,Bharat Forge,Tier1,Maharashtra,Pune,18.5204,73.8567,forgings_crankshaft,500493.0,MEDIUM,MEDIUM
+supplier_endurance_technologies,supplier,Endurance Technologies,Tier1,Maharashtra,Aurangabad,19.8762,75.3433,aluminium_castings,540153.0,MEDIUM,MEDIUM
+supplier_exide_industries,supplier,Exide Industries,Tier1,West Bengal,Kolkata,22.5726,88.3639,batteries_lead_acid,500086.0,MEDIUM,MEDIUM
+supplier_amara_raja_batteries,supplier,Amara Raja Batteries,Tier1,Andhra Pradesh,Tirupati,13.6288,79.4192,batteries_lead_acid,500008.0,MEDIUM,MEDIUM
+supplier_sharda_motor_industries,supplier,Sharda Motor Industries,Tier1,Delhi,New Delhi,28.6139,77.209,exhaust_systems,535602.0,MEDIUM,MEDIUM
+supplier_jay_bharat_maruti,supplier,Jay Bharat Maruti,Tier1,Haryana,Gurugram,28.4595,77.0266,sheet_metal_exhaust,520066.0,LOW,MEDIUM
+supplier_krishna_maruti,supplier,Krishna Maruti,Tier1,Haryana,Gurugram,28.4595,77.0266,seating_sheet_metal,,LOW,MEDIUM
+supplier_manesar_industrial_estate_suppliers,supplier,Manesar Industrial Estate suppliers,Tier2_cluster,Haryana,Manesar,28.3673,76.9473,mixed,,MEDIUM,MEDIUM
+supplier_subros,supplier,Subros,Tier1,Uttar Pradesh,Noida,28.5355,77.391,HVAC_AC_compressors,591165.0,LOW,MEDIUM
+supplier_lumax_industries,supplier,Lumax Industries,Tier1,Haryana,Gurugram,28.4595,77.0266,lighting_systems,523217.0,MEDIUM,MEDIUM
+supplier_fiem_industries,supplier,Fiem Industries,Tier1,Tamil Nadu,Chennai,13.0827,80.2707,lighting_mirrors,532768.0,MEDIUM,MEDIUM
+supplier_sona_blw_precision,supplier,Sona BLW Precision,Tier1,Haryana,Gurugram,28.4595,77.0266,driveshaft_differentials,543300.0,LOW,MEDIUM
+supplier_steel_authority_of_india_sail,supplier,Steel Authority of India (SAIL),Tier2_material,Delhi,New Delhi,28.6139,77.209,steel_flat_products,500113.0,HIGH,MEDIUM
+supplier_tata_steel,supplier,Tata Steel,Tier2_material,Jharkhand,Jamshedpur,22.8046,86.2029,steel_flat_products,500470.0,HIGH,MEDIUM
+supplier_hindalco_industries,supplier,Hindalco Industries,Tier2_material,Maharashtra,Mumbai,19.076,72.8777,aluminium_sheets_castings,500440.0,MEDIUM,MEDIUM
+supplier_vedanta,supplier,Vedanta,Tier2_material,Rajasthan,Udaipur,24.5854,73.7125,zinc_lead_aluminium,500295.0,MEDIUM,MEDIUM
+supplier_mrf_tyres,supplier,MRF Tyres,Tier1,Tamil Nadu,Chennai,13.0827,80.2707,tyres_rubber,500290.0,MEDIUM,MEDIUM
+supplier_apollo_tyres,supplier,Apollo Tyres,Tier1,Kerala,Thrissur,10.5276,76.2144,tyres_rubber,500877.0,MEDIUM,MEDIUM
+supplier_ceat_tyres,supplier,Ceat Tyres,Tier1,Maharashtra,Mumbai,19.076,72.8777,tyres_rubber,500878.0,MEDIUM,MEDIUM
+supplier_asahi_india_glass_ais,supplier,Asahi India Glass (AIS),Tier1,Haryana,Gurugram,28.4595,77.0266,glass_windshield,515030.0,LOW,MEDIUM
+supplier_pricol,supplier,Pricol,Tier1,Tamil Nadu,Coimbatore,11.0168,76.9558,instruments_dashboard,540726.0,MEDIUM,MEDIUM
+supplier_rane_group,supplier,Rane Group,Tier1,Tamil Nadu,Chennai,13.0827,80.2707,steering_linkages,505800.0,MEDIUM,MEDIUM
+supplier_magna_seating_india,supplier,Magna Seating India,Tier1,Maharashtra,Pune,18.5204,73.8567,seating_systems,,MEDIUM,MEDIUM
+supplier_machino_plastics,supplier,Machino Plastics,Tier1,Haryana,Gurugram,28.4595,77.0266,plastic_components_bumpers,533532.0,MEDIUM,MEDIUM

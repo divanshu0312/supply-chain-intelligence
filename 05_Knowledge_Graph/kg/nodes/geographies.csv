@@ -1,0 +1,24 @@
+node_id,node_type,name,country,geo_level,lat,lon,msil_exposure_level
+geo_india,geography,India,India,country,20.6,78.9,HIGH
+geo_haryana,geography,Haryana,India,state,28.4,76.5,HIGH
+geo_gujarat,geography,Gujarat,India,state,22.3,72.0,HIGH
+geo_maharashtra,geography,Maharashtra,India,state,19.2,73.0,MEDIUM
+geo_tamil_nadu,geography,Tamil Nadu,India,state,11.1,78.7,MEDIUM
+geo_karnataka,geography,Karnataka,India,state,15.3,75.7,MEDIUM
+geo_uttar_pradesh,geography,Uttar Pradesh,India,state,27.1,80.8,MEDIUM
+geo_andhra_pradesh,geography,Andhra Pradesh,India,state,15.9,79.7,LOW
+geo_west_bengal,geography,West Bengal,India,state,22.6,88.4,LOW
+geo_jharkhand,geography,Jharkhand,India,state,23.6,85.3,LOW
+geo_rajasthan,geography,Rajasthan,India,state,27.0,74.2,LOW
+geo_japan,geography,Japan,Japan,country,36.2,138.2,HIGH
+geo_south_korea,geography,South Korea,South Korea,country,35.9,127.7,MEDIUM
+geo_china,geography,China,China,country,35.0,105.0,HIGH
+geo_germany,geography,Germany,Germany,country,51.2,10.4,MEDIUM
+geo_middle_east,geography,Middle East,Region,region,24.0,54.0,HIGH
+geo_russia,geography,Russia,Russia,country,61.5,105.3,MEDIUM
+geo_south_africa,geography,South Africa,South Africa,country,-28.5,24.7,MEDIUM
+geo_drc_congo,geography,DRC Congo,Congo,country,-4.0,21.8,LOW
+geo_chile,geography,Chile,Chile,country,-35.7,-71.5,LOW
+geo_indonesia,geography,Indonesia,Indonesia,country,-0.8,113.9,MEDIUM
+geo_mexico,geography,Mexico,Mexico,country,23.6,-102.6,MEDIUM
+geo_saudi_arabia,geography,Saudi Arabia,Saudi Arabia,country,23.9,45.1,MEDIUM

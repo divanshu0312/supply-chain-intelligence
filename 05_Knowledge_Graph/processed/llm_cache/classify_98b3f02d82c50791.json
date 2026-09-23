@@ -1,0 +1,10 @@
+{
+  "event_type": "logistics_disruption",
+  "geography": "India",
+  "commodity": "",
+  "confidence": "high",
+  "reason": "Truck drivers strike across India is causing a halt in goods movement.",
+  "needs_human_review": false,
+  "source": "llm",
+  "note": "type: labor_disruption → logistics_disruption"
+}

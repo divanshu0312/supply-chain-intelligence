@@ -1,0 +1,43 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:x='urn:schemas-microsoft-com:office:excel' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+
+</style>
+<!--[if gte mso 9]>
+
+<![endif]-->
+</head>
+<body>
+<table rules="all" border="1" id="ctl00_cph_InnerContainerRight_C004_rgHDetailsMonth_ctl00" style="width:100%;table-layout:auto;empty-cells:show;">
+	<colgroup>
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+		<col  />
+	</colgroup>
+<thead>
+		<tr>
+			<th scope="col">Instrument Type</th><th scope="col">Month</th><th scope="col">Year</th><th scope="col">Segment</th><th scope="col">Commodity</th><th scope="col">Traded Contract(Lots)</th><th scope="col">Total Value (Lacs)</th><th scope="col">Avg Daily Turnover (Lacs)</th><th scope="col">PremiumTurnover Value (Lacs)</th>
+		</tr>
+	</thead><tbody>
+	<tr>
+		<td>FUTCOM</td><td>JAN</td><td style="mso-number-format:0;">2026</td><td>BASE METALS</td><td>ALUMINIUM</td><td style="mso-number-format:0;">84160</td><td style="mso-number-format:0\.00;">1348961.98</td><td style="mso-number-format:0\.00;">13489.6198000000000</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>FEB</td><td style="mso-number-format:0;">2026</td><td>BASE METALS</td><td>ALUMINIUM</td><td style="mso-number-format:0;">50400</td><td style="mso-number-format:0\.00;">781941.16</td><td style="mso-number-format:0\.00;">7819.4116000000000</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAR</td><td style="mso-number-format:0;">2026</td><td>BASE METALS</td><td>ALUMINIUM</td><td style="mso-number-format:0;">76038</td><td style="mso-number-format:0\.00;">1286044.59</td><td style="mso-number-format:0\.00;">12860.4459000000000</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>APR</td><td style="mso-number-format:0;">2026</td><td>BASE METALS</td><td>ALUMINIUM</td><td style="mso-number-format:0;">66625</td><td style="mso-number-format:0\.00;">1216787.41</td><td style="mso-number-format:0\.00;">12167.8741000000000</td><td>-</td>
+	</tr><tr>
+		<td>FUTCOM</td><td>MAY</td><td style="mso-number-format:0;">2026</td><td>BASE METALS</td><td>ALUMINIUM</td><td style="mso-number-format:0;">42100</td><td style="mso-number-format:0\.00;">797614.85</td><td style="mso-number-format:0\.00;">7976.1485000000000</td><td>-</td>
+	</tr>
+	</tbody>
+
+</table></body></html>

@@ -1,0 +1,11 @@
+{
+  "source": "World Bank Commodity Price Data (Pink Sheet)",
+  "input_file": "05_Knowledge_Graph/raw_data/worldbank_CMO_monthly_prices.xlsx",
+  "workbook_note": "Updated on June 02, 2026",
+  "processed_on": "2026-06-24",
+  "min_date": "1960-01-01",
+  "max_date": "2026-05-01",
+  "row_count": 50167,
+  "focus_row_count": 13595,
+  "recency_caveat": "Use latest available workbook/API before any live business decision."
+}

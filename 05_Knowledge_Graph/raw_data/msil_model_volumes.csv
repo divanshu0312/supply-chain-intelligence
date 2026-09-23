@@ -1,0 +1,12 @@
+model_name,fy,production_units,fuel_type,segment,source_page,confidence,notes
+All Models — Domestic,2024-25,1901681.0,Petrol/CNG/Hybrid,All PV,127,high,Domestic sales volume from audited P&L table
+All Models — Export,2024-25,332585.0,Petrol/CNG/Hybrid,All PV,127,high,Export sales volume from audited P&L table; highest ever
+All Models — Total,2024-25,2234266.0,Petrol/CNG/Hybrid,All PV,127,high,First time production surpassed 2mn units; 4.6% growth YoY
+All Models — Domestic,2023-24,1852256.0,Petrol/CNG/Hybrid,All PV,127,high,Prior year from same audited P&L comparison table
+All Models — Export,2023-24,283067.0,Petrol/CNG/Hybrid,All PV,127,high,Prior year from same audited P&L comparison table
+All Models — Total,2023-24,2135323.0,Petrol/CNG/Hybrid,All PV,127,high,Prior year from same audited P&L comparison table
+FRONX,2024-25,,Petrol Turbo,Compact SUV,10,medium,Rank 1 export model FY 2024-25; fastest to cross 2-lakh sales among all India cars
+Jimny,2024-25,,Petrol,Off-road SUV,10,medium,Rank 2 export model FY 2024-25; exported to ~100 countries
+Baleno,2024-25,,Petrol,Premium Hatchback,10,medium,Rank 3 export model FY 2024-25
+Swift,2024-25,,Petrol,Hatchback,10,medium,Rank 4 export model FY 2024-25; 4th generation (Epic Swift)
+Dzire,2024-25,,Petrol,Compact Sedan,10,medium,Rank 5 export model FY 2024-25

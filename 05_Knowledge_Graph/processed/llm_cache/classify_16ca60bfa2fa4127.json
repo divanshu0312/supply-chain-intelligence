@@ -1,0 +1,10 @@
+{
+  "event_type": "commodity_price_shock",
+  "geography": "India",
+  "commodity": "crude_oil",
+  "confidence": "high",
+  "reason": "The event describes an increase in diesel prices, which is directly related to crude oil commodity prices.",
+  "needs_human_review": false,
+  "source": "llm",
+  "note": ""
+}

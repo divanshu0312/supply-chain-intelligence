@@ -1,0 +1,6 @@
+plant_name,location,state,installed_capacity_units,models_manufactured,source_page,confidence,fy,notes
+Gurugram Manufacturing,Gurugram,Haryana,900000.0,"Alto, S-Presso, WagonR, Celerio, Ignis, Brezza, Jimny",8,high,2024-25,Original plant (1982). Capacity inferred from total; not individually stated
+Manesar Manufacturing,Manesar,Haryana,900000.0,"Swift, Dzire, Baleno, Grand Vitara, XL6, Ertiga, Fronx, Invicto",8,high,2024-25,Manesar in-plant railway siding operational FY 2025-26 (capacity 450k dispatches/yr)
+Kharkhoda Manufacturing,Kharkhoda,Haryana,250000.0,Not yet disclosed,8,high,2024-25,Commercial production started FY 2024-25; 0.25 mn units/year stated explicitly
+Suzuki Motor Gujarat (SMG) — Subsidiary,Hansalpur,Gujarat,750000.0,"Baleno, Swift, Dzire, Fronx (transferred from Manesar post-acquisition)",8,high,2024-25,Acquired Nov 2023; 100% subsidiary of MSIL; railway siding capacity 300k vehicles/yr
+Rohtak R&D & Testing,Rohtak,Haryana,,N/A (R&D/testing facility only),28,high,2024-25,"State-of-art test track; 2,844 R&D engineers (up from 2,487 in FY23-24)"
